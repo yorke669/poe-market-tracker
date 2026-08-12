@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 敏感配置（含数据库密码），不提交
+config/settings.yaml
+backend/config/settings.yaml
+.env
+.env.local
+
+# 测试/运行产物
+*.log
+logs/
+backend/logs/
+.pytest_cache/
+
+# 工具/IDE
+.idea/
+.vscode/
+.DS_Store
+
+# CodeBuddy 项目数据（保留本地，不提交）
+.codebuddy/
