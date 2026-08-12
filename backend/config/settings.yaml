@@ -1,0 +1,35 @@
+app:
+  name: "POE Strategy Analyzer"
+  version: "0.1.0"
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+logging:
+  level: "INFO"
+  # 日志文件目录（相对 backend 根）
+  dir: "logs"
+  # 是否同时输出到控制台
+  console_enabled: true
+
+# 数据库连接。真实连接串（含密码）放在 backend/.env 的 DATABASE_URL，
+# 此处仅作占位默认值，实际以 .env / 环境变量为准（优先级更高）。
+database:
+  url: "postgresql+psycopg2://admin:change-me@localhost:5432/test"
+  pool_size: 10
+  max_overflow: 20
+  pool_recycle: 3600
+  pool_pre_ping: true
+
+scraper:
+  update_interval: 30
+  default_server: "en"
+  default_league: "allflame"
+  # 无外网环境下用内置 mock 价格数据验证价格模块流程（生产应关闭）
+  mock_enabled: true
+
+poe_ninja:
+  base_url: "https://poe.ninja/api/data"
+  timeout_seconds: 15
+  retry_times: 2

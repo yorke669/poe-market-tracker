@@ -1,13 +1,13 @@
 """FastAPI 应用入口。
 
-加载配置/日志/数据库，建表，注册模块路由。
+加载配置/日志，注册模块路由。
+注意：建表已改为通过 scripts/init_db.py 手动执行，不再随应用启动自动建表。
 """
 from __future__ import annotations
 
 from fastapi import FastAPI
 
 from app.core.config import settings
-from app.core.database import init_db
 from app.core.exception import register_exception_handlers
 from app.core.log import get_logger
 from app.modules.strategy.controller import router as strategy_router
@@ -31,8 +31,7 @@ def create_app() -> FastAPI:
 
     @app.on_event("startup")
     async def on_startup() -> None:
-        init_db()
-        # 启动时同步 YAML 策略到数据库
+        # 启动时同步 YAML 策略到数据库（建表需先执行 scripts/init_db.py）
         from app.core.database import SessionLocal
         from app.modules.strategy.biz import StrategyBiz
 

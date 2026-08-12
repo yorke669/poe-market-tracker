@@ -14,9 +14,20 @@ POE 策略收益分析系统后端，FastAPI + SQLAlchemy + PostgreSQL，Java �
 | uv | 最新版 |
 | PostgreSQL | 目标库：`192.168.9.16:54321/test`（库名 `test`） |
 
-> 数据库连接配置在 `config/settings.yaml` 的 `database.url`，如连接不同数据库直接改这里即可。
+> **数据库等敏感配置通过 `.env` 文件加载**（详见下方「配置」章节），不要写在 `settings.yaml` 中。
 
-### 2. 安装依赖
+### 2. 配置 .env（数据库连接）
+
+首次使用先创建 `.env`（含数据库连接串与密码，该文件已被 `.gitignore` 忽略，不会提交）：
+
+```bash
+cd /Users/xingyuke/Windows/code/ai/POE/backend
+cp .env.example .env      # 按需修改 DATABASE_URL 等
+```
+
+`.env.example` 中已含默认数据库连接，确认无误即可直接使用。
+
+### 3. 安装依赖
 
 ```bash
 cd /Users/xingyuke/Windows/code/ai/POE/backend
@@ -25,7 +36,23 @@ uv sync
 
 首次会自动创建 `.venv` 虚拟环境并安装 `pyproject.toml` 中的所有依赖。
 
-### 3. 启动后端服务
+### 4. 建表（首次启动前需执行一次）
+
+> 建表**不再随应用启动自动执行**，改为通过脚本手动触发。
+
+```bash
+cd /Users/xingyuke/Windows/code/ai/POE/backend
+uv run python scripts/init_db.py
+```
+
+输出 `建表完成，共 5 张表: strategies, strategy_items, price_history, item_aliases, divine_rates` 即成功。
+
+> 如需重建（危险，会清空数据）：
+> ```bash
+> uv run python scripts/init_db.py --drop
+> ```
+
+### 5. 启动后端服务
 
 ```bash
 # 终端 1：启动服务
@@ -34,19 +61,17 @@ uv run uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
 启动时会自动完成：
-1. 连接 PostgreSQL 数据库并建表（`strategies` / `strategy_items` / `price_history` / `item_aliases` / `divine_rates` 共 5 张表）
-2. 扫描 `config/strategies/*.yaml` 并同步到数据库
-3. 日志写入 `logs/app.log`
+1. 扫描 `config/strategies/*.yaml` 并同步到数据库
+2. 日志写入 `logs/app.log`
 
 看到以下日志说明启动成功：
 ```
-INFO | app.core.database | 建表完成
 INFO | app.modules.strategy.biz | YAML 同步完成，共 1 个策略
 INFO | app.main | 应用启动完成: POE Strategy Analyzer v0.1.0
 INFO: Uvicorn running on http://127.0.0.1:8000
 ```
 
-### 4. 运行接口测试
+### 6. 运行接口测试
 
 **另开一个终端**（后端服务保持运行）：
 
@@ -69,6 +94,30 @@ uv run python tests/api_test.py
 - 价格手动刷新（抓取 + 汇率换算入库）
 - 价格当前价 / 历史查询与换算正确性
 - 错误处理（cn 预留、参数校验、不存在资源 404）
+
+### 7. 配置说明（.env 加载）
+
+配置加载优先级（低 → 高）：
+
+```
+config/settings.yaml  <  .env / 环境变量
+```
+
+- **基础配置**（非敏感项）写在 `config/settings.yaml`
+- **敏感配置**（数据库连接串、密码等）写在 `backend/.env`，该文件已加入 `.gitignore` 不会提交
+
+`.env` 变量命名规则：`APP_` 前缀 + 双下划线 `__` 分隔层级 + 大写下划线字段名。
+
+| .env 变量 | 覆盖的配置项 |
+|---|---|
+| `DATABASE_URL` | `database.url`（兼容写法） |
+| `APP_DATABASE__URL` | `database.url` |
+| `APP_DATABASE__POOL_SIZE` | `database.pool_size` |
+| `APP_SCRAPER__MOCK_ENABLED` | `scraper.mock_enabled` |
+| `APP_SERVER__HOST` | `server.host` |
+| `APP_LOGGING__LEVEL` | `logging.level` |
+
+完整示例见 `backend/.env.example`。
 
 ---
 
@@ -103,9 +152,9 @@ curl "http://127.0.0.1:8000/api/prices/Reality%20Fragment/history?server=en&days
 ```
 backend/
 ├── app/
-│   ├── main.py                 # FastAPI 入口：建表 + 启动时 YAML 同步 + 路由注册
+│   ├── main.py                 # FastAPI 入口：启动时 YAML 同步 + 路由注册
 │   ├── core/                   # 通用基础设施
-│   │   ├── config.py           # settings.yaml 配置加载（含连接池参数）
+│   │   ├── config.py           # 配置加载（settings.yaml + .env）
 │   │   ├── database.py         # 连接池 + 会话 + 事务
 │   │   ├── models.py           # 全部数据表
 │   │   ├── exception.py        # 统一异常处理
@@ -118,6 +167,8 @@ backend/
 │   └── scrapers/
 │       ├── base.py             # 抓取器抽象基类
 │       └── poe_ninja.py        # 国际服(en)抓取（含 mock 降级）
+├── scripts/
+│   └── init_db.py              # 建表脚本（手动执行，不再随启动自动建表）
 ├── config/
 │   ├── settings.yaml           # 应用配置（数据库、连接池、日志、抓取）
 │   └── strategies/             # 策略 YAML 配置

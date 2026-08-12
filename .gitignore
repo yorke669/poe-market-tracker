@@ -6,8 +6,7 @@ __pycache__/
 venv/
 
 # 敏感配置（含数据库密码），不提交
-config/settings.yaml
-backend/config/settings.yaml
+# 注：config/settings.yaml 已为无密码占位默认值，可提交；真实连接放 .env
 .env
 .env.local
 
