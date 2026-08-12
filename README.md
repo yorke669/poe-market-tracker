@@ -1,10 +1,13 @@
-# POE 后端
+# POE 策略收益分析系统
 
-POE 策略收益分析系统后端，FastAPI + SQLAlchemy + PostgreSQL，Java 风格五层分层架构。
+POE（流放之路）策略收益分析系统。后端基于 FastAPI + SQLAlchemy + PostgreSQL，采用 Java 风格五层分层架构。目前仅实现后端，前端规划中。
+
+- 后端代码：`backend/`
+- 设计文档：`doc/design.md`
 
 ---
 
-## 快速开始（启动 + 测试）
+## 快速开始（后端启动 + 测试）
 
 ### 1. 环境要求
 
@@ -103,7 +106,7 @@ uv run python tests/api_test.py
 config/settings.yaml  <  .env / 环境变量
 ```
 
-- **基础配置**（非敏感项）写在 `config/settings.yaml`
+- **基础配置**（非敏感项）写在 `backend/config/settings.yaml`
 - **敏感配置**（数据库连接串、密码等）写在 `backend/.env`，该文件已加入 `.gitignore` 不会提交
 
 `.env` 变量命名规则：`APP_` 前缀 + 双下划线 `__` 分隔层级 + 大写下划线字段名。
@@ -150,31 +153,35 @@ curl "http://127.0.0.1:8000/api/prices/Reality%20Fragment/history?server=en&days
 ## 目录结构
 
 ```
-backend/
-├── app/
-│   ├── main.py                 # FastAPI 入口：启动时 YAML 同步 + 路由注册
-│   ├── core/                   # 通用基础设施
-│   │   ├── config.py           # 配置加载（settings.yaml + .env）
-│   │   ├── database.py         # 连接池 + 会话 + 事务
-│   │   ├── models.py           # 全部数据表
-│   │   ├── exception.py        # 统一异常处理
-│   │   ├── response.py         # 统一响应 {code,msg,data}
-│   │   ├── client.py           # httpx 封装（超时/重试）
-│   │   └── log.py              # 统一日志（控制台 + 文件）
-│   ├── modules/
-│   │   ├── strategy/           # 策略模块（controller/biz/service/dto/dao）
-│   │   └── price/              # 价格模块（controller/biz/service/dto/dao）
-│   └── scrapers/
-│       ├── base.py             # 抓取器抽象基类
-│       └── poe_ninja.py        # 国际服(en)抓取（含 mock 降级）
-├── scripts/
-│   └── init_db.py              # 建表脚本（手动执行，不再随启动自动建表）
-├── config/
-│   ├── settings.yaml           # 应用配置（数据库、连接池、日志、抓取）
-│   └── strategies/             # 策略 YAML 配置
-├── tests/
-│   └── api_test.py             # 接口级测试
-└── pyproject.toml
+POE/
+├── backend/                    # 后端
+│   ├── app/
+│   │   ├── main.py             # FastAPI 入口：启动时 YAML 同步 + 路由注册
+│   │   ├── core/               # 通用基础设施
+│   │   │   ├── config.py       # 配置加载（settings.yaml + .env）
+│   │   │   ├── database.py     # 连接池 + 会话 + 事务
+│   │   │   ├── models.py       # 全部数据表
+│   │   │   ├── exception.py    # 统一异常处理
+│   │   │   ├── response.py     # 统一响应 {code,msg,data}
+│   │   │   ├── client.py       # httpx 封装（超时/重试）
+│   │   │   └── log.py          # 统一日志（控制台 + 文件）
+│   │   ├── modules/
+│   │   │   ├── strategy/       # 策略模块（controller/biz/service/dto/dao）
+│   │   │   └── price/          # 价格模块（controller/biz/service/dto/dao）
+│   │   └── scrapers/
+│   │       ├── base.py         # 抓取器抽象基类
+│   │       └── poe_ninja.py    # 国际服(en)抓取（含 mock 降级）
+│   ├── scripts/
+│   │   └── init_db.py          # 建表脚本（手动执行，不再随启动自动建表）
+│   ├── config/
+│   │   ├── settings.yaml       # 应用配置（数据库、连接池、日志、抓取）
+│   │   └── strategies/         # 策略 YAML 配置
+│   ├── tests/
+│   │   └── api_test.py         # 接口级测试
+│   └── pyproject.toml
+├── doc/
+│   └── design.md               # 设计文档
+└── README.md
 ```
 
 ## API 一览
@@ -198,7 +205,7 @@ backend/
 日志同时输出到控制台与日志文件：
 
 - 文件位置：`backend/logs/app.log`（按天滚动，保留最近 30 天，如 `app.log.2026-08-12`）
-- 配置在 `config/settings.yaml` 的 `logging` 段：
+- 配置在 `backend/config/settings.yaml` 的 `logging` 段：
 
 ```yaml
 logging:
@@ -210,7 +217,7 @@ logging:
 ## 说明
 
 - 本次仅实现国际服(en)，国服(cn)接口预留（调用返回"暂未实现"）。
-- `config/settings.yaml` 含数据库密码，已加入 `.gitignore` 不会提交。
+- `backend/config/settings.yaml` 为无密码占位默认值（真实连接串放 `.env`），可提交 git。
 - **价格抓取依赖外网**访问 poe.ninja；若测试环境无外网，请保持 `scraper.mock_enabled: true`（用内置测试价格验证流程），生产环境应设为 `false`。
 
 ---
@@ -218,8 +225,14 @@ logging:
 ## 常用命令速查
 
 ```bash
+# 进入后端目录
+cd /Users/xingyuke/Windows/code/ai/POE/backend
+
 # 安装依赖
 uv sync
+
+# 建表（首次）
+uv run python scripts/init_db.py
 
 # 启动后端（前台运行，Ctrl+C 停止）
 uv run uvicorn app.main:app --host 127.0.0.1 --port 8000
