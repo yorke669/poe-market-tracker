@@ -1,0 +1,179 @@
+{
+  "summary": {
+    "total": 1291,
+    "correct": 1269,
+    "error": 22,
+    "accuracy": "98.3%"
+  },
+  "errors": [
+    {
+      "en": "The Hungry Loop",
+      "generated": "饥饿之环",
+      "expected": "饥饿之环",
+      "group": "accessory",
+      "issue": "空格或特殊字符问题（看起来一样）"
+    },
+    {
+      "en": "Ikiaho's Promise",
+      "generated": "伊基阿霍之诺言",
+      "expected": "亚欧红古的照拂",
+      "group": "accessory",
+      "issue": "完全不同的翻译"
+    },
+    {
+      "en": "Replica Dragonfang's Flight",
+      "generated": "龙牙之翔【仿品】",
+      "expected": "龙牙翱翔【仿品】",
+      "group": "accessory",
+      "issue": "翻译差异（之翔 vs 翱翔）"
+    },
+    {
+      "en": "Demigod's Presence",
+      "generated": "珀奎尔之趾",
+      "expected": "升华之印",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "Perquil's Toe",
+      "generated": "冬之心【仿品】",
+      "expected": "珀奎尔之趾",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "Replica Winterheart",
+      "generated": "苦行",
+      "expected": "冬之心【仿品】",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "The Ascetic",
+      "generated": "耀阳徽记",
+      "expected": "苦行",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "The Effigon",
+      "generated": "烈阳徽记",
+      "expected": "耀阳徽记",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "The Ignomon",
+      "generated": "不动之魂",
+      "expected": "烈阳徽记",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "The Untouched Soul",
+      "generated": "临峰",
+      "expected": "不动之魂",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "The Utmost",
+      "generated": "冬之心",
+      "expected": "临峰",
+      "group": "accessory",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "Brinerot Whalers",
+      "generated": "布琳洛特捕鲸人",
+      "expected": "布琳洛特岸行者",
+      "group": "armour",
+      "issue": "翻译差异（捕鲸人 vs 岸行者）"
+    },
+    {
+      "en": "Briskwrap",
+      "generated": "荒野之绕",
+      "expected": "荒途",
+      "group": "armour",
+      "issue": "翻译差异"
+    },
+    {
+      "en": "Corpsewalker",
+      "generated": "灵盒行者",
+      "expected": "灵枢行者",
+      "group": "armour",
+      "issue": "翻译差异（灵盒 vs 灵枢）"
+    },
+    {
+      "en": "Dawnstrider",
+      "generated": "黎明行者",
+      "expected": "Dawnstrider",
+      "group": "armour",
+      "issue": "未翻译（保留英文）"
+    },
+    {
+      "en": "Utula's Hunger",
+      "generated": "尤图拉之贪噬",
+      "expected": "奇塔弗的饥饿",
+      "group": "armour",
+      "issue": "完全不同的翻译"
+    },
+    {
+      "en": "Ulaman's Gaze",
+      "generated": "乌拉曼的凝视",
+      "expected": "乌勒曼的凝视",
+      "group": "jewel",
+      "issue": "音译差异（乌拉曼 vs 乌勒曼）"
+    },
+    {
+      "en": "Replica Midnight Bargain",
+      "generated": "冥约【仿品】",
+      "expected": "仿品 冥约",
+      "group": "weapon",
+      "issue": "仿品格式差异（【仿品】 vs 仿品 XXX）"
+    },
+    {
+      "en": "Replica Twyzel",
+      "generated": "峡湾之星【仿品】",
+      "expected": "仿品 峡湾之星",
+      "group": "weapon",
+      "issue": "仿品格式差异（【仿品】 vs 仿品 XXX）"
+    },
+    {
+      "en": "Storm Cloud",
+      "generated": "乱矢之弦",
+      "expected": "暴雨之弦",
+      "group": "weapon",
+      "issue": "翻译差异（乱矢 vs 暴雨）"
+    },
+    {
+      "en": "The Tempest",
+      "generated": "暴雨之弦",
+      "expected": "暴风雨",
+      "group": "weapon",
+      "issue": "顺序错位"
+    },
+    {
+      "en": "Tidebreaker",
+      "generated": "碎潮者",
+      "expected": "局势逆转者",
+      "group": "weapon",
+      "issue": "翻译差异"
+    }
+  ],
+  "error_types": {
+    "顺序错位": 8,
+    "翻译差异": 8,
+    "仿品格式差异": 2,
+    "未翻译": 1,
+    "空格或特殊字符问题": 1,
+    "音译差异": 1,
+    "完全不同的翻译": 1
+  },
+  "group_errors": {
+    "accessory": 11,
+    "armour": 5,
+    "weapon": 5,
+    "jewel": 1
+  }
+}

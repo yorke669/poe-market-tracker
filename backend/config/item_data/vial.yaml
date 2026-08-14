@@ -7,9 +7,9 @@ meta:
 items:
 - item_uuid: bd3aa77d56aca875f843e045100e1d4a
   name_en: Vial of the Ghost
-  name_cn: 鬼魂魔瓶
+  name_cn: 永恒卡鲁裂片
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -23,9 +23,9 @@ items:
   item_type: null
 - item_uuid: 1d8f6fac4d4d7af58a053ecf85a56c4f
   name_en: Vial of Sacrifice
-  name_cn: 献祭魔瓶
+  name_cn: 永恒帝国裂片
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -39,9 +39,9 @@ items:
   item_type: null
 - item_uuid: bb3a9d88d43f877b2bd93476857d3dea
   name_en: Vial of the Ritual
-  name_cn: 仪祭魔瓶
+  name_cn: 制图钉
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -55,9 +55,9 @@ items:
   item_type: null
 - item_uuid: 4a78deadc20430a2d772a4b8991554ab
   name_en: Vial of Transcendence
-  name_cn: 超越魔瓶
+  name_cn: 永恒马拉克斯裂片
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -71,9 +71,9 @@ items:
   item_type: null
 - item_uuid: 52e91ed83d5b967036850e3b290b5ab3
   name_en: Vial of Summoning
-  name_cn: 召唤魔瓶
+  name_cn: 永恒瓦尔裂片
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -87,9 +87,9 @@ items:
   item_type: null
 - item_uuid: 20a2e03cd62b0a4d2bf15eb45c00219a
   name_en: Vial of Awakening
-  name_cn: 觉醒魔瓶
+  name_cn: 神恩之贤主钉
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -103,9 +103,9 @@ items:
   item_type: null
 - item_uuid: ef5c03cd4e4645f586d213b56147ba3d
   name_en: Vial of Consequence
-  name_cn: 结论魔瓶
+  name_cn: 贪婪之贤主钉
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -119,9 +119,9 @@ items:
   item_type: null
 - item_uuid: 3f518f309d082d0b3c2e71029b2e59a1
   name_en: Vial of Dominance
-  name_cn: 统御魔瓶
+  name_cn: 激增之贤主钉
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null
@@ -135,9 +135,9 @@ items:
   item_type: null
 - item_uuid: aa90a80f367b458e331a4f18c4f095fb
   name_en: Vial of Fate
-  name_cn: 命运魔瓶
+  name_cn: 永恒圣堂裂片
   item_type_en: Vial
-  item_type_cn: 小瓶
+  item_type_cn: 魔瓶
   category: item
   base_type: null
   variant: null

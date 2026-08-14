@@ -9,7 +9,7 @@ items:
   name_en: Allflame Ember Of Flesh
   name_cn: 血肉之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null
@@ -19,7 +19,7 @@ items:
   name_en: Allflame Ember Of Propagation
   name_cn: 传播之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null
@@ -29,7 +29,7 @@ items:
   name_en: Allflame Ember Of The Gilded
   name_cn: 亮丽之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null
@@ -39,7 +39,7 @@ items:
   name_en: Allflame Ember Of Kulemak
   name_cn: 库勒马克之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null
@@ -49,7 +49,7 @@ items:
   name_en: Allflame Ember Of Resplendence
   name_cn: 炫灿之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null
@@ -59,7 +59,7 @@ items:
   name_en: Allflame Ember Of The Ethereal
   name_cn: 虚无之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null
@@ -69,7 +69,7 @@ items:
   name_en: Allflame Ember Of The Wildwood
   name_cn: 荒林之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null
@@ -79,7 +79,7 @@ items:
   name_en: Allflame Ember Of Toads
   name_cn: 蟾蜍之不灭余烬
   item_type_en: AllflameEmber
-  item_type_cn: Allflame 余烬
+  item_type_cn: 不灭余烬
   category: currency
   base_type: null
   variant: null

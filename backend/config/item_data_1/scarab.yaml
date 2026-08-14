@@ -1,0 +1,1157 @@
+meta:
+  league: Allflame
+  item_type: Scarab
+  source: poe.ninja
+  generated_at: '2026-08-14T08:29:42Z'
+  total_items: 115
+items:
+- item_uuid: 6f699349df71be5a9cf0053f1af572af
+  name_en: Abyss Scarab Of Descending
+  name_cn: 下降之深渊圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: abyss-scarab-of-descending
+- item_uuid: c06ecd0182300cae4c5b5c185e22992a
+  name_en: Abyss Scarab Of The Consort
+  name_cn: 配偶之深渊圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: abyss-scarab-of-the-consort
+- item_uuid: 6c8ce411a0c660500580b6609b229a3e
+  name_en: Ambush Scarab
+  name_cn: 强袭圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ambush-scarab
+- item_uuid: 07777ed0e3c6c748b8fde4d0ac83cfa5
+  name_en: Ambush Scarab Of Containment
+  name_cn: 收容之强袭圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ambush-scarab-of-containment
+- item_uuid: d400a086209db12fc33b165744a1a555
+  name_en: Ambush Scarab Of Discernment
+  name_cn: 鉴赏之强袭圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ambush-scarab-of-discernment
+- item_uuid: 6b4ca208804dd0be6ffb951ec91b5fee
+  name_en: Ambush Scarab Of Hidden Compartments
+  name_cn: 暗格之强袭圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ambush-scarab-of-hidden-compartments
+- item_uuid: fc4bdfb8e6309dec3891477bc7192c06
+  name_en: Ambush Scarab Of Potency
+  name_cn: 效能之强袭圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ambush-scarab-of-potency
+- item_uuid: 9cb86853887093d99db9bc59cab9acdf
+  name_en: Anarchy Scarab Of Gigantification
+  name_cn: 巨化之混乱圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: anarchy-scarab-of-gigantification
+- item_uuid: 5db95e023817b33a77e01d6b0149c47e
+  name_en: Anarchy Scarab Of Partnership
+  name_cn: 结伴之混乱圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: anarchy-scarab-of-partnership
+- item_uuid: aab58ebf6d45e1cc1b0164c818083560
+  name_en: Betrayal Scarab Of Perpetuation
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: betrayal-scarab-of-perpetuation
+- item_uuid: be0c8006a2a030f64ee9143747b1637f
+  name_en: Betrayal Scarab Of The Allflame
+  name_cn: 不灭余烬之背叛者圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: betrayal-scarab-of-the-allflame
+- item_uuid: 47f63842c009c261a016aa8e924bf2b4
+  name_en: Beyond Scarab
+  name_cn: 超越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: beyond-scarab
+- item_uuid: 4395b2d3b920e2b636dbdba6f40e6d9a
+  name_en: Beyond Scarab Of Resurgence
+  name_cn: 复兴之超越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: beyond-scarab-of-resurgence
+- item_uuid: 9bccf4d2ca31933475fe4ee864faa5be
+  name_en: Blight Scarab
+  name_cn: 菌潮圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: blight-scarab
+- item_uuid: d3f5e274f29367391d0cdb53a9726e73
+  name_en: Blight Scarab Of Invigoration
+  name_cn: 活跃之菌潮圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: blight-scarab-of-invigoration
+- item_uuid: 61730cecd72b4c81878b33824a77e5b3
+  name_en: Blight Scarab Of The Blightheart
+  name_cn: 菌心之菌潮圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: blight-scarab-of-the-blightheart
+- item_uuid: aa6f00bdff2810541d579d545d2a7027
+  name_en: Breach Scarab Of Lordship
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: breach-scarab-of-lordship
+- item_uuid: d62da602a5f7093098cdcedd818458c9
+  name_en: Breach Scarab Of Snares
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: breach-scarab-of-snares
+- item_uuid: e0ff0c3acc2e2a12b1e45983b8ed1d64
+  name_en: Breach Scarab Of Splintering
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: breach-scarab-of-splintering
+- item_uuid: 3a232f980959f8f33a2303451f61782b
+  name_en: Cartography Scarab Of Escalation
+  name_cn: 激增之制图者圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: cartography-scarab-of-escalation
+- item_uuid: da021eae38e6ee2f4b37632fb7dbf661
+  name_en: Abyss Scarab
+  name_cn: 深渊圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: abyss-scarab
+- item_uuid: b7cd058c029243d0dbd4558e132481db
+  name_en: Abyss Scarab Of Crystals
+  name_cn: 水晶之深渊圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: abyss-scarab-of-crystals
+- item_uuid: d16afc6339a42f31b07542d4849c0fcc
+  name_en: Abyss Scarab Of Multitudes
+  name_cn: 结群之深渊圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: abyss-scarab-of-multitudes
+- item_uuid: 3390db631f96696f7c0af54eced7c329
+  name_en: Anarchy Scarab
+  name_cn: 混乱圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: anarchy-scarab
+- item_uuid: 36c6641347fe5fa31ddb857af2211267
+  name_en: Anarchy Scarab Of The Exceptional
+  name_cn: 卓越之混乱圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: anarchy-scarab-of-the-exceptional
+- item_uuid: edd134994cc6cdc7f8ec977e1f0984cb
+  name_en: Bestiary Scarab
+  name_cn: 猎魔圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: bestiary-scarab
+- item_uuid: 982c47ff9a53ab961d082965eecf3c97
+  name_en: Bestiary Scarab Of Duplicating
+  name_cn: 复制之猎魔圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: bestiary-scarab-of-duplicating
+- item_uuid: 454751d8a69edfc5bfa800f21b0678da
+  name_en: Bestiary Scarab Of The Herd
+  name_cn: 兽群之猎魔圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: bestiary-scarab-of-the-herd
+- item_uuid: 4a4f08c405fe4b78dc1372153cebc67b
+  name_en: Betrayal Scarab
+  name_cn: 背叛者圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: betrayal-scarab
+- item_uuid: 93a9fd4e16f7b663f050990647bcf66f
+  name_en: Betrayal Scarab Of Reinforcements
+  name_cn: 增援之背叛者圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: betrayal-scarab-of-reinforcements
+- item_uuid: a0ab2327151d7fcaa22634a78f32bfc4
+  name_en: Beyond Scarab Of Haemophilia
+  name_cn: 放血之超越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: beyond-scarab-of-haemophilia
+- item_uuid: d57e95d1de8c7b27a8ebd0120e02ef74
+  name_en: Beyond Scarab Of The Invasion
+  name_cn: 侵袭之超越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: beyond-scarab-of-the-invasion
+- item_uuid: 8f2448ff0991b80286ca2b7f13ba0ded
+  name_en: Blight Scarab Of Blooming
+  name_cn: 繁茂之菌潮圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: blight-scarab-of-blooming
+- item_uuid: 07f4b0950566c16cef5c4b3dc0d61a08
+  name_en: Breach Scarab
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: breach-scarab
+- item_uuid: 70054f347ad4e729e4b0cbbb447cd3fd
+  name_en: Breach Scarab Of Resonant Cascade
+  name_cn: 增涌共鸣之裂隙圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: breach-scarab-of-resonant-cascade
+- item_uuid: 27d1f29f071a02b944082bf641710ada
+  name_en: Cartography Scarab Of Corruption
+  name_cn: 腐化之制图者圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: cartography-scarab-of-corruption
+- item_uuid: c2c9da148548269b8e88af31c4d0baf3
+  name_en: Cartography Scarab Of Risk
+  name_cn: 险地之制图者圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: cartography-scarab-of-risk
+- item_uuid: 525b8b75f290b2320df13fac24d0fd73
+  name_en: Cartography Scarab Of The Multitude
+  name_cn: 维度之制图者圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: cartography-scarab-of-the-multitude
+- item_uuid: 70088f90725e3eb4b958735c67549431
+  name_en: Delirium Scarab Of Delusions
+  name_cn: 妄念之惊悸迷雾圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: delirium-scarab-of-delusions
+- item_uuid: b6055878e4e4bad7f0779fa2982bf887
+  name_en: Delirium Scarab Of Paranoia
+  name_cn: 偏执之惊悸迷雾圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: delirium-scarab-of-paranoia
+- item_uuid: a2cac28a2210b68789d409267d5ed9b5
+  name_en: Divination Scarab Of The Cloister
+  name_cn: 遁世之神恩圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: divination-scarab-of-the-cloister
+- item_uuid: e97e5ef744d4b101eddf3c93260e469a
+  name_en: Domination Scarab
+  name_cn: 支配圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: domination-scarab
+- item_uuid: 869c13fd9363645f9c1d2bd5d0689aa8
+  name_en: Domination Scarab Of Apparitions
+  name_cn: 幽灵之支配圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: domination-scarab-of-apparitions
+- item_uuid: acbf4bdd68d76dec799768b728f4ae3f
+  name_en: Essence Scarab
+  name_cn: 精华圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-scarab
+- item_uuid: 47c1815811905aea4f2d49a07f2f0a4d
+  name_en: Essence Scarab Of Adaptation
+  name_cn: 应变之精华圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-scarab-of-adaptation
+- item_uuid: c52a1ad4e2f2b232bddaa740c8bb9155
+  name_en: Essence Scarab Of Ascent
+  name_cn: 升格之精华圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-scarab-of-ascent
+- item_uuid: f6bba7f9f05842f5ba4355111ab739eb
+  name_en: Expedition Scarab
+  name_cn: 先祖秘藏圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: expedition-scarab
+- item_uuid: 5f5667a5c36d032f456fd4e7804dca6b
+  name_en: Expedition Scarab Of Archaeology
+  name_cn: 考古之先祖秘藏圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: expedition-scarab-of-archaeology
+- item_uuid: 344946bef0e9c783d328da3554291491
+  name_en: Harvest Scarab
+  name_cn: 庄园圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: harvest-scarab
+- item_uuid: 336d1e22ebfe52677aba2074a8e78374
+  name_en: Harvest Scarab Of Doubling
+  name_cn: 倍增之庄园圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: harvest-scarab-of-doubling
+- item_uuid: fec7ee625f163722ef5cc63f3e5806f2
+  name_en: Horned Scarab Of Awakening
+  name_cn: 觉醒之犄角圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: horned-scarab-of-awakening
+- item_uuid: f06bdac22e553a0256d30e9ed090d9be
+  name_en: Horned Scarab Of Bloodlines
+  name_cn: 血族之犄角圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: horned-scarab-of-bloodlines
+- item_uuid: 9c782aead87821a6b512733d1b8e33ef
+  name_en: Horned Scarab Of Glittering
+  name_cn: 闪光之犄角圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: horned-scarab-of-glittering
+- item_uuid: c603b191b91fc40fd3e5c5ceaf922ba6
+  name_en: Horned Scarab Of Nemeses
+  name_cn: 死地之犄角圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: horned-scarab-of-nemeses
+- item_uuid: 459a9b458037b6de4b8c56b569eca840
+  name_en: Horned Scarab Of Pandemonium
+  name_cn: 魔域之犄角圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: horned-scarab-of-pandemonium
+- item_uuid: 681e3c13938c1ec6caae461027b8ddd2
+  name_en: Horned Scarab Of Preservation
+  name_cn: 恩护之犄角圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: horned-scarab-of-preservation
+- item_uuid: 2eb37c23736721f3343b8989f74daed6
+  name_en: Incursion Scarab
+  name_cn: 穿越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: incursion-scarab
+- item_uuid: 9314c8ccd609333df46124be19604e57
+  name_en: Incursion Scarab Of Champions
+  name_cn: 冠军之穿越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: incursion-scarab-of-champions
+- item_uuid: 410e3aea8afa1cd75b7246c050679f94
+  name_en: Influencing Scarab Of Hordes
+  name_cn: 部落之影响圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: influencing-scarab-of-hordes
+- item_uuid: 12e0da6358337273385bf44de5e36806
+  name_en: Influencing Scarab Of The Elder
+  name_cn: 裂界者之影响圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: influencing-scarab-of-the-elder
+- item_uuid: e5a6ae551958b9ca8d1b2895378597c3
+  name_en: Influencing Scarab Of The Shaper
+  name_cn: 塑界者之影响圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: influencing-scarab-of-the-shaper
+- item_uuid: 4bafe9ae770addf46b7b3ac53c11f42a
+  name_en: Kalguuran Scarab
+  name_cn: 卡古兰圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: kalguuran-scarab
+- item_uuid: b15facbb03713d8b9d13d73c21f4405c
+  name_en: Kalguuran Scarab Of Enriching
+  name_cn: 富足之卡古兰圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: kalguuran-scarab-of-enriching
+- item_uuid: 41891e66cfc30131e33a87ad3828c40e
+  name_en: Kalguuran Scarab Of Guarded Riches
+  name_cn: 森严重宝之卡古兰圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: kalguuran-scarab-of-guarded-riches
+- item_uuid: c2160997a6954dbe5aa65ea42ac6cc09
+  name_en: Legion Scarab Of Command
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: legion-scarab-of-command
+- item_uuid: 77324415df51e209ba0183be327a6e76
+  name_en: Legion Scarab Of Officers
+  name_cn: 军官之军团圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: legion-scarab-of-officers
+- item_uuid: 89576d6e360e1f74cc83f40dd164692d
+  name_en: Ritual Scarab Of Abundance
+  name_cn: 丰沛之仪式圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ritual-scarab-of-abundance
+- item_uuid: 1c9f40fa5a485fc273c0479154015207
+  name_en: Ritual Scarab Of Corpses
+  name_cn: 尸骸之仪式圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ritual-scarab-of-corpses
+- item_uuid: 8a5af503596b85ecc5adbab771669bc2
+  name_en: Ritual Scarab Of Wisps
+  name_cn: 鬼灵之仪式圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ritual-scarab-of-wisps
+- item_uuid: 644612bf74ebde425e11703e0ee234fc
+  name_en: Scarab Of Divinity
+  name_cn: 神性之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-divinity
+- item_uuid: e8271468d4a511aff3a0797bb30505ba
+  name_en: Scarab Of Monstrous Lineage
+  name_cn: 庞大世系之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-monstrous-lineage
+- item_uuid: 251398f60b4be0b18b5561fa815b5f40
+  name_en: Scarab Of Wisps
+  name_cn: 鬼灵之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-wisps
+- item_uuid: bb5f4ef25a6a24d610b6331c2b738bc0
+  name_en: Sulphite Scarab
+  name_cn: 亚硫酸圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: sulphite-scarab
+- item_uuid: 942a8927285bd3e19f736a04d40febc8
+  name_en: Sulphite Scarab Of Fumes
+  name_cn: 烟尘之亚硫酸圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: sulphite-scarab-of-fumes
+- item_uuid: ed58e7783ba94b9bcaa4811a8c045f5d
+  name_en: Torment Scarab Of Peculiarity
+  name_cn: 怪奇之苦痛圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: torment-scarab-of-peculiarity
+- item_uuid: ac21d87e661a02c0e83c627467930345
+  name_en: Trarthan Scarab
+  name_cn: 特拉特斯圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: trarthan-scarab
+- item_uuid: 3dd1fba57436ef4dbdee0637852b279c
+  name_en: Trarthan Scarab Of Renown
+  name_cn: 威名之特拉特斯圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: trarthan-scarab-of-renown
+- item_uuid: bdb6d3587cf7267ebbcdf875447179b1
+  name_en: Ultimatum Scarab Of Catalysing
+  name_cn: 催化之致命贪婪圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ultimatum-scarab-of-catalysing
+- item_uuid: c27ea4c9aea6b47ca7db256675f5357a
+  name_en: Ultimatum Scarab Of Inscription
+  name_cn: 战书之致命贪婪圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ultimatum-scarab-of-inscription
+- item_uuid: d0c033c1cfee554effa437d8ec2111f3
+  name_en: Delirium Scarab
+  name_cn: 惊悸迷雾圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: delirium-scarab
+- item_uuid: c48e084c2c7480c388db0ca4302e4dd1
+  name_en: Delirium Scarab Of Mania
+  name_cn: 狂躁之惊悸迷雾圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: delirium-scarab-of-mania
+- item_uuid: ce6bc5a86cd6c017565a84be597f5ee7
+  name_en: Delirium Scarab Of Neuroses
+  name_cn: 神经之惊悸迷雾圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: delirium-scarab-of-neuroses
+- item_uuid: 2fb495cccd61c2e812f1cc8441e28862
+  name_en: Divination Scarab Of Pilfering
+  name_cn: 搜掠之神恩圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: divination-scarab-of-pilfering
+- item_uuid: 49de9dbdacea5085ffd8c0ab4276a7bc
+  name_en: Divination Scarab Of Plenty
+  name_cn: 充裕之神恩圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: divination-scarab-of-plenty
+- item_uuid: cb12fa77d6f678daecd71533587fe4fa
+  name_en: Domination Scarab Of Evolution
+  name_cn: 进化之支配圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: domination-scarab-of-evolution
+- item_uuid: faa84e04637f021258c160cf52851918
+  name_en: Domination Scarab Of Terrors
+  name_cn: 惊魂之支配圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: domination-scarab-of-terrors
+- item_uuid: ab20842ce03a01fd54d74f421ee5b4d5
+  name_en: Essence Scarab Of Calcification
+  name_cn: 钙化之精华圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-scarab-of-calcification
+- item_uuid: 506c9177b133b5458e692d836a465b32
+  name_en: Essence Scarab Of Stability
+  name_cn: 稳定之精华圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-scarab-of-stability
+- item_uuid: 814071a59cdc2579cee4b658a45018b8
+  name_en: Expedition Scarab Of Runefinding
+  name_cn: 觅符之先祖秘藏圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: expedition-scarab-of-runefinding
+- item_uuid: eb46886fe36519895e5ba006e143ce93
+  name_en: Expedition Scarab Of The Skald
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: expedition-scarab-of-the-skald
+- item_uuid: 0cb8cb2ab531a9a6baa0ad77f77a166a
+  name_en: Expedition Scarab Of Verisium Powder
+  name_cn: 维金之先祖秘藏圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: expedition-scarab-of-verisium-powder
+- item_uuid: 57e38e2a09604f618493cbfc2112ee10
+  name_en: Harvest Scarab Of Cornucopia
+  name_cn: 富饶之庄园圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: harvest-scarab-of-cornucopia
+- item_uuid: 448a0ea13ed9bc63767dcbe2dc22f1f8
+  name_en: Horned Scarab Of Tradition
+  name_cn: 传统之犄角圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: horned-scarab-of-tradition
+- item_uuid: f08e0dbb338396079ccbd434aca179c3
+  name_en: Incursion Scarab Of Invasion
+  name_cn: 侵入之穿越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: incursion-scarab-of-invasion
+- item_uuid: 290d611f32e68eb95c0f39dc6c958063
+  name_en: Incursion Scarab Of Timelines
+  name_cn: 时流之穿越圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: incursion-scarab-of-timelines
+- item_uuid: 9e77df444f26d1c0ce433587bd9f6d94
+  name_en: Influencing Scarab Of Conversion
+  name_cn: ''
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: influencing-scarab-of-conversion
+- item_uuid: 82a44c2dddd0c863c8e2acb4fb05e4be
+  name_en: Kalguuran Scarab Of Refinement
+  name_cn: 精炼之卡古兰圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: kalguuran-scarab-of-refinement
+- item_uuid: d4c6e2c621adcc3ef2d48ff8068f30a8
+  name_en: Legion Scarab
+  name_cn: 军团圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: legion-scarab
+- item_uuid: 349964e6e848ae88db08a3f796adc91e
+  name_en: Legion Scarab Of Eternal Conflict
+  name_cn: 永战之军团圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: legion-scarab-of-eternal-conflict
+- item_uuid: 1fa5e0c20939cd132c376c40fb68a4eb
+  name_en: Ritual Scarab Of Selectiveness
+  name_cn: 选择之仪式圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ritual-scarab-of-selectiveness
+- item_uuid: aff4a5aa247197c3467fab6b4fff70c1
+  name_en: Scarab Of Adversaries
+  name_cn: 强敌之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-adversaries
+- item_uuid: 586f60f6beaf4cf9554d596f328f2fdc
+  name_en: Scarab Of Radiant Storms
+  name_cn: 辉煌风暴之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-radiant-storms
+- item_uuid: 50ca9465e62adf8893bd1b486f07bd91
+  name_en: Scarab Of Stability
+  name_cn: 稳定之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-stability
+- item_uuid: 928c20bd344831c592f6ff4ad4b16c7f
+  name_en: Scarab Of The Dextral
+  name_cn: 右旋之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-the-dextral
+- item_uuid: 14c4a20e494206efd5cec5c6329c5866
+  name_en: Scarab Of The Sinistral
+  name_cn: 左旋之圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scarab-of-the-sinistral
+- item_uuid: 8a566acdea315304c9b0fefa5d1f46c0
+  name_en: Titanic Scarab
+  name_cn: 泰坦圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: titanic-scarab
+- item_uuid: 345962e46fa736180915fcc59aad5690
+  name_en: Titanic Scarab Of Legend
+  name_cn: 传奇之泰坦圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: titanic-scarab-of-legend
+- item_uuid: 0e44afd69253611e91a1f05a2a63860e
+  name_en: Titanic Scarab Of Treasures
+  name_cn: 宝藏之泰坦圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: titanic-scarab-of-treasures
+- item_uuid: 750e33904ae7707f3482f456b35bb7a9
+  name_en: Torment Scarab
+  name_cn: 苦痛圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: torment-scarab
+- item_uuid: caf92f1ff704aea37a279e475995283c
+  name_en: Torment Scarab Of Possession
+  name_cn: 附身之苦痛圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: torment-scarab-of-possession
+- item_uuid: 6cea245ce1d031e9062dcfa4ae350976
+  name_en: Trarthan Scarab Of Infamy
+  name_cn: 恶名之特拉特斯圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: trarthan-scarab-of-infamy
+- item_uuid: 798aab12f5d934a72ddbd8979bb24750
+  name_en: Trarthan Scarab Of Surprising Alliances
+  name_cn: 意外联盟之特拉特斯圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: trarthan-scarab-of-surprising-alliances
+- item_uuid: 8d477112bfc5c0cf036819041b53574e
+  name_en: Ultimatum Scarab
+  name_cn: 致命贪婪圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ultimatum-scarab
+- item_uuid: 626ba13c262554256fb7981b3ec9773e
+  name_en: Ultimatum Scarab Of Bribing
+  name_cn: 贿赂之致命贪婪圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ultimatum-scarab-of-bribing
+- item_uuid: 12208e6127976ff6af97e49b97b86dd9
+  name_en: Ultimatum Scarab Of Dueling
+  name_cn: 决斗之致命贪婪圣甲虫
+  item_type_en: Scarab
+  item_type_cn: 圣甲虫
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ultimatum-scarab-of-dueling

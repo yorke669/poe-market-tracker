@@ -1,0 +1,1383 @@
+meta:
+  league: Allflame
+  item_type: IncursionTemple
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:33Z'
+  total_items: 86
+items:
+- item_uuid: c529f232c44eb7202e04c66b7e60cc5f
+  name_en: Locus of Corruption (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: locus-of-corruption-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 2e4a9fb783d0354be29ca7c70a039ce1
+  name_en: Doryani's Institute (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: doryanis-institute-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: a76c2d3ac114be6a28a34ae1b84be8c9
+  name_en: Conduit of Lightning (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: conduit-of-lightning-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 129de259305d3dd4de1c3daab83d8fbb
+  name_en: Crucible of Flame (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: crucible-of-flame-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: f84a2fc9758c492d4bfffb42f1ea01f0
+  name_en: Warehouses (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: warehouses-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 52e0bf0cce74b96626aa985ccd67d316
+  name_en: Sadist's Den (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: sadists-den-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: a20393183a6a4c16cebc1b378177e225
+  name_en: Apex of Ascension (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: apex-of-ascension-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: c6e9680cb88236960d7784df1b9ef151
+  name_en: Shrine of Unmaking (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: shrine-of-unmaking-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 49ef0dc0ea387470cce6f04af11b20cb
+  name_en: Armourer's Workshop (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: armourers-workshop-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 849af07253b48c5f3b26407590b2e57a
+  name_en: Temple Nexus (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: temple-nexus-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 80f02c461d4a87824f0b37321504af1c
+  name_en: Guardhouse (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: guardhouse-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 87383d7e7f1cbf6fad59fe72f13bebe3
+  name_en: Hurricane Engine (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hurricane-engine-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 786de298fc2a8717d036fcf4d180118a
+  name_en: Surveyor's Study (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: surveyors-study-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: a59fc0ab9642e21efbf982e3db926622
+  name_en: Apex of Atzoatl
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: apex-of-atzoatl-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 8c7e952b1d6477ef5e3ce3a87d17c9c9
+  name_en: Torment Cells (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: torment-cells-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 66889feb9a10b97c2d5ad9bac71b801f
+  name_en: Poison Garden (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: poison-garden-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 04f1dd08cc2ba76c0ddbf3945e937c8e
+  name_en: Hybridisation Chamber (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hybridisation-chamber-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: efcc72e680c1cdf47eb12a37102b01e0
+  name_en: Office of Cartography (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: office-of-cartography-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 495e6f9f07d1cac3343cfe33ca98b066
+  name_en: Hall of Mettle (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-mettle-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: f889d62b9f9b8f04f5e111f9ffd09fc9
+  name_en: Museum of Artefacts (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: museum-of-artefacts-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: cfa146f344ae60dd25dfa238c2e922d5
+  name_en: Hall of War (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-war-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 24e429907cfa7f3e954e1138e86a5198
+  name_en: Hall of Offerings (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-offerings-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 88d67cf82e45dcf24a6f0e2877c2be85
+  name_en: Engineering Department (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: engineering-department-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 8361c4d6e5e8e44333f70f4234d4e9ab
+  name_en: Defense Research Lab (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: defense-research-lab-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: d5bac20dc1d15b7b458284b5e3065756
+  name_en: Flame Workshop (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: flame-workshop-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 95ba81f0e293278dbe8edb6978290af7
+  name_en: Court of Sealed Death (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: court-of-sealed-death-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: ca22305f02da6dd00b2a503c1289e177
+  name_en: Hall of Legends (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-legends-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 33977e44bfa80018eee8c341c1c625df
+  name_en: Toxic Grove (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: toxic-grove-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 6ced30509719af0cbc59ee0199dbb9a3
+  name_en: Throne of Atziri (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: throne-of-atziri-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: e09ceb6a8bf1036ac812821ab95fa94b
+  name_en: Halls
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: halls-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 5fb70e3daf9cbb751bbd53c0c1c2298c
+  name_en: Breach Containment Chamber (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: breach-containment-chamber-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 23c5d75cf54fa20ff8ce51067d02c876
+  name_en: Omnitect Reactor Plant (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: omnitect-reactor-plant-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 08fad8f8edccac6b2266a7c3c7085009
+  name_en: Shrine of Empowerment (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: shrine-of-empowerment-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 4284b07c4ea733e692fd3ebba17ea53a
+  name_en: Jeweller's Workshop (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: jewellers-workshop-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: b6e52845481357ce2af77b30c5c5dd6e
+  name_en: Omnitect Forge (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: omnitect-forge-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 892de9f24821b6185effbae8c9543d3b
+  name_en: Pools of Restoration (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: pools-of-restoration-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: cdf7ec62c6754419bcb1e9f4d7bdfd52
+  name_en: Lightning Workshop (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: lightning-workshop-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: f5b23349cdaed8c0d83a263e9dad5d96
+  name_en: Workshop (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: workshop-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 8057e72db1636c3ff3eac97469b3e98f
+  name_en: Treasury (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: treasury-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: afb500bb74d8d4482904bf06a46fa954
+  name_en: Automaton Lab (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: automaton-lab-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: c46e7654a3bf854ad98ea1554ba1aa97
+  name_en: Antechamber
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: antechamber-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: f5dfee94636417c3f2caef3c8e25ad74
+  name_en: Factory (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: factory-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 4e614cf47bdf41275ed943dc599c9120
+  name_en: Hall of Champions (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-champions-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 7de136987e5b728c164cb83affb0c6d4
+  name_en: Sanctum of Unity (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: sanctum-of-unity-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 01269b4c70740a0a2e670395ad416287
+  name_en: Trap Workshop (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: trap-workshop-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 5e0b41de5361e76839f9d28aedcf0dd8
+  name_en: Jewellery Forge (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: jewellery-forge-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: a366ac34b837cf4fa4101fcdd4f36e8a
+  name_en: Storage Room (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: storage-room-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 74733c226b81e14bd1bdc42157c22395
+  name_en: Arena of Valour (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: arena-of-valour-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: f7db75518b7f005ac229f4f11d752285
+  name_en: House of the Others (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: house-of-the-others-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 62ee4778c28dd7690a2c5647e160d02d
+  name_en: Torture Cages (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: torture-cages-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: a0ca53eb3e1c68952e345415433a9e09
+  name_en: Sparring Room (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: sparring-room-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 190a384e455b39639209f4a24dbe36f6
+  name_en: Passageways
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: passageways-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: e3dbdd8e7cd72260bbc750844aacac75
+  name_en: Glittering Halls (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: glittering-halls-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 3a515ed7d6c87cd3e521c7e3f15bca73
+  name_en: Chamber of Iron (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: chamber-of-iron-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: fc29ca14531862d7ebf43b5ca1c4554b
+  name_en: Banquet Hall
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: banquet-hall-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 75814b32dcaa9dbc07ca46a632eb2960
+  name_en: Sanctum of Vitality (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: sanctum-of-vitality-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 924266aac316483423cb567ad31fdb37
+  name_en: Explosives Room (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: explosives-room-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: b6ff7c34e8cc7ad9edc3c97c67b5f777
+  name_en: Wealth of the Vaal (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: wealth-of-the-vaal-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: a0b0804f33e987c7c8ac837c6ce6e918
+  name_en: Hatchery (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hatchery-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 7289352c5eb866c1bbb1da0de7903da9
+  name_en: Hall of Heroes (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-heroes-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 71a4e0b0c7262a2c8ad9ac52fcd37aaa
+  name_en: Temple Defense Workshop (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: temple-defense-workshop-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 102b8541377661044b785b6616604d6b
+  name_en: Armoury (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: armoury-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 923064f25c0db28abcf00eb7a2392424
+  name_en: Royal Meeting Room (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: royal-meeting-room-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: f17f923c573e6cffed1862c69a877b27
+  name_en: Barracks (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: barracks-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 20b9f6743b6deca973f686508b876a73
+  name_en: Strongbox Chamber (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: strongbox-chamber-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 44c2eaef3c6e77faaa8519a88f1e5846
+  name_en: Chasm
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: chasm-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 6d41849413cb2a7c5af5dc691ebf86a6
+  name_en: Vault (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: vault-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 89fe5017c77970718bfb717de8b81b3f
+  name_en: Demolition Lab (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: demolition-lab-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 46b558625cdfb1c55222e074a8fb606a
+  name_en: Pits
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: pits-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 9837c5e5e409f01764fcc601c0581432
+  name_en: Tempest Generator (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: tempest-generator-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 4149b550edfa48467f48341b8d2bca7e
+  name_en: Hall of Locks (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-locks-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 43afc8eb5ff2174c3ef0d099514f6a80
+  name_en: Storm of Corruption (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: storm-of-corruption-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 23f975589266e1a0680d87bfd0f2b59b
+  name_en: Sanctum of Immortality (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: sanctum-of-immortality-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 12f54c2c7701c7fa83760cf40090a8b9
+  name_en: Hall of Lords (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: hall-of-lords-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: c8b3712cf5d631ec2dcb3c8b2b2c8786
+  name_en: Cellar
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: cellar-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: e8c2fed2aa89b02a346829fbb748a00d
+  name_en: Anomaly Research Lab (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: anomaly-research-lab-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 1777419a4709f1abb2b84b01a8a6f880
+  name_en: Department of Thaumaturgy (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: department-of-thaumaturgy-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 656de183b80796c49a164f58723281d3
+  name_en: Sacrificial Chamber (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: sacrificial-chamber-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 45fe5d67f3a5f30b81937e6fce7e5066
+  name_en: Catalyst of Corruption (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: catalyst-of-corruption-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: bf2675d5d3a2ee4b02745f296da4d9a2
+  name_en: Tombs
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: tombs-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 99f89fdce6880eb611fdb8f56781a6d4
+  name_en: Cultivar Chamber (Tier 2)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: cultivar-chamber-tier-2-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 6b3ea59494509d14de4d7c350d93f156
+  name_en: Cloister
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: cloister-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: 9312b5728e2962248fc4755812a05532
+  name_en: Tunnels
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: tunnels-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: a9ee5c2ba80a59cff8e62619c9963de0
+  name_en: Atlas of Worlds (Tier 3)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: atlas-of-worlds-tier-3-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: bc06da093217560ac190c94013ff2359
+  name_en: Corruption Chamber (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: corruption-chamber-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null
+- item_uuid: e8649791cdb81dd5736fd19ab20b3f55
+  name_en: Gemcutter's Workshop (Tier 1)
+  name_cn: ''
+  item_type_en: IncursionTemple
+  item_type_cn: 阿尔瓦神庙
+  category: item
+  base_type: Chronicle of Atzoatl
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGVNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9be10cc6b3/TempleMap.png
+  details_id: gemcutters-workshop-tier-1-temple
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 5
+  item_type: null

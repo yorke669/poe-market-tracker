@@ -1,0 +1,87 @@
+meta:
+  league: Allflame
+  item_type: UniqueTincture
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:06Z'
+  total_items: 5
+items:
+- item_uuid: ea0b4f139aa31844c04177c4fd1eceb1
+  name_en: Mightblood Ire
+  name_cn: 威血之怒
+  item_type_en: UniqueTincture
+  item_type_cn: 暗金酊剂
+  category: item
+  base_type: Ironwood Tincture
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRmxhc2tzL1VuaXF1ZUlyb253b29kIiwidyI6MSwiaCI6Miwic2NhbGUiOjF9XQ/204dc321f7/UniqueIronwood.png
+  details_id: mightblood-ire-tincture
+  level_required: 18
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Tincture
+- item_uuid: 760fe446efea272cc2e106ea1b58c797
+  name_en: The Battle Within
+  name_cn: 内心之争
+  item_type_en: UniqueTincture
+  item_type_cn: 暗金酊剂
+  category: item
+  base_type: Oakbranch Tincture
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRmxhc2tzL1VuaXF1ZU9ha2JyYW5jaCIsInciOjEsImgiOjIsInNjYWxlIjoxfV0/3200ef2d9b/UniqueOakbranch.png
+  details_id: the-battle-within-tincture
+  level_required: 60
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Tincture
+- item_uuid: d223d7fa73ac487eb4b236b095959b66
+  name_en: Grasping Nightshade
+  name_cn: 夺命龙葵
+  item_type_en: UniqueTincture
+  item_type_cn: 暗金酊剂
+  category: item
+  base_type: Sporebloom Tincture
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRmxhc2tzL1VuaXF1ZVNwb3JlYmxvb20iLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MX1d/7b26d28408/UniqueSporebloom.png
+  details_id: grasping-nightshade-tincture
+  level_required: 52
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Tincture
+- item_uuid: a1fd32fcb5f09d445d7f393b4af50e07
+  name_en: Sap of the Seasons
+  name_cn: 四季之侵
+  item_type_en: UniqueTincture
+  item_type_cn: 暗金酊剂
+  category: item
+  base_type: Prismatic Tincture
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRmxhc2tzL1VuaXF1ZVByaXNtYXRpYyIsInciOjEsImgiOjIsInNjYWxlIjoxfV0/9aaf6a2505/UniquePrismatic.png
+  details_id: sap-of-the-seasons-tincture
+  level_required: 18
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Tincture
+- item_uuid: a1ed7171b9f354fbf52a5e952499164a
+  name_en: Wildfire Phloem
+  name_cn: 野火韧皮
+  item_type_en: UniqueTincture
+  item_type_cn: 暗金酊剂
+  category: item
+  base_type: Ashbark Tincture
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRmxhc2tzL1VuaXF1ZUFzaGJhcmsiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MX1d/2805cb697f/UniqueAshbark.png
+  details_id: wildfire-phloem-tincture
+  level_required: 32
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Tincture

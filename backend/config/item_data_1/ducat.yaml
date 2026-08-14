@@ -1,0 +1,117 @@
+meta:
+  league: Allflame
+  item_type: Ducat
+  source: poe.ninja
+  generated_at: '2026-08-14T08:29:35Z'
+  total_items: 11
+items:
+- item_uuid: 0b268840c031cf2f37026c48a8cae22c
+  name_en: Brinehooks Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: brinehooks-ducat
+- item_uuid: 8eacda78dc65cd52676cf2503097f0e2
+  name_en: Katakohis Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: katakohis-ducat
+- item_uuid: 19b698bdc15295743b398e7db57292cc
+  name_en: Kisharas Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: kisharas-ducat
+- item_uuid: f924f9895fa5ac52d65a08cfb6d62ac5
+  name_en: Merricks Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: merricks-ducat
+- item_uuid: dae6a381cca5db6c1cbb122155af3600
+  name_en: Rotmothers Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: rotmothers-ducat
+- item_uuid: 0790e0312c4bf17353fd2a2540fb1f64
+  name_en: The Changelings Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: the-changelings-ducat
+- item_uuid: bc8d1277d8fcfc03f0b9689252e538f3
+  name_en: Tzamotos Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tzamotos-ducat
+- item_uuid: e3eaa7883fe47b5833845c5f0b93648e
+  name_en: Ukatoas Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: ukatoas-ducat
+- item_uuid: c3b09645e9fa9b750aef5b122b6b1079
+  name_en: Cyaxans Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: cyaxans-ducat
+- item_uuid: 0b1c8227d169aaeaea54d6809bf08f81
+  name_en: Telesias Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: telesias-ducat
+- item_uuid: cec7f1ec0eb0627b486481a4b5fbdcc9
+  name_en: The Genteels Ducat
+  name_cn: ''
+  item_type_en: Ducat
+  item_type_cn: 纪念币
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: the-genteels-ducat

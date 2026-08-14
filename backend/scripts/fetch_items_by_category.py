@@ -18,7 +18,7 @@ import yaml
 
 BASE = "https://poe.ninja"
 CONFIG_PATH = Path("config/item_data/categories.yaml")
-OUTPUT_DIR = Path("config/item_data")
+OUTPUT_DIR = Path("config/item_data_1")
 
 
 def load_categories() -> dict:

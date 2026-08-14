@@ -1,0 +1,23 @@
+meta:
+  league: Allflame
+  item_type: BlightRavagedMap
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:23Z'
+  total_items: 1
+items:
+- item_uuid: 4711a2298ba8953da207d05a728a6d3d
+  name_en: Blight-ravaged Map (Tier 16)
+  name_cn: ''
+  item_type_en: BlightRavagedMap
+  item_type_cn: 枯疫地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibXViIjp0cnVlfV0/5675b49373/MapNumbers16.png
+  details_id: blight-ravaged-map-tier-16-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null

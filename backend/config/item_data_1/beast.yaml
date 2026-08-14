@@ -1,0 +1,3511 @@
+meta:
+  league: Allflame
+  item_type: Beast
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:55Z'
+  total_items: 219
+items:
+- item_uuid: d4f14dff26a4de926cb7a55993800bc3
+  name_en: Gravel Eater
+  name_cn: 苍空眼镜蛇
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sand Spitters|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: gravel-eater
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: fadb425b46822f6d0ddecc020e6f30db
+  name_en: Black Mórrigan
+  name_cn: 黑羽之莫丽根
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goliaths|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: black-morrigan
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 942077c88354539440e27b7269647706
+  name_en: Parasite
+  name_cn: 食腐虫后
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Parasites|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: parasite
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: dbc147a9231376abedd6d7ab19616d53
+  name_en: Goatman Fire-raiser
+  name_cn: 嫉妒之心
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goat Shamans|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: goatman-fire-raiser
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 895873fab98d69689c5423d402aa7371
+  name_en: Fenumal Plagued Arachnid
+  name_cn: 暗夜异蛛
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumal-plagued-arachnid
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: dbee864b76b431598bc6035de7b2e33c
+  name_en: Craicic Croaker
+  name_cn: 深海鸣蛙
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gem Frogs|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-croaker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 03fa1c2b7315497f3718a5c68612f7b8
+  name_en: Crypt Ambusher
+  name_cn: 雄健恐喙
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: crypt-ambusher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 87876207bb7e732c207b56a1f532b88f
+  name_en: Wild Bristle Matron
+  name_cn: 荒野母兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: wild-bristle-matron
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4b2f1d06baffa89f029101026f7339f8
+  name_en: Wild Hellion Alpha
+  name_cn: 荒野头狼
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: wild-hellion-alpha
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a20ada1da145f090ef6479a8da263674
+  name_en: Farrul, First of the Plains
+  name_cn: 大地初子 法瑞尔
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farrul-first-of-the-plains
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 291334feab6565495fd89e5576ea8c5d
+  name_en: Sand Skitterer
+  name_cn: 暗夜收割者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Leapers|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: sand-skitterer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 2d8bd82c23980b08e4ffd5b760045b84
+  name_en: Primal Crushclaw
+  name_cn: 原始利爪
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: primal-crushclaw
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c915774bbd61a53c44d60d613af89430
+  name_en: Fenumus, First of the Night
+  name_cn: 暗夜初子 费努姆斯
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumus-first-of-the-night
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: c9f592e3504b93e7f4e0c094af36b444
+  name_en: Craiceann, First of the Deep
+  name_cn: 深海初子 克林斯昂
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craiceann-first-of-the-deep
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 86897aa9f0813752ffdbee9bc2298bd6
+  name_en: Primal Cystcaller
+  name_cn: 原始囊行
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: primal-cystcaller
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ab2b6b82a6fa41197127469fa1e11eb8
+  name_en: Wild Brambleback
+  name_cn: 荒野荆背
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Ape Chieftains|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: wild-brambleback
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 428f7eea9f77496072929693de6b77de
+  name_en: Vivid Vulture
+  name_cn: 活性匿者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Vultures|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: vivid-vulture
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b3b1f671424c045351613929407a630e
+  name_en: Ravenous Parasite
+  name_cn: 传奇神盗罗格斯
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Parasites|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: ravenous-parasite
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 7c51cc40b4e434b2b23cb0a4157260a2
+  name_en: Escaped Rhex
+  name_cn: 受制地狱犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhexes|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: escaped-rhex
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 08b82010b6ae173dde6f365fa9bdcc31
+  name_en: Vicious Hound
+  name_cn: 裂界之仆 反刍鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Pitbulls|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: vicious-hound
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9360e292c8d8126a76018f58af0ef391
+  name_en: Saqawal, First of the Sky
+  name_cn: 苍空初子 萨奇沃
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawal-first-of-the-sky
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: fe3d5b4886953c37656b23e7921330a1
+  name_en: Sand Scorpion
+  name_cn: 活性匿者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Scorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: sand-scorpion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 93af822583249866cda88b7ba11d7daf
+  name_en: Vivid Watcher
+  name_cn: 活性哨兵
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Watchers|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: vivid-watcher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 436b743091ec869f43487d924c1d835a
+  name_en: Brooding Tarantula
+  name_cn: 食腐者葛纳
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: brooding-tarantula
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ee54394aa4222584dfa52c1f5ecd9fd8
+  name_en: Vaal Recluse
+  name_cn: 枯骨恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: vaal-recluse
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 8cc9027852ce3cc530c1326807baf7e8
+  name_en: Infested Serpent
+  name_cn: 寂静之梦娜迪雅
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-serpent
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a6238056097e27001c6b6e89d17c246a
+  name_en: Goatman Stomper
+  name_cn: 利爪射手
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: goatman-stomper
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4f63b4982018ed6f6d8dee0c45985f0b
+  name_en: Tunnelfiend
+  name_cn: 受感染的野兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Plummeting Ursae|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: tunnelfiend
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c442afa713039d9037763dc4a149dd6f
+  name_en: Sand Serpent
+  name_cn: 自然之回音
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: sand-serpent
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 80d9322826c7953c51b9b053f164eab2
+  name_en: Rooster Demon
+  name_cn: 洞穴兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Cockerels|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: rooster-demon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: fd59193864eaab024a29727fd3723795
+  name_en: Enraptured Crab
+  name_cn: 枯骨野兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: enraptured-crab
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 6fb4a8af769864a2949dab9aeec53c8f
+  name_en: Farric Tiger Alpha
+  name_cn: 大地巨虎
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Tigers|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-tiger-alpha
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 897645fa837ff9a88c5cf09aed6ce33d
+  name_en: Craicic Squid
+  name_cn: 深海墨鱼
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sea Witches|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-squid
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 10c4f65f0779b5c109ec0a5e72d03bfa
+  name_en: Chrome-touched Croaker
+  name_cn: 战斗公牛
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gem Frogs|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: chrome-touched-croaker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a695d83ab4ac13030a03c76774c04cdd
+  name_en: Chimeric Croaker
+  name_cn: 海之雄狮娜萨
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gem Frogs|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: chimeric-croaker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: d8d221c735b5d64253ca9fb1b655a1c6
+  name_en: Chrome-infused Croaker
+  name_cn: 监狱看守者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gem Frogs|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: chrome-infused-croaker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b5009b6bb5e094038b55e5cd948de4b2
+  name_en: Scalding Arachnid
+  name_cn: 黑溜溜的章鱼哥
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Arachnoscorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: scalding-arachnid
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c9e6fe1321c5781d6f1af561eb6bb492
+  name_en: Hybrid Arachnid
+  name_cn: 章鱼哥
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Arachnoscorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: hybrid-arachnid
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 6be4611eba32838bbfba9804650b7803
+  name_en: Mountain Lynx
+  name_cn: 暴炎兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Lynxes|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: mountain-lynx
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 2ccc39e75fec77c4b52103da68677793
+  name_en: Maternal Rhex
+  name_cn: 被奴役的地狱犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhexes|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: maternal-rhex
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 93d22d658e5e4108a8c5daf772b826f7
+  name_en: Carnage Ape
+  name_cn: 污泥食腐虫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: carnage-ape
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 82fd5723717a715d5a53bb02ead27b1a
+  name_en: Carnage Chieftain
+  name_cn: 白刃宗师
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Ape Chieftains|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: carnage-chieftain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9ddd8cbf66c93582887e862f5c736ce5
+  name_en: Plagued Arachnid
+  name_cn: 分裂寄生虫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: plagued-arachnid
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a5ea3b975e1dfd20d5b9876f07837a96
+  name_en: Wild Rhex
+  name_cn: 山王地狱犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhexes|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: wild-rhex
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 0e7aa38e0e6dcac41788a9e68c2999fb
+  name_en: Sulphurspawn
+  name_cn: 桑特
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Lurchers|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: sulphurspawn
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a9a5bae93738b45601766d24a26c90cf
+  name_en: Waste Lurcher
+  name_cn: 突变的育雏女王
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Lurchers|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: waste-lurcher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: f56161c1cdbd7fc16cede1cba1c6eaaa
+  name_en: Infested Crab
+  name_cn: 腐化兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-crab
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: d9015723df08d8f8b00f8e5ae8005208
+  name_en: Dread Primate
+  name_cn: 熔岩猎犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: dread-primate
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 3e8382c26032ddbacbac5554bf4b5159
+  name_en: Blood Ape
+  name_cn: 刃牙
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: blood-ape
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c92b83c8d047f1cabdbf39a5ef9cc42e
+  name_en: Vaulting Croaker
+  name_cn: 王卫精英
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gem Frogs|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: vaulting-croaker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 1e1196e33845d7a2f287833d86aac5b1
+  name_en: Singing Siren
+  name_cn: 冰雪巨狼
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sea Witches|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: singing-siren
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ac97133dd493f3182d1a668cff473170
+  name_en: Merveil's Blessed
+  name_cn: 风雪巨狼
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sea Witches|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: merveils-blessed
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c29b92fcae2919af5748cbcee0241b3b
+  name_en: Snow Wolf
+  name_cn: 烈炎地狱犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Wolves|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: snow-wolf
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 93ccb90a6bdcd5688b582365a9c34727
+  name_en: Freezing Wolf
+  name_cn: 废墟地狱犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Wolves|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: freezing-wolf
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 055ace9c4f890504d000dc3c24d28fdc
+  name_en: Infested Maw
+  name_cn: 血面酋长
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Maws|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-maw
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 138ad4c665e2a659141498867f4015e0
+  name_en: Brine Vassal
+  name_cn: 丛林反刍鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Octopuses|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: brine-vassal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b0bf54cd93bbb34891ca671a16011d52
+  name_en: Adolescent Rhex
+  name_cn: 山王地狱犬领袖 阿尔法
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhexes|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: adolescent-rhex
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b6d009aea45c27ddc688a74ae52c57ff
+  name_en: Purge Hound
+  name_cn: 正义之视
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hounds|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: purge-hound
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c505caedb6517c4cee7a798c4fbf0371
+  name_en: Ink Spinner
+  name_cn: 瑟拉西亚
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: ink-spinner
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 448a15a3136c4d8fe3750763e66f5a36
+  name_en: Stygian Ape
+  name_cn: 图克哈玛的鹰犬莱哈拉
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: stygian-ape
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 5fdf4fdf7fbff5b45ac9e93c00226d90
+  name_en: Rotting Vulture
+  name_cn: 蟹巢之母
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Vultures|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: rotting-vulture
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e425531c0e199cd6f7d47a70d99c31fa
+  name_en: Fury Hound
+  name_cn: 受疫之爪
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Karui Hounds|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fury-hound
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9039bd3691ea2c48d13b30249cd107ff
+  name_en: Pitbull Demon
+  name_cn: 狂食反刍鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Pitbulls|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: pitbull-demon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 3e85d61148cacb8d6ffa93245958893f
+  name_en: Filth Maw
+  name_cn: 巨猿血祖
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Maws|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: filth-maw
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 19e4388710f7961e9ebfabd237aa153b
+  name_en: Flame Hellion
+  name_cn: 嗜血猩红
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: flame-hellion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 57a4c5029ae927d9233fbde1a2312607
+  name_en: Mountain Hellion
+  name_cn: 受感染的伏击者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: mountain-hellion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 5fcc5194a109ae0eefc56390f0310a4e
+  name_en: Alpine Devil
+  name_cn: 弃魂之女
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: alpine-devil
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 392a11d6ef167fb75026c43b98ca20f1
+  name_en: Bearded Devil
+  name_cn: 野蛮巨蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bearded-devil
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9b170c7055bfb2574e43abd758ed036a
+  name_en: Merveil's Attendant
+  name_cn: 食魂者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sea Witches|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: merveils-attendant
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 514d482a4bd5f07214e89b04d7f68a9f
+  name_en: Hill Devil
+  name_cn: 破道王子
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: hill-devil
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 99d2b73599be1b7383d6cd1e086b47df
+  name_en: Host Chieftain
+  name_cn: 冥缶之巫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Ape Chieftains|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: host-chieftain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9cf50cb0190fd1b54609684466548183
+  name_en: Porcupine Goliath
+  name_cn: 宝藏守护者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goliaths|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: porcupine-goliath
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 21dea1e544c315cd064c250f6ca47626
+  name_en: Infested Tunnelfiend
+  name_cn: 复苏的受感染野兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Plummeting Ursae|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-tunnelfiend
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 58aa43cac952b294b39ca71f73891c68
+  name_en: Blood Chieftain
+  name_cn: 憎恨梦魇
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Ape Chieftains|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: blood-chieftain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: bc94c4977947eca752f7364078964132
+  name_en: Goatman
+  name_cn: 石喙战禽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: goatman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: f4b237af2c5d0a61336b089f9c3877c6
+  name_en: Bearded Shaman
+  name_cn: 偏见之心
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goat Shamans|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bearded-shaman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: d713f56e2970ef3a5b8d26d49d9ed2b3
+  name_en: Chrome-infused Goliath
+  name_cn: 秘术吞噬者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goliaths|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: chrome-infused-goliath
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 32cb9b78bf8d3627904f7fa9390c9f9f
+  name_en: Gluttonous Gull
+  name_cn: 恶臭裂齿兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Retches|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: gluttonous-gull
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 361fac08de44049d05e283be47aa6316
+  name_en: Avian Retch
+  name_cn: 疯狂的裂齿兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Retches|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: avian-retch
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 662a56eb45719b3317e4083ad861ff17
+  name_en: Mindless Scavenger
+  name_cn: 沙地跳虫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Vultures|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: mindless-scavenger
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 675d2a6898770001ea3a311d1c619c12
+  name_en: Chrome-infused Chimeral
+  name_cn: 无用之角
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Chimerals|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: chrome-infused-chimeral
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 20e78583681b88358cc69d12d8c88e9c
+  name_en: Devourer
+  name_cn: 苍空反刍鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Devourers|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: devourer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e09b310464a70928728efa900b37b752
+  name_en: Granite Eater
+  name_cn: 深海守望者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sand Spitters|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: granite-eater
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 6902573ce332fc7c82d3b85cf79215f9
+  name_en: Cave Skitterer
+  name_cn: 阴暗恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: cave-skitterer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e36bd99b537a9b140df05bb81ab08a20
+  name_en: Sewage Crawler
+  name_cn: 大地巨狼
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sand Spitters|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: sewage-crawler
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 82fb86478536e923b570750c407d8cee
+  name_en: Venomous Spawn
+  name_cn: 镀金寄生虫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spawn|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: venomous-spawn
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 580b58f53094fb300f630048e5797942
+  name_en: Webbed Spider
+  name_cn: 始祖恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: webbed-spider
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 2d4c5e12b41190b875add695e47ac82a
+  name_en: Virulent Spider
+  name_cn: 权利猎人德里克
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: virulent-spider
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 7a35cca13f5aee464209dd29f6a11d89
+  name_en: Dune Hellion
+  name_cn: 地下邪兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: dune-hellion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 7efb3bbcd465a901a10a1f94728b5580
+  name_en: Arakaali's Daughter
+  name_cn: 腐化的恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: arakaalis-daughter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c0195d36eb54a342508b2dba9c8a29cb
+  name_en: Enraptured Arachnid
+  name_cn: 恶颜巨犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: enraptured-arachnid
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ec42575b905a4c0931cdf079ea90f785
+  name_en: Corrupted Arach
+  name_cn: 旱地恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: corrupted-arach
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 5f890a0b4783e27b64b00755a7b6e127
+  name_en: Barrow Ape
+  name_cn: 梦魇食腐虫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: barrow-ape
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b81c103e380baf8e9e12d47e787b9e2d
+  name_en: Goatman Shaman
+  name_cn: 千人斩安布里奥斯
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goat Shamans|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: goatman-shaman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4a06e39e2e60556a6387c822b1ff6e09
+  name_en: Shackled Hellion
+  name_cn: 超灵之体
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: shackled-hellion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 60587745b4baf77b24e42bc5ec86a9eb
+  name_en: Swarthy Mollusc
+  name_cn: 血月之灵印提
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Octopuses|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: swarthy-mollusc
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 1e1331670308cd83bd63991fbc131c43
+  name_en: Vicious Parasite
+  name_cn: 梦魇腐食者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Parasites|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: vicious-parasite
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: eca1af4e30491af6485b1f3b3989a114
+  name_en: Mountain Hellion Alpha
+  name_cn: 堕落幼爪
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: mountain-hellion-alpha
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a4d4ccb85ea8ed51a89e6f23f7705e95
+  name_en: Avalanche Rider
+  name_cn: 玫红女妖
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Bulls|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: avalanche-rider
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4927c0da9dc0e11fad3fc69fde78c11d
+  name_en: Spindle Spider
+  name_cn: 腐生恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: spindle-spider
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b5749424c0058bd4b5e2b7aef1f2fc26
+  name_en: Enslaved Hellion
+  name_cn: 堕落之爪
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: enslaved-hellion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a5ad3111b1740d30e598ea4ab62b9000
+  name_en: Fetid Maw
+  name_cn: 疯狂的酋长
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Maws|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fetid-maw
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b76188b18537043645126b432e1cf1be
+  name_en: Crustacean Sniper
+  name_cn: 暗夜异蛛
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sand Spitters|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: crustacean-sniper
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 483ee9d70d187ab84410abad1fb08f85
+  name_en: Feral Chimeral
+  name_cn: 狂战者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Chimerals|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: feral-chimeral
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 22fabe472edcfaed8ca7ddec6255af5d
+  name_en: Plumed Chimeral
+  name_cn: 巨石牛魔像
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Chimerals|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: plumed-chimeral
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 5e788eaf5446522d42cbf9c5df980597
+  name_en: Chrome-touched Chimeral
+  name_cn: 公鸡小恶魔
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Chimerals|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: chrome-touched-chimeral
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 54cd4107a06d8776b0758995c2a9cfad
+  name_en: Noxious Tarantula
+  name_cn: 腐败恐喙
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: noxious-tarantula
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 0c1a45ec301cb91c7d453be28f0e51db
+  name_en: Infested Ape
+  name_cn: 战争猎犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-ape
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4166fb8611b7a63f3eca4236e8943c00
+  name_en: Plated Parasite
+  name_cn: 灼眼者普利斯
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Parasites|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: plated-parasite
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c91db470c7bd31b1e65ac6721698e54f
+  name_en: Forest Beast
+  name_cn: 奥瑞亚的复仇
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: forest-beast
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: d1e3d21f08c2386f2cf15b451255dbf4
+  name_en: Fighting Bull
+  name_cn: 麦西尔
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Bulls|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fighting-bull
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ccf93cd1f3ba05fc919987203eca2a9d
+  name_en: Night Adder
+  name_cn: 血面狂猿
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: night-adder
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: cf34836af43d2bb16e713c71dec5520f
+  name_en: Merveil's Retainer
+  name_cn: 瓦瑟瑞斯
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sea Witches|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: merveils-retainer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 145ccfe088551cb45a6059a47aae73c3
+  name_en: Host Cobra
+  name_cn: 冥渡狂猿
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: host-cobra
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 716feec632b2cef244ae39e7d4b3120c
+  name_en: Sulphuric Scorpion
+  name_cn: 活性哨兵
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Scorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: sulphuric-scorpion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 8657df0725eb5396b069d7e40f3b332e
+  name_en: Black Scorpion
+  name_cn: 原始利爪
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Scorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: black-scorpion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 78400c701374c2f925263943a9ab669d
+  name_en: Sand Leaper
+  name_cn: 深海喷砂爪蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Leapers|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: sand-leaper
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 82a9e65043addb775271a3f016823cc4
+  name_en: Soulless Watcher
+  name_cn: 远古吞噬者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Watchers|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: soulless-watcher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 02603dbeeadf24eae5dd0d1fce0b047d
+  name_en: Rooster Fiend
+  name_cn: 白色巨兽的骸骨
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Cockerels|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: rooster-fiend
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 3b564d277f8f2dc7305b23a473a9f775
+  name_en: Carrion Swarmer
+  name_cn: 达莫伊
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Carrion Insects|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: carrion-swarmer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a9ab1f34db86945d4ce461fa49bc6f12
+  name_en: Infested Vulture
+  name_cn: 食砾爪蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Vultures|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-vulture
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4d9e3873d9706af5f71f52a3f747c56c
+  name_en: Dirt Scrabbler
+  name_cn: 大地深邃猎犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Leapers|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: dirt-scrabbler
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 1cde5a957adee10f8cae08e53191e9be
+  name_en: Slimy Nemesis
+  name_cn: 噬脑虫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spawn|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: slimy-nemesis
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 88a059ed41d7d7dfd19ce8e198f43fe4
+  name_en: Alpine Shaman
+  name_cn: 光明克星阿尔碧斯
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goat Shamans|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: alpine-shaman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 34f1cf8c4caca0c3230da526a0db7aea
+  name_en: Colossus Crusher
+  name_cn: 风暴之使
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: colossus-crusher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 55ae6effb2b78b6b1036f952d92db9d4
+  name_en: Bleached Crawler
+  name_cn: 丛林巨兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bleached-crawler
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 2bd57cd74a8c44ee7b42b8c30ab45b58
+  name_en: Bearded Skycaller
+  name_cn: 堕影女王
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goat Shamans|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bearded-skycaller
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4613c29df5b15114ace71bc5aabdca99
+  name_en: Dust Scrabbler
+  name_cn: 深海寄生者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Leapers|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: dust-scrabbler
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 38cb37eb8d5203553982453af13174bc
+  name_en: Predatory Scorpion
+  name_cn: 原始鸟母
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Scorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: predatory-scorpion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: edf54e67a321de7fa44e2083ce57e5b7
+  name_en: Obsidian Eater
+  name_cn: 大地巨虎
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sand Spitters|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: obsidian-eater
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ba2300a0fce88a3ae62e0bf2f91663a7
+  name_en: Infested Skitterer
+  name_cn: 苍空恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Leapers|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-skitterer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ad4785a44473ca71d8b08edbbe8b4058
+  name_en: Bone Rhoa
+  name_cn: 大地羊人
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bone-rhoa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 7a19d5c10185f5549fdf53ba6d17efee
+  name_en: Plummeting Ursa
+  name_cn: 毁甲巨兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Plummeting Ursae|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: plummeting-ursa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 374ab80aed8cc166ce08f1154c655b42
+  name_en: Merveil's Favoured
+  name_cn: 荒野头狼
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sea Witches|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: merveils-favoured
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b737a757a387228d1507bb329cc61fbc
+  name_en: Spitting Parasite
+  name_cn: 苍灰君王
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Parasites|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: spitting-parasite
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: daac6d38ad36594eed683d8450853f61
+  name_en: Elder-Blessed Rhoa
+  name_cn: 大地冰霜地狱巨犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: elder-blessed-rhoa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c236b0c1cec858bdffb41172899e85c4
+  name_en: Talon Archer
+  name_cn: 碎骨兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Cockerels|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: talon-archer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 93204cb49af721a127ce80bb7a577c83
+  name_en: Bone Cruncher
+  name_cn: 九头蛇守卫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bone-cruncher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 58b66818ebca16b21abd6f4bc1fe91c4
+  name_en: Cursed Spawn
+  name_cn: 首席操灵者希西克
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spawn|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: cursed-spawn
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 676fcc015d937344c870c25ff086fc54
+  name_en: Grazing Taurus
+  name_cn: 白色巨兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Bulls|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: grazing-taurus
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: cba226e533f64da48f95c02a4c6e37eb
+  name_en: Infested Rhoa
+  name_cn: 深海鸣蛙
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-rhoa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 449d866a3586520d2f58ab6eccf5dc60
+  name_en: Bramble Cobra
+  name_cn: 感染狂猿
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bramble-cobra
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: fb94d78d30fec88a5277a11fd93c3177
+  name_en: Elder-Blessed Hellion
+  name_cn: 受疫地下邪兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: elder-blessed-hellion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b484e2fba21e93b6de11388958d99b85
+  name_en: Leaping Spider
+  name_cn: 裂界之仆 恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: leaping-spider
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 275259d52ac4961ceb39ffcf32fe85a4
+  name_en: Corrupted Rhoa
+  name_cn: 大地烈炎地狱巨犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: corrupted-rhoa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: f64b0dbe1a0e1de0b2951a171ac07df9
+  name_en: Chrome-touched Goliath
+  name_cn: 吞噬者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goliaths|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: chrome-touched-goliath
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b8cb5e796281b4a836af29efbe1be4d5
+  name_en: Thicket Hulk
+  name_cn: 凤凰守卫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: thicket-hulk
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 07d2045e34d740e6cb96b90409c25f43
+  name_en: Scavenging Vulture
+  name_cn: 奎特西
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Vultures|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: scavenging-vulture
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b511f2c3f6a09dd68885879a5b596c22
+  name_en: Infested Crawler
+  name_cn: 巨兽霸主
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: infested-crawler
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 16c7eb9a03fc97f9a765ff382d1776b0
+  name_en: Elder-Blessed Goatman
+  name_cn: 白化巨蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: elder-blessed-goatman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 6b1f7296286286cb6f0cb95423a34c7e
+  name_en: War Hound
+  name_cn: 库鲁
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Karui Hounds|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: war-hound
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 75344170fcc53f4d527acc283873ed4e
+  name_en: Scum Crawler
+  name_cn: 青门欧拉
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Carrion Insects|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: scum-crawler
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 20fd3c76c723bfc761c6e3f5e79f391b
+  name_en: Savage Crab
+  name_cn: 狂野巨兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: savage-crab
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 1bcdec7d3efbffa4f204e04f57f2d4fe
+  name_en: Murk Runner
+  name_cn: 深海蜘蛛蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: murk-runner
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b17e7ba150459b0394b155b4951b9240
+  name_en: Skeletal Beast
+  name_cn: 模仿之人沃德
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: skeletal-beast
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b548b9de5193bcd8a53408c217556732
+  name_en: Merveil's Chosen
+  name_cn: 梦魇之兆
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sea Witches|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: merveils-chosen
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a106a9f762afd94a8fa5461f0bc912ae
+  name_en: Acid Slitherer
+  name_cn: 娜迪雅之灵
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: acid-slitherer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: be944f51ecdbcaf95b3b3ee89c2e1918
+  name_en: Carrion Queen
+  name_cn: 火凤伊格娜
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Carrion Queens|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: carrion-queen
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 03354850187229f7dcca114006fd6f66
+  name_en: Ruins Hellion
+  name_cn: 纠缠之波坦迪亚
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: ruins-hellion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 50f75150697efb75ac353f864535d5bf
+  name_en: Armour Cruncher
+  name_cn: 巴索尔, 腐化之光
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: armour-cruncher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 41af715b891af1376a827eea8e11adf5
+  name_en: Spine Serpent
+  name_cn: 化血之灵
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: spine-serpent
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 8a4e9870bc19f0cc5328dd53a7a0377f
+  name_en: Carrion Burrower
+  name_cn: 大地流亡者棕胡子
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Carrion Insects|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: carrion-burrower
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: fd125870e94b590f0cd1866c72aed5a6
+  name_en: Shaggy Monstrosity
+  name_cn: 奇美拉守卫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: shaggy-monstrosity
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a52be13fcdaac09c59a3e4ae66cecd00
+  name_en: Elder-Blessed Cobra
+  name_cn: 迅捷之影艾丹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: elder-blessed-cobra
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c577c6dc4c2d545ee08c0dbbf6ac8907
+  name_en: Elder-Blessed Retch
+  name_cn: 净水掠食者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Retches|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: elder-blessed-retch
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b2ffabe20523bf71c6f205c303575d73
+  name_en: Corrupted Beast
+  name_cn: 奥瑞亚的美德
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: corrupted-beast
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 8dee63b55027f46d87476b7b25065be1
+  name_en: Glade Mamba
+  name_cn: 丛林巨石
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: glade-mamba
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 74572bddfd0bad7b29e729f496e32ef5
+  name_en: Enraptured Beast
+  name_cn: 洁净之光
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: enraptured-beast
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 913130d83e23149207544c92ba6aedb9
+  name_en: Host Adder
+  name_cn: 恐惧狂猿
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: host-adder
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: d8ac1be475c6284c7a10860add099f5d
+  name_en: Cave Beast
+  name_cn: 钢铁之魂
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: cave-beast
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 2d958d3c0164d75b07a42b306fb2d645
+  name_en: Feral Fowl
+  name_cn: 长毛碎骨兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Cockerels|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: feral-fowl
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9df17d72fba769339786bd0d40f072c8
+  name_en: Hairy Bonecruncher
+  name_cn: 牛头人守卫
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: hairy-bonecruncher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4b562da56468c77c3714bfdb781368fc
+  name_en: Woods Ursa
+  name_cn: 地底巨兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Plummeting Ursae|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: woods-ursa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4306ef20f01090286f19e55090ef4cce
+  name_en: Wild Chimeral
+  name_cn: 公鸡恶魔
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Chimerals|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: wild-chimeral
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e8bd6dc4395819138041e42888b614b8
+  name_en: Stygian Silverback
+  name_cn: 快手宗师力弗
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Ape Chieftains|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: stygian-silverback
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e30b13cb7e2b6908e7cf06707b49702d
+  name_en: Ancient Devourer
+  name_cn: 深海初子 克林斯昂
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Devourers|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: ancient-devourer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: df628ca99372559436fd7e8c6cd3ddf4
+  name_en: Primitive Ape
+  name_cn: 腐败之源
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: primitive-ape
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 777b4640b83c573dbbf4c9734ac7d74b
+  name_en: Rhoa Mare
+  name_cn: 大地针背兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: rhoa-mare
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 11c32a4b4155b0d1f87180c0b719beaa
+  name_en: Tercel Rhoa
+  name_cn: 深海野蛮巨蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: tercel-rhoa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e8ac5628e7e0581b2da491804e006cd4
+  name_en: Primordial Rhoa
+  name_cn: 苍空奇美拉
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: primordial-rhoa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 846e579b10e4edb4ead2bf8cebb4d66e
+  name_en: Aboriginal Chieftain
+  name_cn: 冥缶之女
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Ape Chieftains|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: aboriginal-chieftain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b6a22611a59c48ca740c1a8f0af949b0
+  name_en: Fossil Eater
+  name_cn: 原始囊行
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sand Spitters|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fossil-eater
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 7e20647057489e9381e1b06c48cdfb5e
+  name_en: Primal Beast
+  name_cn: 奥瑞亚的堡垒
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: primal-beast
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: bd88ce1b546951a1404a12e75670a180
+  name_en: Bestial Maw
+  name_cn: 冷血酋长
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Maws|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: bestial-maw
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: d71818f60b6b3ef4a9eea6553f1388c1
+  name_en: Farric Lynx Alpha
+  name_cn: 大地巨型猞猁
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Lynxes|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-lynx-alpha
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 0f08f5b2de6728e0277848258c68be06
+  name_en: Farric Wolf Alpha
+  name_cn: 大地巨狼
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Wolves|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-wolf-alpha
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 3bc587ba6639c8a6066f6881b8dbcdca
+  name_en: Craicic Vassal
+  name_cn: 深海寄生者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Octopuses|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-vassal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 0bd17ae0fd0ce146282c72caf26b0159
+  name_en: Farric Ursa
+  name_cn: 大地巨熊
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Plummeting Ursae|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-ursa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 8e15141a2ac2626a0310e42eecbd9a68
+  name_en: Craicic Savage Crab
+  name_cn: 深海野蛮巨蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-savage-crab
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: af440949122ca2ff52254fb999a852ba
+  name_en: Saqawine Vulture
+  name_cn: 苍空秃鹰
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Vultures|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawine-vulture
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 696b44e97cc009d8067063af901103a5
+  name_en: Farric Frost Hellion Alpha
+  name_cn: 大地冰霜地狱巨犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-frost-hellion-alpha
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: f5c448e0746d24b79cf376923802e869
+  name_en: Fenumal Hybrid Arachnid
+  name_cn: 暗夜混毒魔蛛
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Arachnoscorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumal-hybrid-arachnid
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b27dac4eed25269e66bd5f545ebc5283
+  name_en: Farric Goliath
+  name_cn: 大地针背兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goliaths|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-goliath
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 0651fc8e56e6fc43db1de36b38c44df8
+  name_en: Farric Gargantuan
+  name_cn: 大地野兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Gargantuans|Ursae|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-gargantuan
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 06e9f7615651b62a64a1de111d2f9513
+  name_en: Fenumal Devourer
+  name_cn: 暗夜吞噬者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Devourers|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumal-devourer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 623c033b2cc4db3c0caf1e3b6e7487d6
+  name_en: Saqawine Chimeral
+  name_cn: 苍空奇美拉
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Chimerals|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawine-chimeral
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 02ca994295cc82dde7318f20c8d77446
+  name_en: Craicic Maw
+  name_cn: 深海裂齿兽
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Maws|Amphibians|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-maw
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ff36ecca05ab4ed3d53fc2e28ba3279a
+  name_en: Saqawine Rhex
+  name_cn: 苍空凶鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhexes|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawine-rhex
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 660007fee8bf23337ababac73d0f1748
+  name_en: Craicic Shield Crab
+  name_cn: 深海附壳巨蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Shield Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-shield-crab
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 1fbbe11405c4662eb90d11b15e19f40f
+  name_en: Craicic Sand Spitter
+  name_cn: 深海喷砂爪蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Sand Spitters|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-sand-spitter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e2da94017ad9cc3e29488c674df0cd01
+  name_en: Fenumal Widow
+  name_cn: 暗夜黑寡妇
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spiders|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumal-widow
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 0b5e692d46531e74a4c00dcd7cea6db7
+  name_en: Saqawine Cobra
+  name_cn: 苍空眼镜蛇
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawine-cobra
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: de9818b2827fd8fbd126f9006781d532
+  name_en: Fenumal Scorpion
+  name_cn: 暗夜毒蝎
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Scorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumal-scorpion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 43fb0d2c688d9cde412734d62559e6c6
+  name_en: Farric Pit Hound
+  name_cn: 大地深邃猎犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Pitbulls|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-pit-hound
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9451393030571c1b43ee210ccfe33aa0
+  name_en: Farric Chieftain
+  name_cn: 大地酋长
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Ape Chieftains|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-chieftain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c51e9fe93df92b0ba782714cf00eb88c
+  name_en: Saqawine Retch
+  name_cn: 苍空反刍鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Retches|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawine-retch
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 7b492885e6e8e59037bb80d7ef8a7551
+  name_en: Farric Ape
+  name_cn: 大地巨猿
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Apes|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-ape
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 37f888ff681b97fc2516194aea3d89fe
+  name_en: Craicic Spider Crab
+  name_cn: 深海蜘蛛蟹
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Spider Crabs|Crustaceans|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-spider-crab
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 8523a8080b88f543e215859e965e10b0
+  name_en: Farric Goatman
+  name_cn: 大地羊人
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Goatmen|Primates|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-goatman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 42a6650945396467c90f1424240077d6
+  name_en: Fenumal Scrabbler
+  name_cn: 暗夜收割者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Leapers|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumal-scrabbler
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 533d1d23e6c111e6fc6963780f7acaa7
+  name_en: Vivid Abberarach
+  name_cn: 活性纺纱
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Arachnoscorpions|Arachnids|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: vivid-abberarach
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: bff229f9a784aa3f1718f021d334f67d
+  name_en: Primal Rhex Matriarch
+  name_cn: 原始鸟母
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Karui Hounds|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: primal-rhex-matriarch
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 67c503c9e8110308476b213fbe3e6311
+  name_en: Farric Taurus
+  name_cn: 大地石肌牛
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Bulls|Unnaturals|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-taurus
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4191dec946932d66a1bda334632623b6
+  name_en: Farric Flame Hellion Alpha
+  name_cn: 大地烈炎地狱巨犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Hellions|Felines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-flame-hellion-alpha
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 36d766ff6576732e08a8a14c090ca3df
+  name_en: Farric Magma Hound
+  name_cn: 大地熔岩猎犬
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Karui Hounds|Canines|The Wilds
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: farric-magma-hound
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: f71832eeb59875d81b710cce80dce3b0
+  name_en: Fenumal Queen
+  name_cn: 暗夜女王
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Carrion Queens|Insects|The Caverns
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: fenumal-queen
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 8645b822bb06da76d107dd5c03e37770
+  name_en: Craicic Watcher
+  name_cn: 深海守望者
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Watchers|Cephalopods|The Deep
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: craicic-watcher
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e154680a6b50edf02a75c264aae6ed98
+  name_en: Saqawine Rhoa
+  name_cn: 苍空恐喙鸟
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Rhoas|Avians|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawine-rhoa
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 53290ddec20470b9e2357def0de5c1d5
+  name_en: Saqawine Blood Viper
+  name_cn: 苍空毒血蛇
+  item_type_en: Beast
+  item_type_cn: 野兽
+  category: item
+  base_type: Snakes|Reptiles|The Sands
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmVzdGlhcnlPcmJGdWxsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3214b44360/BestiaryOrbFull.png
+  details_id: saqawine-blood-viper
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null

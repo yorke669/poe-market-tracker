@@ -1,0 +1,2215 @@
+meta:
+  league: Allflame
+  item_type: Flask
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:53Z'
+  total_items: 138
+items:
+- item_uuid: 3f39a826c06c83f60bfd8b266739b29e
+  name_en: Small Life Flask
+  name_cn: 小型生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a7ca6503d9/lifeflask1.png
+  details_id: small-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: 9cf0653f17bf2c46294b4b0c6175421f
+  name_en: Small Hybrid Flask
+  name_cn: 小型复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2sxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/88dca03c78/hybridflask1.png
+  details_id: small-hybrid-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Hybrid Flask
+- item_uuid: 9d24107d04ccb57dfa52bd2f29355d54
+  name_en: Medium Life Flask
+  name_cn: 中型生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/c06020a713/lifeflask2.png
+  details_id: medium-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: 6a5d9c0b250be50d753d5230607359a8
+  name_en: Sacred Life Flask
+  name_cn: 圣语生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1c24a51fc4/lifeflask8.png
+  details_id: sacred-life-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: fc88c319b97c20e1a19c2f95989ef59d
+  name_en: Iron Flask
+  name_cn: 坚铁药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/19bbf3a214/Wardflask01.png
+  details_id: iron-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 3f39a826c06c83f60bfd8b266739b29e
+  name_en: Small Life Flask
+  name_cn: 小型生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a7ca6503d9/lifeflask1.png
+  details_id: small-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: f2dd8eaa9c784b1cec91d1f7108344a1
+  name_en: Small Mana Flask
+  name_cn: 小型魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/b764885739/manaflask1.png
+  details_id: small-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 1fb4abcb7de6aab19cfc1184e4361874
+  name_en: Ruby Flask
+  name_cn: 红玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/e6ecc91189/ruby.png
+  details_id: ruby-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: fc88c319b97c20e1a19c2f95989ef59d
+  name_en: Iron Flask
+  name_cn: 坚铁药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/4271294c48/Wardflask01.png
+  details_id: iron-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5267d00e659bda53ecc3f3e1f0b99c08
+  name_en: Silver Flask
+  name_cn: 真银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png
+  details_id: silver-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1cff4a71e0e9a29e37941ddc95080a7b
+  name_en: Sapphire Flask
+  name_cn: 蓝玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2FwcGhpcmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/7762dad209/sapphire.png
+  details_id: sapphire-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: fc88c319b97c20e1a19c2f95989ef59d
+  name_en: Iron Flask
+  name_cn: 坚铁药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/19bbf3a214/Wardflask01.png
+  details_id: iron-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: fc88c319b97c20e1a19c2f95989ef59d
+  name_en: Iron Flask
+  name_cn: 坚铁药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/4271294c48/Wardflask01.png
+  details_id: iron-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: b60382d962fe404e78af9292cbd4587d
+  name_en: Divine Life Flask
+  name_cn: 不朽生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png
+  details_id: divine-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 7498bf8a071496ff0b47819d2837d6eb
+  name_en: Jade Flask
+  name_cn: 翠玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8ead4435df/evasionflask01.png
+  details_id: jade-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 90be6b812ebccdc0ef83dc0d69ff3802
+  name_en: Giant Life Flask
+  name_cn: 巨型生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/13cd1c8a08/lifeflask6.png
+  details_id: giant-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: 5267d00e659bda53ecc3f3e1f0b99c08
+  name_en: Silver Flask
+  name_cn: 真银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png
+  details_id: silver-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5267d00e659bda53ecc3f3e1f0b99c08
+  name_en: Silver Flask
+  name_cn: 真银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png
+  details_id: silver-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 8d58ce16d3dbe5a77da23857dbdb4d0c
+  name_en: Granite Flask
+  name_cn: 坚岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/101bce8899/granite.png
+  details_id: granite-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5267d00e659bda53ecc3f3e1f0b99c08
+  name_en: Silver Flask
+  name_cn: 真银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png
+  details_id: silver-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 4a8ed3e2644c6014942b932da3b8327e
+  name_en: Diamond Flask
+  name_cn: 宝钻药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/98bf48b8dd/diamond.png
+  details_id: diamond-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1de5aed057c1540ab31429dd9c6ae367
+  name_en: Quartz Flask
+  name_cn: 石英药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/2900491949/phaseflask01.png
+  details_id: quartz-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 6b4545ef04fa7ed2e49a9bf4fc5c7e46
+  name_en: Gold Flask
+  name_cn: 黄金药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvR29sZEZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/0669496bc6/GoldFlask.png
+  details_id: gold-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5267d00e659bda53ecc3f3e1f0b99c08
+  name_en: Silver Flask
+  name_cn: 真银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2lsdmVyIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/a2143b575d/silver.png
+  details_id: silver-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 8d58ce16d3dbe5a77da23857dbdb4d0c
+  name_en: Granite Flask
+  name_cn: 坚岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/101bce8899/granite.png
+  details_id: granite-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: d700299859616a919c922af0a448156e
+  name_en: Colossal Hybrid Flask
+  name_cn: 高阶复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2sxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/88dca03c78/hybridflask1.png
+  details_id: colossal-hybrid-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Hybrid Flask
+- item_uuid: 1fb4abcb7de6aab19cfc1184e4361874
+  name_en: Ruby Flask
+  name_cn: 红玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/e6ecc91189/ruby.png
+  details_id: ruby-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: bfbac0855f57ec543c0319dfd1f609ab
+  name_en: Bismuth Flask
+  name_cn: 灰岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYmlzbXV0aCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/b03c74d804/bismuth.png
+  details_id: bismuth-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1fb4abcb7de6aab19cfc1184e4361874
+  name_en: Ruby Flask
+  name_cn: 红玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/0d582b3f83/ruby.png
+  details_id: ruby-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 9c0ae228c6a271f185d0cb1c2f9f77be
+  name_en: Sulphur Flask
+  name_cn: 硫磺药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/74568fc9b9/gold.png
+  details_id: sulphur-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 4a8ed3e2644c6014942b932da3b8327e
+  name_en: Diamond Flask
+  name_cn: 宝钻药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/a764b9bc68/diamond.png
+  details_id: diamond-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 8d58ce16d3dbe5a77da23857dbdb4d0c
+  name_en: Granite Flask
+  name_cn: 坚岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/425d5f6b4c/granite.png
+  details_id: granite-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 6b4545ef04fa7ed2e49a9bf4fc5c7e46
+  name_en: Gold Flask
+  name_cn: 黄金药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvR29sZEZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/f389ac23be/GoldFlask.png
+  details_id: gold-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 6b4545ef04fa7ed2e49a9bf4fc5c7e46
+  name_en: Gold Flask
+  name_cn: 黄金药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvR29sZEZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/0669496bc6/GoldFlask.png
+  details_id: gold-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: d01fef373e6eb748955dde85919f4577
+  name_en: Large Hybrid Flask
+  name_cn: 大型复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2s0IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/541bb93a64/hybridflask4.png
+  details_id: large-hybrid-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Hybrid Flask
+- item_uuid: 8d58ce16d3dbe5a77da23857dbdb4d0c
+  name_en: Granite Flask
+  name_cn: 坚岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ3Jhbml0ZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/101bce8899/granite.png
+  details_id: granite-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 6b4545ef04fa7ed2e49a9bf4fc5c7e46
+  name_en: Gold Flask
+  name_cn: 黄金药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvR29sZEZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmcyI6dHJ1ZX1d/0de293b349/GoldFlask.png
+  details_id: gold-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: ccdedfe401399b2aab7f6ee17cf411aa
+  name_en: Grand Life Flask
+  name_cn: 优质生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/52f0b42c56/lifeflask5.png
+  details_id: grand-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 4a8ed3e2644c6014942b932da3b8327e
+  name_en: Diamond Flask
+  name_cn: 宝钻药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/a764b9bc68/diamond.png
+  details_id: diamond-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 4a8ed3e2644c6014942b932da3b8327e
+  name_en: Diamond Flask
+  name_cn: 宝钻药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/5f46f59057/diamond.png
+  details_id: diamond-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: e4b05fe7d65bd303904b012bb8bb96f1
+  name_en: Topaz Flask
+  name_cn: 黄玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvdG9wYXoiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZzIjp0cnVlfV0/dfefd757a4/topaz.png
+  details_id: topaz-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: a998c63f8873fedf8ab0dea897140887
+  name_en: Quicksilver Flask
+  name_cn: 水银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png
+  details_id: quicksilver-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 4a8ed3e2644c6014942b932da3b8327e
+  name_en: Diamond Flask
+  name_cn: 宝钻药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZGlhbW9uZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/98bf48b8dd/diamond.png
+  details_id: diamond-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: b60382d962fe404e78af9292cbd4587d
+  name_en: Divine Life Flask
+  name_cn: 不朽生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png
+  details_id: divine-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: e4b05fe7d65bd303904b012bb8bb96f1
+  name_en: Topaz Flask
+  name_cn: 黄玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvdG9wYXoiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/2a6d920bc1/topaz.png
+  details_id: topaz-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: b60382d962fe404e78af9292cbd4587d
+  name_en: Divine Life Flask
+  name_cn: 不朽生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png
+  details_id: divine-life-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 1de5aed057c1540ab31429dd9c6ae367
+  name_en: Quartz Flask
+  name_cn: 石英药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6266d738e1/phaseflask01.png
+  details_id: quartz-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1fb4abcb7de6aab19cfc1184e4361874
+  name_en: Ruby Flask
+  name_cn: 红玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/bb6c188269/ruby.png
+  details_id: ruby-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1fb4abcb7de6aab19cfc1184e4361874
+  name_en: Ruby Flask
+  name_cn: 红玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcnVieSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/bb6c188269/ruby.png
+  details_id: ruby-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: cd9774feecd3c9655c6731f7d07810d9
+  name_en: Colossal Mana Flask
+  name_cn: 高阶魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/da16d2d8c3/manaflask7.png
+  details_id: colossal-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: bfbac0855f57ec543c0319dfd1f609ab
+  name_en: Bismuth Flask
+  name_cn: 灰岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYmlzbXV0aCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/fbda460273/bismuth.png
+  details_id: bismuth-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1cff4a71e0e9a29e37941ddc95080a7b
+  name_en: Sapphire Flask
+  name_cn: 蓝玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2FwcGhpcmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/1545bc9f68/sapphire.png
+  details_id: sapphire-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 3c65b242a95d31f7bb886a0d1bbf39c2
+  name_en: Basalt Flask
+  name_cn: 石化药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RvbmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/00261d09db/stone.png
+  details_id: basalt-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1de5aed057c1540ab31429dd9c6ae367
+  name_en: Quartz Flask
+  name_cn: 石英药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6266d738e1/phaseflask01.png
+  details_id: quartz-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: ee70358d0a3458edc19a3bd61598686d
+  name_en: Hallowed Life Flask
+  name_cn: 祝福生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/67262f06f5/lifeflask9.png
+  details_id: hallowed-life-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: a998c63f8873fedf8ab0dea897140887
+  name_en: Quicksilver Flask
+  name_cn: 水银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png
+  details_id: quicksilver-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: a998c63f8873fedf8ab0dea897140887
+  name_en: Quicksilver Flask
+  name_cn: 水银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png
+  details_id: quicksilver-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 1de5aed057c1540ab31429dd9c6ae367
+  name_en: Quartz Flask
+  name_cn: 石英药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmaSI6dHJ1ZX1d/2900491949/phaseflask01.png
+  details_id: quartz-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 9c0ae228c6a271f185d0cb1c2f9f77be
+  name_en: Sulphur Flask
+  name_cn: 硫磺药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/63fbfd35d3/gold.png
+  details_id: sulphur-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 7498bf8a071496ff0b47819d2837d6eb
+  name_en: Jade Flask
+  name_cn: 翠玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8ead4435df/evasionflask01.png
+  details_id: jade-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: a998c63f8873fedf8ab0dea897140887
+  name_en: Quicksilver Flask
+  name_cn: 水银药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxLCJmcyI6dHJ1ZX1d/e0bf74a30f/sprint.png
+  details_id: quicksilver-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 9c0ae228c6a271f185d0cb1c2f9f77be
+  name_en: Sulphur Flask
+  name_cn: 硫磺药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/74568fc9b9/gold.png
+  details_id: sulphur-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: b60382d962fe404e78af9292cbd4587d
+  name_en: Divine Life Flask
+  name_cn: 不朽生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/54ba3c70ae/lifeflask11.png
+  details_id: divine-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: bfbac0855f57ec543c0319dfd1f609ab
+  name_en: Bismuth Flask
+  name_cn: 灰岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYmlzbXV0aCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZnMiOnRydWV9XQ/b03c74d804/bismuth.png
+  details_id: bismuth-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 54f1284586c67628ec6048a76d8d99e2
+  name_en: Giant Mana Flask
+  name_cn: 巨型魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/61993fdd4b/manaflask6.png
+  details_id: giant-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 1cff4a71e0e9a29e37941ddc95080a7b
+  name_en: Sapphire Flask
+  name_cn: 蓝玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2FwcGhpcmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/1545bc9f68/sapphire.png
+  details_id: sapphire-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5c5e46dc24d15b644d6cfc143e6b201b
+  name_en: Amethyst Flask
+  name_cn: 紫晶药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW1ldGh5c3QiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZzIjp0cnVlfV0/f6d1ce7ee1/Amethyst.png
+  details_id: amethyst-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 9c0ae228c6a271f185d0cb1c2f9f77be
+  name_en: Sulphur Flask
+  name_cn: 硫磺药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/74568fc9b9/gold.png
+  details_id: sulphur-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 9c0ae228c6a271f185d0cb1c2f9f77be
+  name_en: Sulphur Flask
+  name_cn: 硫磺药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZ29sZCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/74568fc9b9/gold.png
+  details_id: sulphur-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: e4b05fe7d65bd303904b012bb8bb96f1
+  name_en: Topaz Flask
+  name_cn: 黄玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvdG9wYXoiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/2a6d920bc1/topaz.png
+  details_id: topaz-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 3c65b242a95d31f7bb886a0d1bbf39c2
+  name_en: Basalt Flask
+  name_cn: 石化药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RvbmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/00261d09db/stone.png
+  details_id: basalt-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 3c65b242a95d31f7bb886a0d1bbf39c2
+  name_en: Basalt Flask
+  name_cn: 石化药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RvbmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/b9ccc40808/stone.png
+  details_id: basalt-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5c5e46dc24d15b644d6cfc143e6b201b
+  name_en: Amethyst Flask
+  name_cn: 紫晶药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW1ldGh5c3QiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/78787470b8/Amethyst.png
+  details_id: amethyst-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5c5e46dc24d15b644d6cfc143e6b201b
+  name_en: Amethyst Flask
+  name_cn: 紫晶药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW1ldGh5c3QiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/0f93f9050a/Amethyst.png
+  details_id: amethyst-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 757ee55271e8fa4c434bbd9a0dcfa555
+  name_en: Colossal Life Flask
+  name_cn: 高阶生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a3a05678ea/lifeflask7.png
+  details_id: colossal-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: ee70358d0a3458edc19a3bd61598686d
+  name_en: Hallowed Life Flask
+  name_cn: 祝福生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/67262f06f5/lifeflask9.png
+  details_id: hallowed-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: 1de5aed057c1540ab31429dd9c6ae367
+  name_en: Quartz Flask
+  name_cn: 石英药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvcGhhc2VmbGFzazAxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6266d738e1/phaseflask01.png
+  details_id: quartz-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 6a568ccca29f792e785f8b0c482e7163
+  name_en: Eternal Life Flask
+  name_cn: 永恒生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/7be2c09015/lifeflask12.png
+  details_id: eternal-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 54f1284586c67628ec6048a76d8d99e2
+  name_en: Giant Mana Flask
+  name_cn: 巨型魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/61993fdd4b/manaflask6.png
+  details_id: giant-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 5c5e46dc24d15b644d6cfc143e6b201b
+  name_en: Amethyst Flask
+  name_cn: 紫晶药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW1ldGh5c3QiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/0f93f9050a/Amethyst.png
+  details_id: amethyst-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 6a568ccca29f792e785f8b0c482e7163
+  name_en: Eternal Life Flask
+  name_cn: 永恒生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/7be2c09015/lifeflask12.png
+  details_id: eternal-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 757ee55271e8fa4c434bbd9a0dcfa555
+  name_en: Colossal Life Flask
+  name_cn: 高阶生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a3a05678ea/lifeflask7.png
+  details_id: colossal-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: 757ee55271e8fa4c434bbd9a0dcfa555
+  name_en: Colossal Life Flask
+  name_cn: 高阶生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/a3a05678ea/lifeflask7.png
+  details_id: colossal-life-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: faabf6a9b37afc5e4e8e24692279686c
+  name_en: Greater Mana Flask
+  name_cn: 良质魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/54e8624da7/manaflask4.png
+  details_id: greater-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: e4b05fe7d65bd303904b012bb8bb96f1
+  name_en: Topaz Flask
+  name_cn: 黄玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvdG9wYXoiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/2a6d920bc1/topaz.png
+  details_id: topaz-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: bfbac0855f57ec543c0319dfd1f609ab
+  name_en: Bismuth Flask
+  name_cn: 灰岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYmlzbXV0aCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/fbda460273/bismuth.png
+  details_id: bismuth-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 7498bf8a071496ff0b47819d2837d6eb
+  name_en: Jade Flask
+  name_cn: 翠玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8ead4435df/evasionflask01.png
+  details_id: jade-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 3c65b242a95d31f7bb886a0d1bbf39c2
+  name_en: Basalt Flask
+  name_cn: 石化药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RvbmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/00261d09db/stone.png
+  details_id: basalt-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 7498bf8a071496ff0b47819d2837d6eb
+  name_en: Jade Flask
+  name_cn: 翠玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8ead4435df/evasionflask01.png
+  details_id: jade-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 19530597142c07888d4ad110fb9ed136
+  name_en: Hallowed Hybrid Flask
+  name_cn: 祝福复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2s0IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/541bb93a64/hybridflask4.png
+  details_id: hallowed-hybrid-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Hybrid Flask
+- item_uuid: 7498bf8a071496ff0b47819d2837d6eb
+  name_en: Jade Flask
+  name_cn: 翠玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvZXZhc2lvbmZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZzIjp0cnVlfV0/1acca1132e/evasionflask01.png
+  details_id: jade-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 6a568ccca29f792e785f8b0c482e7163
+  name_en: Eternal Life Flask
+  name_cn: 永恒生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/7be2c09015/lifeflask12.png
+  details_id: eternal-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: bfbac0855f57ec543c0319dfd1f609ab
+  name_en: Bismuth Flask
+  name_cn: 灰岩药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYmlzbXV0aCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/fbda460273/bismuth.png
+  details_id: bismuth-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 1cff4a71e0e9a29e37941ddc95080a7b
+  name_en: Sapphire Flask
+  name_cn: 蓝玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2FwcGhpcmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/1545bc9f68/sapphire.png
+  details_id: sapphire-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 5c5e46dc24d15b644d6cfc143e6b201b
+  name_en: Amethyst Flask
+  name_cn: 紫晶药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW1ldGh5c3QiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/0f93f9050a/Amethyst.png
+  details_id: amethyst-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 6a568ccca29f792e785f8b0c482e7163
+  name_en: Eternal Life Flask
+  name_cn: 永恒生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/7be2c09015/lifeflask12.png
+  details_id: eternal-life-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 1cff4a71e0e9a29e37941ddc95080a7b
+  name_en: Sapphire Flask
+  name_cn: 蓝玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc2FwcGhpcmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/1545bc9f68/sapphire.png
+  details_id: sapphire-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: bb716213303d59c9394c9efa8ceb5deb
+  name_en: Hallowed Mana Flask
+  name_cn: 祝福魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png
+  details_id: hallowed-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: ee70358d0a3458edc19a3bd61598686d
+  name_en: Hallowed Life Flask
+  name_cn: 祝福生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/67262f06f5/lifeflask9.png
+  details_id: hallowed-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Life Flask
+- item_uuid: 8cb346c901f85aa7bb291b5a36995251
+  name_en: Sacred Mana Flask
+  name_cn: 圣语魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/52e82c502f/manaflask8.png
+  details_id: sacred-mana-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 19530597142c07888d4ad110fb9ed136
+  name_en: Hallowed Hybrid Flask
+  name_cn: 祝福复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2s0IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/541bb93a64/hybridflask4.png
+  details_id: hallowed-hybrid-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Hybrid Flask
+- item_uuid: c00f8075f6883440456f2a08655b5e99
+  name_en: Sanctified Mana Flask
+  name_cn: 圣化魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTAiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/437e6be59d/manaflask10.png
+  details_id: sanctified-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: 25945d9c81830ce12efad8f07f70cbdb
+  name_en: Sacred Hybrid Flask
+  name_cn: 圣语复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2syIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/7ac2158cdf/hybridflask2.png
+  details_id: sacred-hybrid-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Hybrid Flask
+- item_uuid: d700299859616a919c922af0a448156e
+  name_en: Colossal Hybrid Flask
+  name_cn: 高阶复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2sxIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/88dca03c78/hybridflask1.png
+  details_id: colossal-hybrid-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Hybrid Flask
+- item_uuid: 225992eb14f884a43f06a759d0d83a26
+  name_en: Sanctified Life Flask
+  name_cn: 圣化生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTAiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/c32c443453/lifeflask10.png
+  details_id: sanctified-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: cd9774feecd3c9655c6731f7d07810d9
+  name_en: Colossal Mana Flask
+  name_cn: 高阶魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/da16d2d8c3/manaflask7.png
+  details_id: colossal-mana-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 100a8acbb768eb3b1c853c30b6330c89
+  name_en: Grand Mana Flask
+  name_cn: 优质魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/035910bcbc/manaflask5.png
+  details_id: grand-mana-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: c00f8075f6883440456f2a08655b5e99
+  name_en: Sanctified Mana Flask
+  name_cn: 圣化魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTAiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/437e6be59d/manaflask10.png
+  details_id: sanctified-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 225992eb14f884a43f06a759d0d83a26
+  name_en: Sanctified Life Flask
+  name_cn: 圣化生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTAiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/c32c443453/lifeflask10.png
+  details_id: sanctified-life-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 8cb346c901f85aa7bb291b5a36995251
+  name_en: Sacred Mana Flask
+  name_cn: 圣语魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/52e82c502f/manaflask8.png
+  details_id: sacred-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: bb716213303d59c9394c9efa8ceb5deb
+  name_en: Hallowed Mana Flask
+  name_cn: 祝福魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png
+  details_id: hallowed-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 6a5d9c0b250be50d753d5230607359a8
+  name_en: Sacred Life Flask
+  name_cn: 圣语生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1c24a51fc4/lifeflask8.png
+  details_id: sacred-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: 25945d9c81830ce12efad8f07f70cbdb
+  name_en: Sacred Hybrid Flask
+  name_cn: 圣语复合药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2syIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/7ac2158cdf/hybridflask2.png
+  details_id: sacred-hybrid-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Hybrid Flask
+- item_uuid: 6a5d9c0b250be50d753d5230607359a8
+  name_en: Sacred Life Flask
+  name_cn: 圣语生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1c24a51fc4/lifeflask8.png
+  details_id: sacred-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: d3b5a8f355bd52dc4f45130c74f453f3
+  name_en: Corundum Flask
+  name_cn: 刚玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW50aVN0dW5GbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/4df2dac26a/AntiStunFlask.png
+  details_id: corundum-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 4cf3cf78b49ca89b51ba8f51a7fd9fa2
+  name_en: Aquamarine Flask
+  name_cn: 海蓝药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYXF1YW1hcmluZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/b48851db23/aquamarine.png
+  details_id: aquamarine-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: d3b5a8f355bd52dc4f45130c74f453f3
+  name_en: Corundum Flask
+  name_cn: 刚玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW50aVN0dW5GbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/4df2dac26a/AntiStunFlask.png
+  details_id: corundum-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 2b4cb5c0b622405c288ac3d839ce7428
+  name_en: Divine Mana Flask
+  name_cn: 不朽魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/9313e55ff4/manaflask11.png
+  details_id: divine-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: 4365e7ed41c4a807b74f39a4c51369e5
+  name_en: Stibnite Flask
+  name_cn: 迷雾药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RpYm5pdGUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/35fbc2f198/stibnite.png
+  details_id: stibnite-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 4365e7ed41c4a807b74f39a4c51369e5
+  name_en: Stibnite Flask
+  name_cn: 迷雾药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RpYm5pdGUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/35fbc2f198/stibnite.png
+  details_id: stibnite-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: bd640ce34db086ca603dc31ffefa56ed
+  name_en: Eternal Mana Flask
+  name_cn: 永恒魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/6146902646/manaflask12.png
+  details_id: eternal-mana-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: bd640ce34db086ca603dc31ffefa56ed
+  name_en: Eternal Mana Flask
+  name_cn: 永恒魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/6146902646/manaflask12.png
+  details_id: eternal-mana-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: 4cf3cf78b49ca89b51ba8f51a7fd9fa2
+  name_en: Aquamarine Flask
+  name_cn: 海蓝药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYXF1YW1hcmluZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/b48851db23/aquamarine.png
+  details_id: aquamarine-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 4cf3cf78b49ca89b51ba8f51a7fd9fa2
+  name_en: Aquamarine Flask
+  name_cn: 海蓝药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYXF1YW1hcmluZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/b48851db23/aquamarine.png
+  details_id: aquamarine-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: 4365e7ed41c4a807b74f39a4c51369e5
+  name_en: Stibnite Flask
+  name_cn: 迷雾药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RpYm5pdGUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/35fbc2f198/stibnite.png
+  details_id: stibnite-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 2b4cb5c0b622405c288ac3d839ce7428
+  name_en: Divine Mana Flask
+  name_cn: 不朽魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/9313e55ff4/manaflask11.png
+  details_id: divine-mana-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: 225992eb14f884a43f06a759d0d83a26
+  name_en: Sanctified Life Flask
+  name_cn: 圣化生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrMTAiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/c32c443453/lifeflask10.png
+  details_id: sanctified-life-flask-83
+  level_required: 83
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask
+- item_uuid: d3b5a8f355bd52dc4f45130c74f453f3
+  name_en: Corundum Flask
+  name_cn: 刚玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW50aVN0dW5GbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/4df2dac26a/AntiStunFlask.png
+  details_id: corundum-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Utility Flask
+- item_uuid: c00f8075f6883440456f2a08655b5e99
+  name_en: Sanctified Mana Flask
+  name_cn: 圣化魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTAiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/437e6be59d/manaflask10.png
+  details_id: sanctified-mana-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: bb716213303d59c9394c9efa8ceb5deb
+  name_en: Hallowed Mana Flask
+  name_cn: 祝福魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/8ef0a39c9d/manaflask9.png
+  details_id: hallowed-mana-flask-82
+  level_required: 82
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: bd640ce34db086ca603dc31ffefa56ed
+  name_en: Eternal Mana Flask
+  name_cn: 永恒魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/6146902646/manaflask12.png
+  details_id: eternal-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: d3b5a8f355bd52dc4f45130c74f453f3
+  name_en: Corundum Flask
+  name_cn: 刚玉药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQW50aVN0dW5GbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/4df2dac26a/AntiStunFlask.png
+  details_id: corundum-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 4365e7ed41c4a807b74f39a4c51369e5
+  name_en: Stibnite Flask
+  name_cn: 迷雾药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RpYm5pdGUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/35fbc2f198/stibnite.png
+  details_id: stibnite-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: 2b4cb5c0b622405c288ac3d839ce7428
+  name_en: Divine Mana Flask
+  name_cn: 不朽魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrMTEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/9313e55ff4/manaflask11.png
+  details_id: divine-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: 4cf3cf78b49ca89b51ba8f51a7fd9fa2
+  name_en: Aquamarine Flask
+  name_cn: 海蓝药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvYXF1YW1hcmluZSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/b48851db23/aquamarine.png
+  details_id: aquamarine-flask-85
+  level_required: 85
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Utility Flask
+- item_uuid: cd9774feecd3c9655c6731f7d07810d9
+  name_en: Colossal Mana Flask
+  name_cn: 高阶魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrNyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/da16d2d8c3/manaflask7.png
+  details_id: colossal-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Mana Flask
+- item_uuid: 8cb346c901f85aa7bb291b5a36995251
+  name_en: Sacred Mana Flask
+  name_cn: 圣语魔力药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbWFuYWZsYXNrOCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/52e82c502f/manaflask8.png
+  details_id: sacred-mana-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: Mana Flask
+- item_uuid: 90be6b812ebccdc0ef83dc0d69ff3802
+  name_en: Giant Life Flask
+  name_cn: 巨型生命药剂
+  item_type_en: Flask
+  item_type_cn: 药剂
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvbGlmZWZsYXNrNiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/13cd1c8a08/lifeflask6.png
+  details_id: giant-life-flask-84
+  level_required: 84
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: Life Flask

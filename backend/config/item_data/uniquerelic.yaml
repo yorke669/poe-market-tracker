@@ -7,7 +7,7 @@ meta:
 items:
 - item_uuid: 9de69732de9f470be5d60708789f577c
   name_en: The Original Scripture
-  name_cn: ''
+  name_cn: 原初经书
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -23,7 +23,7 @@ items:
   item_type: null
 - item_uuid: 5f3b90cea7f4d0f8018de5ffd94ff6a7
   name_en: The Gilded Chalice
-  name_cn: ''
+  name_cn: 镀金圣杯
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -39,7 +39,7 @@ items:
   item_type: null
 - item_uuid: 4a99966b7e67e7aa5da772e6ecf0191a
   name_en: The Hour of Divinity
-  name_cn: ''
+  name_cn: 神圣之刻
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -55,7 +55,7 @@ items:
   item_type: null
 - item_uuid: 39d1831ddee6553c7623c6364a6399b8
   name_en: The First Crest
-  name_cn: ''
+  name_cn: 初始荣冠
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -71,7 +71,7 @@ items:
   item_type: null
 - item_uuid: c6ebfe781a0f894c005f97398e2252d5
   name_en: The Second Sacrament
-  name_cn: ''
+  name_cn: 第二圣誓
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -87,7 +87,7 @@ items:
   item_type: null
 - item_uuid: 6b2e32b36877a34e5536db47fa487698
   name_en: The Blood of Innocence
-  name_cn: ''
+  name_cn: 纯净之血
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -103,7 +103,7 @@ items:
   item_type: null
 - item_uuid: ec4b3cb3a8601e8c4cea3827bc6cd6a0
   name_en: The Chains of Castigation
-  name_cn: ''
+  name_cn: 苦刑之链
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -119,7 +119,7 @@ items:
   item_type: null
 - item_uuid: 626763691bdca4b78e1d4ebc9fdc1ed2
   name_en: The First Crest
-  name_cn: ''
+  name_cn: 初始荣冠
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -135,7 +135,7 @@ items:
   item_type: null
 - item_uuid: 5f4d0c955adbf030f182d388a9ba179b
   name_en: The Power and the Promise
-  name_cn: ''
+  name_cn: 力量与誓言
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -151,7 +151,7 @@ items:
   item_type: null
 - item_uuid: 48552296666ee640fb16011f86377167
   name_en: The Broken Censer
-  name_cn: ''
+  name_cn: 残破香炉
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -167,7 +167,7 @@ items:
   item_type: null
 - item_uuid: be96ce4460fdae05af1a7fead80bdf97
   name_en: The First Crest
-  name_cn: ''
+  name_cn: 初始荣冠
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item
@@ -183,7 +183,7 @@ items:
   item_type: null
 - item_uuid: 8aec3147d2d1428886e786ef29e54a24
   name_en: The Night Lamp
-  name_cn: ''
+  name_cn: 黑夜明灯
   item_type_en: UniqueRelic
   item_type_cn: 暗金遗物
   category: item

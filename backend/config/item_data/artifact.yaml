@@ -9,7 +9,7 @@ items:
   name_en: Burial Medallion
   name_cn: 葬礼徽章
   item_type_en: Artifact
-  item_type_cn: 人工制品
+  item_type_cn: 神器
   category: currency
   base_type: null
   variant: null
@@ -17,9 +17,9 @@ items:
   details_id: burial-medallion
 - item_uuid: ecf2f3d19f97532b7e6bd3a9a756948e
   name_en: Astragali
-  name_cn: 黄芪
+  name_cn: 骨牌
   item_type_en: Artifact
-  item_type_cn: 人工制品
+  item_type_cn: 神器
   category: currency
   base_type: null
   variant: null
@@ -29,7 +29,7 @@ items:
   name_en: Exotic Coinage
   name_cn: 异域铸币
   item_type_en: Artifact
-  item_type_cn: 人工制品
+  item_type_cn: 神器
   category: currency
   base_type: null
   variant: null
@@ -39,7 +39,7 @@ items:
   name_en: Scrap Metal
   name_cn: 废金属
   item_type_en: Artifact
-  item_type_cn: 人工制品
+  item_type_cn: 神器
   category: currency
   base_type: null
   variant: null

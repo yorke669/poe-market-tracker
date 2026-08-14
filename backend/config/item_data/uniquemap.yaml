@@ -7,7 +7,7 @@ meta:
 items:
 - item_uuid: e48ae608095a10aab32be90eb40f5861
   name_en: Doryani's Machinarium
-  name_cn: ''
+  name_cn: 多利亚尼的迷城
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -23,7 +23,7 @@ items:
   item_type: null
 - item_uuid: 3b13a623d08ade1a7e6eba141d716a0d
   name_en: Replica Cortex
-  name_cn: ''
+  name_cn: 脑层【仿品】
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -39,7 +39,7 @@ items:
   item_type: null
 - item_uuid: 701ae3e6c75d1e666b6ab255f6fade83
   name_en: Cortex
-  name_cn: ''
+  name_cn: 脑层
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -55,7 +55,7 @@ items:
   item_type: null
 - item_uuid: cc5060990eebd5b410126540a1599c4e
   name_en: Replica Poorjoy's Asylum
-  name_cn: ''
+  name_cn: 沉沦之间【仿品】
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -71,7 +71,7 @@ items:
   item_type: null
 - item_uuid: fda8566e68fe88addf8a60e13426a249
   name_en: The Vinktar Square
-  name_cn: ''
+  name_cn: 维克塔广场
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -87,7 +87,7 @@ items:
   item_type: null
 - item_uuid: cd824f25b33b341f727edf485eda1d8d
   name_en: The Coward's Trial
-  name_cn: ''
+  name_cn: 懦者的试验
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -103,7 +103,7 @@ items:
   item_type: null
 - item_uuid: c3122b8bc369f0387af149ee95487ca4
   name_en: The Putrid Cloister
-  name_cn: ''
+  name_cn: 幽秘博物馆
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -119,7 +119,7 @@ items:
   item_type: null
 - item_uuid: 5b4a404b108b567693d5433e4907abb3
   name_en: Vaults of Atziri
-  name_cn: ''
+  name_cn: 阿兹里的秘宝库
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -135,7 +135,7 @@ items:
   item_type: null
 - item_uuid: e67361f1e57da33b8a37691e738fc263
   name_en: The Twilight Temple
-  name_cn: ''
+  name_cn: 暮光古庙
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -151,7 +151,7 @@ items:
   item_type: null
 - item_uuid: 01c695ecebec3b71aaaf00761f6693c2
   name_en: Replica Pillars of Arun
-  name_cn: ''
+  name_cn: 阿尔伦神柱【仿品】
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -167,7 +167,7 @@ items:
   item_type: null
 - item_uuid: ca24c2dd61efc7431c50962e2b95a81f
   name_en: Altered Distant Memory
-  name_cn: ''
+  name_cn: 改变的遥远回忆
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -183,7 +183,7 @@ items:
   item_type: null
 - item_uuid: d8e26aa52bc453fb2ffe3e5e7aa9151d
   name_en: Twisted Distant Memory
-  name_cn: ''
+  name_cn: 扭曲的遥远回忆
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -199,7 +199,7 @@ items:
   item_type: null
 - item_uuid: c6ce90e5236f1169f62d00c5f37d2832
   name_en: Poorjoy's Asylum
-  name_cn: ''
+  name_cn: 沉沦之间
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -215,7 +215,7 @@ items:
   item_type: null
 - item_uuid: d1a5f9b60743ca6c9066e5cdbbaec4ee
   name_en: Rewritten Distant Memory
-  name_cn: ''
+  name_cn: 重著的遥远回忆
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -231,7 +231,7 @@ items:
   item_type: null
 - item_uuid: e4c02ccc7fc57d634abff00e03b57c74
   name_en: Death and Taxes
-  name_cn: ''
+  name_cn: 亡者之财
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -247,7 +247,7 @@ items:
   item_type: null
 - item_uuid: 70902fccd9158958db61403ea63ccfcb
   name_en: Acton's Nightmare
-  name_cn: ''
+  name_cn: 轮回的梦魇
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -263,7 +263,7 @@ items:
   item_type: null
 - item_uuid: 7fc79a7ecc8ba7035559ebedfbe228a4
   name_en: Hall of Grandmasters
-  name_cn: ''
+  name_cn: 元帅殿堂
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -279,7 +279,7 @@ items:
   item_type: null
 - item_uuid: 84229e9262b8fc89271af3de5e2a556a
   name_en: Augmented Distant Memory
-  name_cn: ''
+  name_cn: 增强的遥远回忆
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -295,7 +295,7 @@ items:
   item_type: null
 - item_uuid: aad05b810aa4cbf3aaad1d748c3644de
   name_en: Maelström of Chaos
-  name_cn: ''
+  name_cn: 混沌之渊
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -311,7 +311,7 @@ items:
   item_type: null
 - item_uuid: a9ddae579ab21fbc1945e940ca348fb7
   name_en: Pillars of Arun
-  name_cn: ''
+  name_cn: 阿尔伦神柱
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -327,7 +327,7 @@ items:
   item_type: null
 - item_uuid: fc2819023c691ef9fdf6ce8ec8142171
   name_en: Oba's Cursed Trove
-  name_cn: ''
+  name_cn: 欧霸的咒怨宝库
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -343,7 +343,7 @@ items:
   item_type: null
 - item_uuid: 6fe0f31d4a1e32be76818e6b039e6a83
   name_en: Caer Blaidd, Wolfpack's Den
-  name_cn: ''
+  name_cn: 塞尔.布雷德狼穴
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -359,7 +359,7 @@ items:
   item_type: null
 - item_uuid: 88dd4474e5246eb72ec39ee0026a2237
   name_en: Mao Kun
-  name_cn: ''
+  name_cn: 贼窝
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -375,7 +375,7 @@ items:
   item_type: null
 - item_uuid: 4f5b2bc9706af05b66b1b9a19b377d71
   name_en: Olmec's Sanctum
-  name_cn: ''
+  name_cn: 远古之印
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -391,7 +391,7 @@ items:
   item_type: null
 - item_uuid: 5db58da179a0de33eaae5871b3a338b1
   name_en: Hallowed Ground
-  name_cn: ''
+  name_cn: 魔诅之域
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item
@@ -407,7 +407,7 @@ items:
   item_type: null
 - item_uuid: f8b5f53dfbbf5e9a933d0eee9840ccab
   name_en: Whakawairua Tuahu
-  name_cn: ''
+  name_cn: 禁闭祭坛
   item_type_en: UniqueMap
   item_type_cn: 暗金地图
   category: item

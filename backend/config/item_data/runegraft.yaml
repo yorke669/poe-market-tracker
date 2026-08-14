@@ -9,7 +9,7 @@ items:
   name_en: Runegraft Of Blasphemy
   name_cn: 渎神之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -19,7 +19,7 @@ items:
   name_en: Runegraft Of Consecration
   name_cn: 奉献之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -29,7 +29,7 @@ items:
   name_en: Runegraft Of Gemcraft
   name_cn: 宝石工艺之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -39,7 +39,7 @@ items:
   name_en: Runegraft Of Quaffing
   name_cn: 畅饮之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -49,7 +49,7 @@ items:
   name_en: Runegraft Of Rallying
   name_cn: 奋锐之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -59,7 +59,7 @@ items:
   name_en: Runegraft Of Restitching
   name_cn: 缝合之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -69,7 +69,7 @@ items:
   name_en: Runegraft Of Stability
   name_cn: 稳定之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -79,7 +79,7 @@ items:
   name_en: Runegraft Of The Agile
   name_cn: 灵巧之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -89,7 +89,7 @@ items:
   name_en: Runegraft Of The Combatant
   name_cn: 战士之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -99,7 +99,7 @@ items:
   name_en: Runegraft Of The Imbued
   name_cn: 灌注之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -109,7 +109,7 @@ items:
   name_en: Runegraft Of The Jeweller
   name_cn: 珠宝匠之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -119,7 +119,7 @@ items:
   name_en: Runegraft Of The Novamark
   name_cn: 新星印记之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -129,7 +129,7 @@ items:
   name_en: Runegraft Of The River
   name_cn: 河川之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -139,7 +139,7 @@ items:
   name_en: Runegraft Of The Sinistral
   name_cn: 左旋之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -149,7 +149,7 @@ items:
   name_en: Runegraft Of The Spellbound
   name_cn: 着魔之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -159,7 +159,7 @@ items:
   name_en: Runegraft Of The Witchmark
   name_cn: 女巫印记之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -169,7 +169,7 @@ items:
   name_en: Runegraft Of Time
   name_cn: 时光之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -179,7 +179,7 @@ items:
   name_en: Runegraft Of Treachery
   name_cn: 背叛之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -189,7 +189,7 @@ items:
   name_en: Runegraft Of Bellows
   name_cn: 咆哮之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -199,7 +199,7 @@ items:
   name_en: Runegraft Of Connection
   name_cn: 联结之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -209,7 +209,7 @@ items:
   name_en: Runegraft Of Fury
   name_cn: 狂怒之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -219,7 +219,7 @@ items:
   name_en: Runegraft Of Loyalty
   name_cn: 忠诚之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -229,7 +229,7 @@ items:
   name_en: Runegraft Of Refraction
   name_cn: 折射之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -239,7 +239,7 @@ items:
   name_en: Runegraft Of Resurgence
   name_cn: 复苏之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -249,7 +249,7 @@ items:
   name_en: Runegraft Of Rotblood
   name_cn: 腐血之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -259,7 +259,7 @@ items:
   name_en: Runegraft Of Suffering
   name_cn: 苦难之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -269,7 +269,7 @@ items:
   name_en: Runegraft Of The Angler
   name_cn: 渔夫之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -279,7 +279,7 @@ items:
   name_en: Runegraft Of The Bound
   name_cn: 束缚之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -289,7 +289,7 @@ items:
   name_en: Runegraft Of The Fortress
   name_cn: 堡垒之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -299,7 +299,7 @@ items:
   name_en: Runegraft Of The Soulwick
   name_cn: 魂芯之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null
@@ -309,7 +309,7 @@ items:
   name_en: Runegraft Of The Warp
   name_cn: 曲空之符文嵌板
   item_type_en: Runegraft
-  item_type_cn: 符文 graft
+  item_type_cn: 嵌板
   category: currency
   base_type: null
   variant: null

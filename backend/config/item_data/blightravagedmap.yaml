@@ -9,7 +9,7 @@ items:
   name_en: Blight-ravaged Map (Tier 16)
   name_cn: ''
   item_type_en: BlightRavagedMap
-  item_type_cn: 腐化肆虐地图
+  item_type_cn: 枯疫地图
   category: item
   base_type: null
   variant: ', Gen-24'

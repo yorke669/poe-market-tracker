@@ -77,7 +77,7 @@ items:
   details_id: decaying-reliquary-key
 - item_uuid: 805d2b2febd043295512b528ea1a8bf8
   name_en: Zorath's Eye of the Inevitable
-  name_cn: ''
+  name_cn: 必然之佐拉斯之眼
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -197,7 +197,7 @@ items:
   details_id: reverent-fragment
 - item_uuid: 134b5aa35f4377215ee93b1575d8c8a6
   name_en: Message in a Bottle
-  name_cn: ''
+  name_cn: 卡斯皮罗皇帝的胸像
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -267,7 +267,7 @@ items:
   details_id: timeless-vaal-emblem
 - item_uuid: 71ae96411895061ac9d6380bc5d80760
   name_en: Mortal Ignorance
-  name_cn: 凡人的无知[左下]
+  name_cn: 凡人的无知
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -277,7 +277,7 @@ items:
   details_id: mortal-ignorance
 - item_uuid: 1942196d2e7cde3116116fc8c2ba74d9
   name_en: Mortal Hope
-  name_cn: 凡人的希望[右下]
+  name_cn: 凡人的希望
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -287,7 +287,7 @@ items:
   details_id: mortal-hope
 - item_uuid: 7c2ba1ccaa9fcefac2ffdafd16776be9
   name_en: Fragment of the Hydra
-  name_cn: 记忆碎片
+  name_cn: 记忆碎片(九头蛇)
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -297,7 +297,7 @@ items:
   details_id: fragment-of-the-hydra
 - item_uuid: 1d8d2b9c71810845c3319e0ef3a1874a
   name_en: Fragment of the Minotaur
-  name_cn: 记忆碎片
+  name_cn: 记忆碎片(牛头人)
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -327,7 +327,7 @@ items:
   details_id: timeless-maraketh-splinter
 - item_uuid: 097fbff1cf9038c3764497edab9d652c
   name_en: Fragment of Enslavement
-  name_cn: 奴役碎片[右上]
+  name_cn: 裂界守卫：奴役碎片
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -337,7 +337,7 @@ items:
   details_id: fragment-of-enslavement
 - item_uuid: 7e0b199303b84ed0ea79ccc67d1582f8
   name_en: Fragment of Eradication
-  name_cn: 灭绝碎片[右下]
+  name_cn: 裂界守卫：寂灭碎片
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -467,7 +467,7 @@ items:
   details_id: lonely-fragment
 - item_uuid: b282a4a08fb90d38d014b36e5c64f380
   name_en: Zorath's Eye of Malevolence
-  name_cn: ''
+  name_cn: 恶意之佐拉斯之眼
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -477,7 +477,7 @@ items:
   details_id: zoraths-eye-of-malevolence
 - item_uuid: e1993c77ec624dc52b8f4f490498e5a6
   name_en: Zorath's Eye of Authority
-  name_cn: ''
+  name_cn: 威权之佐拉斯之眼
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -487,7 +487,7 @@ items:
   details_id: zoraths-eye-of-authority
 - item_uuid: 2ea4868587840be0897809237101ecd0
   name_en: Zorath's Eye of the Endless
-  name_cn: ''
+  name_cn: 无尽之佐拉斯之眼
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -497,7 +497,7 @@ items:
   details_id: zoraths-eye-of-the-endless
 - item_uuid: c067634d496585863d4af44c9089425c
   name_en: Fragment of the Phoenix
-  name_cn: 记忆碎片
+  name_cn: 记忆碎片(不死鸟)
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -507,7 +507,7 @@ items:
   details_id: fragment-of-the-phoenix
 - item_uuid: 2c11e8d077dc7ec72a5d22fbabca207c
   name_en: Fragment of Purification
-  name_cn: 清算碎片[左上]
+  name_cn: 裂界守卫：净世碎片
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -517,7 +517,7 @@ items:
   details_id: fragment-of-purification
 - item_uuid: 6067af5b427953afc36299b262e7dba0
   name_en: Fragment of Constriction
-  name_cn: 压迫碎片[左下]
+  name_cn: 裂界守卫：约束碎片
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -527,7 +527,7 @@ items:
   details_id: fragment-of-constriction
 - item_uuid: 4f1d66231a4f29ceeb73a40613eeebac
   name_en: Mortal Rage
-  name_cn: 凡人的愤怒[右上]
+  name_cn: 凡人的愤怒
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -557,7 +557,7 @@ items:
   details_id: hivebrain-gland
 - item_uuid: 0e4cf3fadf5c11bd65272b39ebd05fde
   name_en: Fragment of the Chimera
-  name_cn: 记忆碎片
+  name_cn: 记忆碎片(奇美拉)
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -577,7 +577,7 @@ items:
   details_id: simulacrum
 - item_uuid: fa513be46987e7452eb568b20a3b8449
   name_en: Mortal Grief
-  name_cn: 凡人的哀伤[左上]
+  name_cn: 凡人的哀伤
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -627,7 +627,7 @@ items:
   details_id: fragment-of-shape
 - item_uuid: ca390d295564afd177681fb4516baa2c
   name_en: Sacrifice at Dusk
-  name_cn: 黄昏的奉献[左上]
+  name_cn: 黄昏的奉献
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -637,7 +637,7 @@ items:
   details_id: sacrifice-at-dusk
 - item_uuid: 9c6f3fc731918981527dec3b41d839f9
   name_en: Sacrifice at Midnight
-  name_cn: 午夜的奉献[右上]
+  name_cn: 午夜的奉献
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -647,7 +647,7 @@ items:
   details_id: sacrifice-at-midnight
 - item_uuid: d825f01a62c4114c112ce516a456837e
   name_en: Sacrifice at Dawn
-  name_cn: 黎明的奉献[右下]
+  name_cn: 黎明的奉献
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency
@@ -657,7 +657,7 @@ items:
   details_id: sacrifice-at-dawn
 - item_uuid: 17ab7013fde444d8b9b1e06e0b840c9d
   name_en: Sacrifice at Noon
-  name_cn: 正午的奉献[左下]
+  name_cn: 正午的奉献
   item_type_en: Fragment
   item_type_cn: 碎片
   category: currency

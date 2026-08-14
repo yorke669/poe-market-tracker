@@ -1,0 +1,767 @@
+meta:
+  league: Allflame
+  item_type: Fragment
+  source: poe.ninja
+  generated_at: '2026-08-14T08:29:49Z'
+  total_items: 76
+items:
+- item_uuid: 1928dc581d12b2bdb5b4be386478cfc8
+  name_en: Reverent Reliquary Key
+  name_cn: 圣物厅钥匙：虔敬
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9JbmNhcm5hdGlvbk9mRHJlYWRGb2lsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/2a9363e9ba/IncarnationOfDreadFoil.png
+  details_id: reverent-reliquary-key
+- item_uuid: ad51f7d6b2f48f133c4a4f065c4563fd
+  name_en: Visceral Reliquary Key
+  name_cn: 圣物厅钥匙：内脏
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FYXRlck9mV29ybGRzRm9pbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/b57140936b/EaterOfWorldsFoil.png
+  details_id: visceral-reliquary-key
+- item_uuid: daf71b1523084f9dfa192c8759be4b46
+  name_en: Shiny Reliquary Key
+  name_cn: 圣物厅钥匙：闪亮
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9NYXZlbkZvaWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/114c341a3c/MavenFoil.png
+  details_id: shiny-reliquary-key
+- item_uuid: 0893f650064b294e5f94f7b3e86e4106
+  name_en: Syndicate Medallion
+  name_cn: 辛迪加徽章
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9DYXRhcmluYVRva2VuIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0e5b93fca4/CatarinaToken.png
+  details_id: syndicate-medallion
+- item_uuid: c25fb949bbcb26cc842f32a623c12225
+  name_en: Traumatic Reliquary Key
+  name_cn: 圣物厅钥匙：创痛
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9JbmNhcm5hdGlvbk9mRmVhckZvaWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/3f62bcb753/IncarnationOfFearFoil.png
+  details_id: traumatic-reliquary-key
+- item_uuid: 805d2b2febd043295512b528ea1a8bf8
+  name_en: Zorath's Eye of the Inevitable
+  name_cn: 必然之佐拉斯之眼
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9Cb3NzRW50cmFuY2VLZXlSaXZldGVkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/27cf2f3e81/BossEntranceKeyRiveted.png
+  details_id: zoraths-eye-of-the-inevitable
+- item_uuid: 34e75d10645f402a66edaf295d1c28e2
+  name_en: Forgotten Reliquary Key
+  name_cn: 圣物厅钥匙：忘却
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WZW5hcml1c0ZvaWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/bc8a56f875/VenariusFoil.png
+  details_id: forgotten-reliquary-key
+- item_uuid: fa6477a1165ffda36f40becf3e6484d5
+  name_en: Valdo's Puzzle Box
+  name_cn: 瓦尔多的谜之匣
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmFsZG9zUHV6emxlQm94IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/aa5be00d00/ValdosPuzzleBox.png
+  details_id: valdos-puzzle-box
+- item_uuid: a4feb34b1aac57d7aac05d1ceb3d8164
+  name_en: Echo of Trauma
+  name_cn: 创伤之回响
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BbmdlckJvc3NNZW1vcnlLZXkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ae34835f3f/AngerBossMemoryKey.png
+  details_id: echo-of-trauma
+- item_uuid: 5289cea268090a3ffa729355194c22e3
+  name_en: Echo of Reverence
+  name_cn: 敬仰之回响
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9CZW5ldm9sZW5jZUJvc3NNZW1vcnlLZXkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/10951f2bd1/BenevolenceBossMemoryKey.png
+  details_id: echo-of-reverence
+- item_uuid: 66f034a603937e06af340a8d88d14aa9
+  name_en: Oubliette Reliquary Key
+  name_cn: 圣物厅钥匙：地牢
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TaXJ1c0ZvaWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7e611a9eb0/SirusFoil.png
+  details_id: oubliette-reliquary-key
+- item_uuid: cdabee0e7e0685b58f77f4c71abf3aee
+  name_en: Archive Reliquary Key
+  name_cn: 圣物厅钥匙：书库
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TZWFyaW5nRXhhcmNoRm9pbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/bb895c1f5d/SearingExarchFoil.png
+  details_id: archive-reliquary-key
+- item_uuid: 0c186800f96ccd428903a342c3a3679b
+  name_en: Devouring Fragment
+  name_cn: 灭界碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUVhdGVyT2ZXb3JsZHMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/935c580d4c/UberBossKeyEaterOfWorlds.png
+  details_id: devouring-fragment
+- item_uuid: e12898ae7179aad570f2fb740f895172
+  name_en: Decaying Reliquary Key
+  name_cn: 圣物厅钥匙：腐蚀
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbGRlckZvaWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/2c6d5b7eb2/ElderFoil.png
+  details_id: decaying-reliquary-key
+- item_uuid: 5a80e1fa1bd7431d7fefc4d2397ad086
+  name_en: Cosmic Fragment
+  name_cn: 寰宇碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleVNoYXBlciIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/d5ef574938/UberBossKeyShaper.png
+  details_id: cosmic-fragment
+- item_uuid: b85c69a1e0f1698edab76bcfae72f27a
+  name_en: Sacred Blossom
+  name_cn: 神圣之花
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Pc2hhYmlNYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/87c4ab4747/OshabiMap.png
+  details_id: sacred-blossom
+- item_uuid: 2984fadb16ee02a47343632e910f3ec4
+  name_en: Reverent Fragment
+  name_cn: 虔敬碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUluY2FybmF0aW9uT2ZEcmVhZCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/88a43883dc/UberBossKeyIncarnationOfDread.png
+  details_id: reverent-fragment
+- item_uuid: 33a91defd63760528938bda2a33174f3
+  name_en: Lonely Reliquary Key
+  name_cn: 圣物厅钥匙：孤寂
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9JbmNhcm5hdGlvbk9mTmVnbGVjdEZvaWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/373462a9df/IncarnationOfNeglectFoil.png
+  details_id: lonely-reliquary-key
+- item_uuid: 2c50e7014eb625b16f7831e5dc781857
+  name_en: An Audience With The King
+  name_cn: 谒王之约
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXptZXJpL1Zvb2Rvb0tpbmdFZmZpZ3kiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/5006769e86/VoodooKingEffigy.png
+  details_id: an-audience-with-the-king
+- item_uuid: 4164604a8f8765d37b88df95f7915b85
+  name_en: Timeless Maraketh Emblem
+  name_cn: 永恒马拉克斯印记
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9NYXJha2V0aEZyYWdtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7c42d58a5e/MarakethFragment.png
+  details_id: timeless-maraketh-emblem
+- item_uuid: d3aec7d6cffe98058ee0ec08bcbe6977
+  name_en: Decaying Fragment
+  name_cn: 枯败碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUVsZGVyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/dffa4053b9/UberBossKeyElder.png
+  details_id: decaying-fragment
+- item_uuid: 45a0ef8b1e19a115a307d4a267ab6e65
+  name_en: Blazing Fragment
+  name_cn: 焚焰碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleVNlYXJpbmdFeGFyY2giLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/a005e1a684/UberBossKeySearingExarch.png
+  details_id: blazing-fragment
+- item_uuid: 134b5aa35f4377215ee93b1575d8c8a6
+  name_en: Message in a Bottle
+  name_cn: 巨能炼金共振器
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVlcHdhdGVyL01lc3NhZ2VpbmFCb3R0bGVJdGVtIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/1692fc27e3/MessageinaBottleItem.png
+  details_id: message-in-a-bottle
+- item_uuid: b06da6a2e1e18c48535a28849153dd49
+  name_en: Timeless Templar Emblem
+  name_cn: 永恒圣堂印记
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGFyRnJhZ21lbnQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e31c7a2a1e/TemplarFragment.png
+  details_id: timeless-templar-emblem
+- item_uuid: 9831ece68715aac11fd41dbb16774484
+  name_en: Dedication to the Goddess
+  name_cn: 女神祭献
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9MYWJ5cmludGhIYXJ2ZXN0SW5mdXNlZDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/3e8b597bd1/LabyrinthHarvestInfused2.png
+  details_id: dedication-to-the-goddess
+- item_uuid: 6c931be612e0d51435451e5323d2247a
+  name_en: Voidborn Reliquary Key
+  name_cn: 圣物厅钥匙：虚空血脉
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Db3NtaWNDb3JlU3VwcG9ydGVyVmF1bHRLZXkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/16d2e6b54d/CosmicCoreSupporterVaultKey.png
+  details_id: voidborn-reliquary-key
+- item_uuid: 205b372ed48221226e6bf8cbb99f073b
+  name_en: Tribute to the Goddess
+  name_cn: 女神贡品
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9MYWJ5cmludGhIYXJ2ZXN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b1cfaffbce/LabyrinthHarvest.png
+  details_id: tribute-to-the-goddess
+- item_uuid: 71ae96411895061ac9d6380bc5d80760
+  name_en: Mortal Ignorance
+  name_cn: 凡人的无知
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDAzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e5a689eea8/UberVaal03.png
+  details_id: mortal-ignorance
+- item_uuid: 2ad2ae9ec3b2719c511cd61e5e8f50ee
+  name_en: Gift to the Goddess
+  name_cn: 女神之礼
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9MYWJ5cmludGhIYXJ2ZXN0SW5mdXNlZDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/95aadb1d9f/LabyrinthHarvestInfused1.png
+  details_id: gift-to-the-goddess
+- item_uuid: b3df1e51d82f8f7d2bd3ca44d40cc2a4
+  name_en: Drox's Crest
+  name_cn: 狄洛克斯之冠
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9XYXJsb3JkRnJhZ21lbnQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/863882aba2/WarlordFragment.png
+  details_id: droxs-crest
+- item_uuid: 7c2ba1ccaa9fcefac2ffdafd16776be9
+  name_en: Fragment of the Hydra
+  name_cn: 记忆碎片(九头蛇)
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRIeWRyYSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/16cec8bced/FragmentHydra.png
+  details_id: fragment-of-the-hydra
+- item_uuid: c067634d496585863d4af44c9089425c
+  name_en: Fragment of the Phoenix
+  name_cn: 记忆碎片(不死鸟)
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRQaG9lbml4IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/bf64bb03f8/FragmentPhoenix.png
+  details_id: fragment-of-the-phoenix
+- item_uuid: 1d8d2b9c71810845c3319e0ef3a1874a
+  name_en: Fragment of the Minotaur
+  name_cn: 记忆碎片(牛头人)
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRNaW5vdGF1ciIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/a6307f6cc9/FragmentMinotaur.png
+  details_id: fragment-of-the-minotaur
+- item_uuid: 0e4cf3fadf5c11bd65272b39ebd05fde
+  name_en: Fragment of the Chimera
+  name_cn: 记忆碎片(奇美拉)
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvRnJhZ21lbnRDaGltZXJhIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/df51d0bd7a/FragmentChimera.png
+  details_id: fragment-of-the-chimera
+- item_uuid: 356f74e2f9c335077de72fbcbaf743b0
+  name_en: Timeless Karui Emblem
+  name_cn: 永恒卡鲁印记
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9LYXJ1aUZyYWdtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f05377f6c7/KaruiFragment.png
+  details_id: timeless-karui-emblem
+- item_uuid: d270db9165586fd9b28becdfc87c50b2
+  name_en: Timeless Vaal Emblem
+  name_cn: 永恒瓦尔印记
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsRnJhZ21lbnQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7b02499e4e/VaalFragment.png
+  details_id: timeless-vaal-emblem
+- item_uuid: 03aa9841b212691177c5118bfc6e5ade
+  name_en: Timeless Maraketh Splinter
+  name_cn: 永恒马拉克斯裂片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9NYXJha2V0aFNoYXJkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/06ccc00c64/MarakethShard.png
+  details_id: timeless-maraketh-splinter
+- item_uuid: 097fbff1cf9038c3764497edab9d652c
+  name_en: Fragment of Enslavement
+  name_cn: 裂界守卫：奴役碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcEd1YXJkaWFuRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/6327dee00e/AtlasMapGuardianFire.png
+  details_id: fragment-of-enslavement
+- item_uuid: 7e0b199303b84ed0ea79ccc67d1582f8
+  name_en: Fragment of Eradication
+  name_cn: 裂界守卫：寂灭碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcEd1YXJkaWFuTGlnaHRuaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/22a9d1257c/AtlasMapGuardianLightning.png
+  details_id: fragment-of-eradication
+- item_uuid: 2c11e8d077dc7ec72a5d22fbabca207c
+  name_en: Fragment of Purification
+  name_cn: 裂界守卫：净世碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcEd1YXJkaWFuQ2hhb3MiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/767832e457/AtlasMapGuardianChaos.png
+  details_id: fragment-of-purification
+- item_uuid: 436f9e26d960c506f3a18ef2a9198a81
+  name_en: Fragment of Terror
+  name_cn: 恐怖碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyRWxkZXIwMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/061cd63c5e/UberElder01.png
+  details_id: fragment-of-terror
+- item_uuid: 36102dc1a3c7cfbd27ce0a7555454add
+  name_en: The Maven's Writ
+  name_cn: 贤主敕令
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXMvTWF2ZW5LZXkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ad4c12144c/MavenKey.png
+  details_id: the-mavens-writ
+- item_uuid: e3233e7ca9d77f34b9e99e032cee1c55
+  name_en: Al-Hezmin's Crest
+  name_cn: 阿尔赫兹敏之冠
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9IdW50ZXJGcmFnbWVudCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/4a1c79a0f7/HunterFragment.png
+  details_id: al-hezmins-crest
+- item_uuid: 2453bbeb944478f80bb7a38074ec5391
+  name_en: Veritania's Crest
+  name_cn: 维利塔妮娅之冠
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9SZWRlZW1lckZyYWdtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/5416c38a70/RedeemerFragment.png
+  details_id: veritanias-crest
+- item_uuid: 9b37d089cf44229ce955c922014fbda3
+  name_en: Awakening Fragment
+  name_cn: 觉醒碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleVNpcnVzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/2d2c405857/UberBossKeySirus.png
+  details_id: awakening-fragment
+- item_uuid: 26661d29978ac2d73ede3299f589ac0f
+  name_en: Synthesising Fragment
+  name_cn: 追忆碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUNvcnRleCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/210227ccfc/UberBossKeyCortex.png
+  details_id: synthesising-fragment
+- item_uuid: 92e3ba5bf9346c5418b5e73663f06df7
+  name_en: Reality Fragment
+  name_cn: 现实碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleU1hdmVuIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1876f58c4b/UberBossKeyMaven.png
+  details_id: reality-fragment
+- item_uuid: e41c6b7b176de809c7514067bea75eae
+  name_en: Traumatic Fragment
+  name_cn: 创痛碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUluY2FybmF0aW9uT2ZGZWFyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/8f2009d5c6/UberBossKeyIncarnationOfFear.png
+  details_id: traumatic-fragment
+- item_uuid: 793485c7f409b2dd9fb20e267e52f1b5
+  name_en: Lonely Fragment
+  name_cn: 孤寂碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyQm9zc0tleUluY2FybmF0aW9uT2ZOZWdsZWN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/00f95887d8/UberBossKeyIncarnationOfNeglect.png
+  details_id: lonely-fragment
+- item_uuid: b282a4a08fb90d38d014b36e5c64f380
+  name_en: Zorath's Eye of Malevolence
+  name_cn: 恶意之佐拉斯之眼
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9Cb3NzRW50cmFuY2VLZXlNdXJkZXJvdXMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e2a9ab0233/BossEntranceKeyMurderous.png
+  details_id: zoraths-eye-of-malevolence
+- item_uuid: e1993c77ec624dc52b8f4f490498e5a6
+  name_en: Zorath's Eye of Authority
+  name_cn: 威权之佐拉斯之眼
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9Cb3NzRW50cmFuY2VLZXlTZWFyY2hpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/57373d7303/BossEntranceKeySearching.png
+  details_id: zoraths-eye-of-authority
+- item_uuid: 2ea4868587840be0897809237101ecd0
+  name_en: Zorath's Eye of the Endless
+  name_cn: 无尽之佐拉斯之眼
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9Cb3NzRW50cmFuY2VLZXlHaGFzdGx5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/4c121694ab/BossEntranceKeyGhastly.png
+  details_id: zoraths-eye-of-the-endless
+- item_uuid: b626ee04a3b5fadfd96c8ad3fee09099
+  name_en: Baran's Crest
+  name_cn: 巴兰之冠
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9DcnVzYWRlckZyYWdtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/83e0f167f2/CrusaderFragment.png
+  details_id: barans-crest
+- item_uuid: fa513be46987e7452eb568b20a3b8449
+  name_en: Mortal Grief
+  name_cn: 凡人的哀伤
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDA0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/aa109d2841/UberVaal04.png
+  details_id: mortal-grief
+- item_uuid: 4f1d66231a4f29ceeb73a40613eeebac
+  name_en: Mortal Rage
+  name_cn: 凡人的愤怒
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDAxIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0e9822853c/UberVaal01.png
+  details_id: mortal-rage
+- item_uuid: 6067af5b427953afc36299b262e7dba0
+  name_en: Fragment of Constriction
+  name_cn: 裂界守卫：约束碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcEd1YXJkaWFuSG9seSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ade615a113/AtlasMapGuardianHoly.png
+  details_id: fragment-of-constriction
+- item_uuid: 68111c2a627b374baef9e8bccc29ea59
+  name_en: Hivebrain Gland
+  name_cn: 虫脑腺体
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Cb3NzS2V5QnJlcXVlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/a1df227217/BossKeyBrequel.png
+  details_id: hivebrain-gland
+- item_uuid: a2738f118cf1a9f5b14bea7ec015a73f
+  name_en: Fragment of Shape
+  name_cn: 塑形碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyRWxkZXIwMyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/dd71531c9f/UberElder03.png
+  details_id: fragment-of-shape
+- item_uuid: 1942196d2e7cde3116116fc8c2ba74d9
+  name_en: Mortal Hope
+  name_cn: 凡人的希望
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyVmFhbDAyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c2c9f83dcd/UberVaal02.png
+  details_id: mortal-hope
+- item_uuid: 116b52db29bcc8c759682564d2e8f8cf
+  name_en: Timeless Eternal Emblem
+  name_cn: 永恒帝国印记
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FdGVybmFsRW1waXJlRnJhZ21lbnQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/c1776eeb6b/EternalEmpireFragment.png
+  details_id: timeless-eternal-emblem
+- item_uuid: 034c083479dddf51fdbb473d48366350
+  name_en: Simulacrum
+  name_cn: 梦魇拟像
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9EZWxpcml1bUZyYWdtZW50IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/92fba984ee/DeliriumFragment.png
+  details_id: simulacrum
+- item_uuid: 7bc7f9b662a7a143a8e6ca0e87c24321
+  name_en: Memory of Loneliness
+  name_cn: 孤寂之回忆
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXMvTWVtb3J5SW5jYXJuYXRpb25vZk5lZ2xlY3QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ddde5d66e1/MemoryIncarnationofNeglect.png
+  details_id: memory-of-loneliness
+- item_uuid: 3d353648052d84599ab7e4645adc3755
+  name_en: Crescent Splinter
+  name_cn: 新月裂片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQXRsYXMvTWF2ZW5LZXlGcmFnbWVudCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/1782453393/MavenKeyFragment.png
+  details_id: crescent-splinter
+- item_uuid: e74cc7441409f240a9f2ff903656d909
+  name_en: Offering to the Goddess
+  name_cn: 女神祭品
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9MYWJ5cmludGgiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/fb891dc265/Labyrinth.png
+  details_id: offering-to-the-goddess
+- item_uuid: a26c716fb2afa1a3cd090a6b0f0d00f9
+  name_en: Timeless Eternal Empire Splinter
+  name_cn: 永恒帝国裂片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FdGVybmFsRW1waXJlU2hhcmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ee92812083/EternalEmpireShard.png
+  details_id: timeless-eternal-empire-splinter
+- item_uuid: 0158b592dc53f2fee66ad215fb8496ce
+  name_en: Timeless Vaal Splinter
+  name_cn: 永恒瓦尔裂片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsU2hhcmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/02b4b4473c/VaalShard.png
+  details_id: timeless-vaal-splinter
+- item_uuid: ca390d295564afd177681fb4516baa2c
+  name_en: Sacrifice at Dusk
+  name_cn: 黄昏的奉献
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6c797c0f93/Vaal04.png
+  details_id: sacrifice-at-dusk
+- item_uuid: 9c6f3fc731918981527dec3b41d839f9
+  name_en: Sacrifice at Midnight
+  name_cn: 午夜的奉献
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/005d9c56bb/Vaal01.png
+  details_id: sacrifice-at-midnight
+- item_uuid: d825f01a62c4114c112ce516a456837e
+  name_en: Sacrifice at Dawn
+  name_cn: 黎明的奉献
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/2e0739455f/Vaal02.png
+  details_id: sacrifice-at-dawn
+- item_uuid: 17ab7013fde444d8b9b1e06e0b840c9d
+  name_en: Sacrifice at Noon
+  name_cn: 正午的奉献
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9WYWFsMDMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/85d03a6bbf/Vaal03.png
+  details_id: sacrifice-at-noon
+- item_uuid: fb15f06bf323802bc7488b1d56a72ada
+  name_en: Divine Vessel
+  name_cn: 禁灵之瓶
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TaW5GbGFza0VtcHR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/65ed329fe5/SinFlaskEmpty.png
+  details_id: divine-vessel
+- item_uuid: 1ddf4015ced5f2af4886707170c3eb81
+  name_en: Timeless Karui Splinter
+  name_cn: 永恒卡鲁裂片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9LYXJ1aVNoYXJkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e9c55ce439/KaruiShard.png
+  details_id: timeless-karui-splinter
+- item_uuid: 709ab837ee29b02d3e9958f5357861cd
+  name_en: Timeless Templar Splinter
+  name_cn: 永恒圣堂裂片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UZW1wbGFyU2hhcmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/1c070c1aa4/TemplarShard.png
+  details_id: timeless-templar-splinter
+- item_uuid: 6665dc5b0ccba5f781410b8cc20be736
+  name_en: Fragment of Knowledge
+  name_cn: 知识碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyRWxkZXIwNCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/4a2bab8955/UberElder04.png
+  details_id: fragment-of-knowledge
+- item_uuid: 94f2a06ed484762f2dd50f507f63c3bd
+  name_en: Fragment of Emptiness
+  name_cn: 空虚碎片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VYmVyRWxkZXIwMiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ced2590995/UberElder02.png
+  details_id: fragment-of-emptiness
+- item_uuid: ca9d7c13b9b30b7d7f3bbb4c739fd372
+  name_en: Simulacrum Splinter
+  name_cn: 梦魇拟像裂片
+  item_type_en: Fragment
+  item_type_cn: 碎片
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9EZWxpcml1bVNwbGludGVyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/ae73b9445e/DeliriumSplinter.png
+  details_id: simulacrum-splinter

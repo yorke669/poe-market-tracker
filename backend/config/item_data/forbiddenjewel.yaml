@@ -3655,7 +3655,7 @@ items:
   item_type: Jewel
 - item_uuid: 51c2708ffc3c1ccb24123d583cee9c01
   name_en: Far Shot
-  name_cn: 赤红珠宝
+  name_cn: 远射
   item_type_en: ForbiddenJewel
   item_type_cn: 禁忌珠宝
   category: item
@@ -3863,7 +3863,7 @@ items:
   item_type: Jewel
 - item_uuid: 4be9332dbfed1b4612855561db14770c
   name_en: Far Shot
-  name_cn: 钴蓝珠宝
+  name_cn: 远射
   item_type_en: ForbiddenJewel
   item_type_cn: 禁忌珠宝
   category: item

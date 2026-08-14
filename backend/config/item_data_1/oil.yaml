@@ -1,0 +1,167 @@
+meta:
+  league: Allflame
+  item_type: Oil
+  source: poe.ninja
+  generated_at: '2026-08-14T08:29:39Z'
+  total_items: 16
+items:
+- item_uuid: 7167f10f009ab78cf4c1291275b3c228
+  name_en: Azure Oil
+  name_cn: 天蓝圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: azure-oil
+- item_uuid: c904565db17278be03ee7929fea04a92
+  name_en: Black Oil
+  name_cn: 漆黑圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: black-oil
+- item_uuid: 1192cc358b4ef9e53f1a076d1d74e26a
+  name_en: Amber Oil
+  name_cn: 琥珀圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: amber-oil
+- item_uuid: 108a19b61ea7970114cadcbf89d500af
+  name_en: Clear Oil
+  name_cn: 清澈圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: clear-oil
+- item_uuid: 0a222c058694fdcea318c55296414d0f
+  name_en: Crimson Oil
+  name_cn: 绯红圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: crimson-oil
+- item_uuid: 151be7e96c5f12b71322bfe5ffc863fa
+  name_en: Indigo Oil
+  name_cn: 靛青圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: indigo-oil
+- item_uuid: 67b5148cf4b37f1558c8c095680679a9
+  name_en: Opalescent Oil
+  name_cn: 乳白圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: opalescent-oil
+- item_uuid: 1306ca112836e466eba6bffae3c196f3
+  name_en: Reflective Oil
+  name_cn: 反光圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: reflective-oil
+- item_uuid: 5471eb0303bf4655e9da7dd00f683350
+  name_en: Sepia Oil
+  name_cn: 墨色圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: sepia-oil
+- item_uuid: 720910a2dbba045d276b8419bf77431e
+  name_en: Silver Oil
+  name_cn: 白银圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: silver-oil
+- item_uuid: 02d0e47d452e8b07ede6f37609bf54f5
+  name_en: Violet Oil
+  name_cn: 紫色圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: violet-oil
+- item_uuid: 3f7851c6241838c3f3e225bc2aaa4ad6
+  name_en: Golden Oil
+  name_cn: 金色圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: golden-oil
+- item_uuid: 23c0866d313257025b8f8465705cd846
+  name_en: Prismatic Oil
+  name_cn: 虹彩圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: prismatic-oil
+- item_uuid: 029da2ff239aba51c5ca0bee33bef600
+  name_en: Tainted Oil
+  name_cn: 污秽圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tainted-oil
+- item_uuid: 0338cf586f5caecd2139c39493046f1c
+  name_en: Teal Oil
+  name_cn: 水蓝圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: teal-oil
+- item_uuid: 823557289677438de57d39836f54cb6d
+  name_en: Verdant Oil
+  name_cn: 翠绿圣油
+  item_type_en: Oil
+  item_type_cn: 油
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: verdant-oil

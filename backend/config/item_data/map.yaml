@@ -135,7 +135,7 @@ items:
   item_type: null
 - item_uuid: b8fa9f42a561b9f987875c84678093ee
   name_en: Vaal Temple Map
-  name_cn: 瓦尔密殿
+  name_cn: 瓦尔密殿地图
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -279,7 +279,7 @@ items:
   item_type: null
 - item_uuid: a127a31b15290b630ecd84ea0b13fee2
   name_en: Map (Tier 10)
-  name_cn: 地图 (阶级 10)
+  name_cn: 地图（10 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -295,7 +295,7 @@ items:
   item_type: null
 - item_uuid: aa51cc8693883330dac45e177bc23701
   name_en: Map (Tier 15)
-  name_cn: 地图 (阶级 15)
+  name_cn: 地图（15 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -327,7 +327,7 @@ items:
   item_type: null
 - item_uuid: bd6b327a2532a1956ac93853b8b4b8c6
   name_en: Map (Tier 14)
-  name_cn: 地图 (阶级 14)
+  name_cn: 地图（14 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -343,7 +343,7 @@ items:
   item_type: null
 - item_uuid: 5030a024ca845f442ec7951741965c00
   name_en: Map (Tier 16)
-  name_cn: 地图 (阶级 16)
+  name_cn: 地图（16 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -359,7 +359,7 @@ items:
   item_type: null
 - item_uuid: b856d8a91be64505d948f0be773df207
   name_en: Map (Tier 9)
-  name_cn: 地图 (阶级 9)
+  name_cn: 地图（9 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -391,7 +391,7 @@ items:
   item_type: null
 - item_uuid: b1888262e2e55548c35c976d6ade9b01
   name_en: Map (Tier 12)
-  name_cn: 地图 (阶级 12)
+  name_cn: 地图（12 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -407,7 +407,7 @@ items:
   item_type: null
 - item_uuid: e1ecfc2fc62039d001ba2e678e9e5b35
   name_en: Map (Tier 13)
-  name_cn: 地图 (阶级 13)
+  name_cn: 地图（13 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -423,7 +423,7 @@ items:
   item_type: null
 - item_uuid: 5927b829af1fda91d853310aad880ea2
   name_en: Map (Tier 5)
-  name_cn: 地图 (阶级 5)
+  name_cn: 地图（5 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -439,7 +439,7 @@ items:
   item_type: null
 - item_uuid: 22b5a73eb0e96a2f2085acd5dc7da3b2
   name_en: Map (Tier 1)
-  name_cn: 地图 (阶级 1)
+  name_cn: 地图（1 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -455,7 +455,7 @@ items:
   item_type: null
 - item_uuid: 8e67f3854ce0af29fd7fa77bb620d7e0
   name_en: Map (Tier 3)
-  name_cn: 地图 (阶级 3)
+  name_cn: 地图（3 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -471,7 +471,7 @@ items:
   item_type: null
 - item_uuid: ced759782a5da8c71c81571bc717cdbb
   name_en: Map (Tier 6)
-  name_cn: 地图 (阶级 6)
+  name_cn: 地图（6 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -487,7 +487,7 @@ items:
   item_type: null
 - item_uuid: e90681ecc7b562bd5a2fd1b797199587
   name_en: Map (Tier 11)
-  name_cn: 地图 (阶级 11)
+  name_cn: 地图（11 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -503,7 +503,7 @@ items:
   item_type: null
 - item_uuid: 4eb4bddb733f7b3457303b269d82bb0b
   name_en: Map (Tier 7)
-  name_cn: 地图 (阶级 7)
+  name_cn: 地图（7 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -519,7 +519,7 @@ items:
   item_type: null
 - item_uuid: 2e29061fbbf2e186b5174b91c410f469
   name_en: Map (Tier 8)
-  name_cn: 地图 (阶级 8)
+  name_cn: 地图（8 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -535,7 +535,7 @@ items:
   item_type: null
 - item_uuid: 44acace543e12184f15ff89efc8b5bb6
   name_en: Map (Tier 2)
-  name_cn: 地图 (阶级 2)
+  name_cn: 地图（2 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item
@@ -551,7 +551,7 @@ items:
   item_type: null
 - item_uuid: 9d75680dc19a178565be78f372399ff6
   name_en: Map (Tier 4)
-  name_cn: 地图 (阶级 4)
+  name_cn: 地图（4 阶）
   item_type_en: Map
   item_type_cn: 地图
   category: item

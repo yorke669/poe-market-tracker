@@ -1,0 +1,518 @@
+{
+  "Apex of Ascension": {
+    "id": "pseudo.pseudo_temple_apex",
+    "en": "Apex of Ascension",
+    "cn": "阿佐亚特之巅",
+    "tier": null
+  },
+  "Poison Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_poison_room_1",
+    "en": "Poison Room (Tier 1)",
+    "cn": "烈毒花园（1 阶）",
+    "tier": 1
+  },
+  "Sacrifice Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_sacrifice_room_1",
+    "en": "Sacrifice Room (Tier 1)",
+    "cn": "祭仪之厅（1 阶）",
+    "tier": 1
+  },
+  "Storm Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_storm_room_1",
+    "en": "Storm Room (Tier 1)",
+    "cn": "风雷之间（1 阶）",
+    "tier": 1
+  },
+  "Trap Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_trap_room_1",
+    "en": "Trap Room (Tier 1)",
+    "cn": "陷阱工坊（1 阶）",
+    "tier": 1
+  },
+  "Cartography Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_cartography_room_1",
+    "en": "Cartography Room (Tier 1)",
+    "cn": "勘查员的学习室（1 阶）",
+    "tier": 1
+  },
+  "Queens Chambers (Tier 1)": {
+    "id": "pseudo.pseudo_temple_queens_chambers_1",
+    "en": "Queens Chambers (Tier 1)",
+    "cn": "皇家会议厅（1 阶）",
+    "tier": 1
+  },
+  "Chests (Tier 1)": {
+    "id": "pseudo.pseudo_temple_chests_1",
+    "en": "Chests (Tier 1)",
+    "cn": "储藏屋（1 阶）",
+    "tier": 1
+  },
+  "Corruption Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_corruption_room_1",
+    "en": "Corruption Room (Tier 1)",
+    "cn": "腐化之间（1 阶）",
+    "tier": 1
+  },
+  "Explosives Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_explosives_room_1",
+    "en": "Explosives Room (Tier 1)",
+    "cn": "爆炸物制造间（1 阶）",
+    "tier": 1
+  },
+  "Armour Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_armour_room_1",
+    "en": "Armour Room (Tier 1)",
+    "cn": "铸甲师工坊（1 阶）",
+    "tier": 1
+  },
+  "Weapon Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_weapon_room_1",
+    "en": "Weapon Room (Tier 1)",
+    "cn": "练兵房（1 阶）",
+    "tier": 1
+  },
+  "Breeding Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_breeding_room_1",
+    "en": "Breeding Room (Tier 1)",
+    "cn": "护卫间（1 阶）",
+    "tier": 1
+  },
+  "Breach Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_breach_room_1",
+    "en": "Breach Room (Tier 1)",
+    "cn": "分裂研究实验室（1 阶）",
+    "tier": 1
+  },
+  "Gem Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_gem_room_1",
+    "en": "Gem Room (Tier 1)",
+    "cn": "宝石匠的工坊（1 阶）",
+    "tier": 1
+  },
+  "Currency Vault (Tier 1)": {
+    "id": "pseudo.pseudo_temple_currency_vault_1",
+    "en": "Currency Vault (Tier 1)",
+    "cn": "宝库（1 阶）",
+    "tier": 1
+  },
+  "Trinket Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_trinket_room_1",
+    "en": "Trinket Room (Tier 1)",
+    "cn": "珠宝匠的工坊（1 阶）",
+    "tier": 1
+  },
+  "Workshop (Tier 1)": {
+    "id": "pseudo.pseudo_temple_workshop_1",
+    "en": "Workshop (Tier 1)",
+    "cn": "工坊（1 阶）",
+    "tier": 1
+  },
+  "Empowering Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_empowering_room_1",
+    "en": "Empowering Room (Tier 1)",
+    "cn": "强能神龛（1 阶）",
+    "tier": 1
+  },
+  "Healing Room (Tier 1)": {
+    "id": "pseudo.pseudo_temple_healing_room_1",
+    "en": "Healing Room (Tier 1)",
+    "cn": "恢复之池（1 阶）",
+    "tier": 1
+  },
+  "Boss Minions (Tier 1)": {
+    "id": "pseudo.pseudo_temple_boss_minions_1",
+    "en": "Boss Minions (Tier 1)",
+    "cn": "孵化场（1 阶）",
+    "tier": 1
+  },
+  "Boss Fire (Tier 1)": {
+    "id": "pseudo.pseudo_temple_boss_fire_1",
+    "en": "Boss Fire (Tier 1)",
+    "cn": "火焰工坊（1 阶）",
+    "tier": 1
+  },
+  "Boss Lightning (Tier 1)": {
+    "id": "pseudo.pseudo_temple_boss_lightning_1",
+    "en": "Boss Lightning (Tier 1)",
+    "cn": "闪电工坊（1 阶）",
+    "tier": 1
+  },
+  "Poison Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_poison_room_2",
+    "en": "Poison Room (Tier 2)",
+    "cn": "变种植园（2 阶）",
+    "tier": 2
+  },
+  "Sacrifice Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_sacrifice_room_2",
+    "en": "Sacrifice Room (Tier 2)",
+    "cn": "祭品大厅（2 阶）",
+    "tier": 2
+  },
+  "Storm Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_storm_room_2",
+    "en": "Storm Room (Tier 2)",
+    "cn": "飓风引擎（2 阶）",
+    "tier": 2
+  },
+  "Trap Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_trap_room_2",
+    "en": "Trap Room (Tier 2)",
+    "cn": "神庙防御工坊（2 阶）",
+    "tier": 2
+  },
+  "Cartography Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_cartography_room_2",
+    "en": "Cartography Room (Tier 2)",
+    "cn": "绘图室（2 阶）",
+    "tier": 2
+  },
+  "Queens Chambers (Tier 2)": {
+    "id": "pseudo.pseudo_temple_queens_chambers_2",
+    "en": "Queens Chambers (Tier 2)",
+    "cn": "领主大厅（2 阶）",
+    "tier": 2
+  },
+  "Chests (Tier 2)": {
+    "id": "pseudo.pseudo_temple_chests_2",
+    "en": "Chests (Tier 2)",
+    "cn": "仓库（2 阶）",
+    "tier": 2
+  },
+  "Corruption Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_corruption_room_2",
+    "en": "Corruption Room (Tier 2)",
+    "cn": "腐化演变室（2 阶）",
+    "tier": 2
+  },
+  "Explosives Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_explosives_room_2",
+    "en": "Explosives Room (Tier 2)",
+    "cn": "毁灭实验室（2 阶）",
+    "tier": 2
+  },
+  "Armour Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_armour_room_2",
+    "en": "Armour Room (Tier 2)",
+    "cn": "装备库（2 阶）",
+    "tier": 2
+  },
+  "Weapon Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_weapon_room_2",
+    "en": "Weapon Room (Tier 2)",
+    "cn": "勇猛角斗场（2 阶）",
+    "tier": 2
+  },
+  "Breeding Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_breeding_room_2",
+    "en": "Breeding Room (Tier 2)",
+    "cn": "军营（2 阶）",
+    "tier": 2
+  },
+  "Breach Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_breach_room_2",
+    "en": "Breach Room (Tier 2)",
+    "cn": "裂隙之间（2 阶）",
+    "tier": 2
+  },
+  "Gem Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_gem_room_2",
+    "en": "Gem Room (Tier 2)",
+    "cn": "奇术科（2 阶）",
+    "tier": 2
+  },
+  "Currency Vault (Tier 2)": {
+    "id": "pseudo.pseudo_temple_currency_vault_2",
+    "en": "Currency Vault (Tier 2)",
+    "cn": "藏宝室（2 阶）",
+    "tier": 2
+  },
+  "Trinket Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_trinket_room_2",
+    "en": "Trinket Room (Tier 2)",
+    "cn": "珠宝熔炉（2 阶）",
+    "tier": 2
+  },
+  "Workshop (Tier 2)": {
+    "id": "pseudo.pseudo_temple_workshop_2",
+    "en": "Workshop (Tier 2)",
+    "cn": "工程科（2 阶）",
+    "tier": 2
+  },
+  "Empowering Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_empowering_room_2",
+    "en": "Empowering Room (Tier 2)",
+    "cn": "团结圣殿（2 阶）",
+    "tier": 2
+  },
+  "Healing Room (Tier 2)": {
+    "id": "pseudo.pseudo_temple_healing_room_2",
+    "en": "Healing Room (Tier 2)",
+    "cn": "活力圣殿（2 阶）",
+    "tier": 2
+  },
+  "Boss Minions (Tier 2)": {
+    "id": "pseudo.pseudo_temple_boss_minions_2",
+    "en": "Boss Minions (Tier 2)",
+    "cn": "神兵实验室（2 阶）",
+    "tier": 2
+  },
+  "Boss Fire (Tier 2)": {
+    "id": "pseudo.pseudo_temple_boss_fire_2",
+    "en": "Boss Fire (Tier 2)",
+    "cn": "妖塔熔炉（2 阶）",
+    "tier": 2
+  },
+  "Boss Lightning (Tier 2)": {
+    "id": "pseudo.pseudo_temple_boss_lightning_2",
+    "en": "Boss Lightning (Tier 2)",
+    "cn": "妖塔反应堆（2 阶）",
+    "tier": 2
+  },
+  "Poison Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_poison_room_3",
+    "en": "Poison Room (Tier 3)",
+    "cn": "毒林（3 阶）",
+    "tier": 3
+  },
+  "Sacrifice Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_sacrifice_room_3",
+    "en": "Sacrifice Room (Tier 3)",
+    "cn": "晋升之巅（3 阶）",
+    "tier": 3
+  },
+  "Storm Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_storm_room_3",
+    "en": "Storm Room (Tier 3)",
+    "cn": "腐化风暴（3 阶）",
+    "tier": 3
+  },
+  "Trap Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_trap_room_3",
+    "en": "Trap Room (Tier 3)",
+    "cn": "防御研究实验室（3 阶）",
+    "tier": 3
+  },
+  "Cartography Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_cartography_room_3",
+    "en": "Cartography Room (Tier 3)",
+    "cn": "异界图鉴（3 阶）",
+    "tier": 3
+  },
+  "Queens Chambers (Tier 3)": {
+    "id": "pseudo.pseudo_temple_queens_chambers_3",
+    "en": "Queens Chambers (Tier 3)",
+    "cn": "阿兹里的王座（3 阶）",
+    "tier": 3
+  },
+  "Chests (Tier 3)": {
+    "id": "pseudo.pseudo_temple_chests_3",
+    "en": "Chests (Tier 3)",
+    "cn": "神器博物馆（3 阶）",
+    "tier": 3
+  },
+  "Corruption Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_corruption_room_3",
+    "en": "Corruption Room (Tier 3)",
+    "cn": "腐化蝗群（3 阶）",
+    "tier": 3
+  },
+  "Explosives Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_explosives_room_3",
+    "en": "Explosives Room (Tier 3)",
+    "cn": "解构神殿（3 阶）",
+    "tier": 3
+  },
+  "Armour Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_armour_room_3",
+    "en": "Armour Room (Tier 3)",
+    "cn": "钢铁之殿（3 阶）",
+    "tier": 3
+  },
+  "Weapon Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_weapon_room_3",
+    "en": "Weapon Room (Tier 3)",
+    "cn": "勇士大厅（3 阶）",
+    "tier": 3
+  },
+  "Breeding Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_breeding_room_3",
+    "en": "Breeding Room (Tier 3)",
+    "cn": "战争大厅（3 阶）",
+    "tier": 3
+  },
+  "Breach Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_breach_room_3",
+    "en": "Breach Room (Tier 3)",
+    "cn": "旁者之屋（3 阶）",
+    "tier": 3
+  },
+  "Gem Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_gem_room_3",
+    "en": "Gem Room (Tier 3)",
+    "cn": "多里亚尼多里亚尼学会（3 阶）",
+    "tier": 3
+  },
+  "Currency Vault (Tier 3)": {
+    "id": "pseudo.pseudo_temple_currency_vault_3",
+    "en": "Currency Vault (Tier 3)",
+    "cn": "瓦尔之宝（3 阶）",
+    "tier": 3
+  },
+  "Trinket Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_trinket_room_3",
+    "en": "Trinket Room (Tier 3)",
+    "cn": "闪光大厅（3 阶）",
+    "tier": 3
+  },
+  "Workshop (Tier 3)": {
+    "id": "pseudo.pseudo_temple_workshop_3",
+    "en": "Workshop (Tier 3)",
+    "cn": "工厂（3 阶）",
+    "tier": 3
+  },
+  "Empowering Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_empowering_room_3",
+    "en": "Empowering Room (Tier 3)",
+    "cn": "神庙枢纽（3 阶）",
+    "tier": 3
+  },
+  "Healing Room (Tier 3)": {
+    "id": "pseudo.pseudo_temple_healing_room_3",
+    "en": "Healing Room (Tier 3)",
+    "cn": "不朽圣殿（3 阶）",
+    "tier": 3
+  },
+  "Boss Minions (Tier 3)": {
+    "id": "pseudo.pseudo_temple_boss_minions_3",
+    "en": "Boss Minions (Tier 3)",
+    "cn": "混化之间（3 阶）",
+    "tier": 3
+  },
+  "Boss Fire (Tier 3)": {
+    "id": "pseudo.pseudo_temple_boss_fire_3",
+    "en": "Boss Fire (Tier 3)",
+    "cn": "烈焰坩埚（3 阶）",
+    "tier": 3
+  },
+  "Boss Lightning (Tier 3)": {
+    "id": "pseudo.pseudo_temple_boss_lightning_3",
+    "en": "Boss Lightning (Tier 3)",
+    "cn": "闪电环廊（3 阶）",
+    "tier": 3
+  },
+  "Chasm Room": {
+    "id": "pseudo.pseudo_temple_chasm_room",
+    "en": "Chasm Room",
+    "cn": "裂口",
+    "tier": null
+  },
+  "Passageways": {
+    "id": "pseudo.pseudo_temple_passageways",
+    "en": "Passageways",
+    "cn": "通路",
+    "tier": null
+  },
+  "Halls": {
+    "id": "pseudo.pseudo_temple_halls",
+    "en": "Halls",
+    "cn": "大厅",
+    "tier": null
+  },
+  "Tunnels": {
+    "id": "pseudo.pseudo_temple_tunnels",
+    "en": "Tunnels",
+    "cn": "隧道",
+    "tier": null
+  },
+  "The Pits": {
+    "id": "pseudo.pseudo_temple_the_pits",
+    "en": "The Pits",
+    "cn": "深坑",
+    "tier": null
+  },
+  "Banquet Hall": {
+    "id": "pseudo.pseudo_temple_banquet_hall",
+    "en": "Banquet Hall",
+    "cn": "宴会厅",
+    "tier": null
+  },
+  "Tombs": {
+    "id": "pseudo.pseudo_temple_tombs",
+    "en": "Tombs",
+    "cn": "墓穴",
+    "tier": null
+  },
+  "Antechamber": {
+    "id": "pseudo.pseudo_temple_antechamber",
+    "en": "Antechamber",
+    "cn": "接待厅",
+    "tier": null
+  },
+  "Cellar": {
+    "id": "pseudo.pseudo_temple_cellar",
+    "en": "Cellar",
+    "cn": "地窖",
+    "tier": null
+  },
+  "Cloister": {
+    "id": "pseudo.pseudo_temple_cloister",
+    "en": "Cloister",
+    "cn": "隐居回廊",
+    "tier": null
+  },
+  "Torment (Tier 1)": {
+    "id": "pseudo.pseudo_temple_torment_1",
+    "en": "Torment (Tier 1)",
+    "cn": "折磨牢狱（1 阶）",
+    "tier": 1
+  },
+  "Torment (Tier 2)": {
+    "id": "pseudo.pseudo_temple_torment_2",
+    "en": "Torment (Tier 2)",
+    "cn": "酷刑牢笼（2 阶）",
+    "tier": 2
+  },
+  "Torment (Tier 3)": {
+    "id": "pseudo.pseudo_temple_torment_3",
+    "en": "Torment (Tier 3)",
+    "cn": "残虐者之穴（3 阶）",
+    "tier": 3
+  },
+  "Strongbox (Tier 1)": {
+    "id": "pseudo.pseudo_temple_strongbox_1",
+    "en": "Strongbox (Tier 1)",
+    "cn": "密箱储藏室（1 阶）",
+    "tier": 1
+  },
+  "Strongbox (Tier 2)": {
+    "id": "pseudo.pseudo_temple_strongbox_2",
+    "en": "Strongbox (Tier 2)",
+    "cn": "沉锁大厅（2 阶）",
+    "tier": 2
+  },
+  "Strongbox (Tier 3)": {
+    "id": "pseudo.pseudo_temple_strongbox_3",
+    "en": "Strongbox (Tier 3)",
+    "cn": "封印死亡之廷（3 阶）",
+    "tier": 3
+  },
+  "Legion (Tier 1)": {
+    "id": "pseudo.pseudo_temple_legion_1",
+    "en": "Legion (Tier 1)",
+    "cn": "勇毅大厅（1 阶）",
+    "tier": 1
+  },
+  "Legion (Tier 2)": {
+    "id": "pseudo.pseudo_temple_legion_2",
+    "en": "Legion (Tier 2)",
+    "cn": "英雄大厅（2 阶）",
+    "tier": 2
+  },
+  "Legion (Tier 3)": {
+    "id": "pseudo.pseudo_temple_legion_3",
+    "en": "Legion (Tier 3)",
+    "cn": "传奇大厅（3 阶）",
+    "tier": 3
+  }
+}

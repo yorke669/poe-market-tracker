@@ -1,0 +1,170 @@
+# poe.ninja 物品类别配置
+# 数据源: https://poe.ninja/docs/api
+# 联盟: Allflame
+
+meta:
+  league: "Allflame"
+  source: "poe.ninja"
+  updated_at: "2026-08-13"
+
+# ============================================================
+# 货币交换端点 (Exchange)
+# 端点: /poe1/api/economy/exchange/current/overview
+# ============================================================
+exchange:
+  endpoint: "/poe1/api/economy/exchange/current/overview"
+  types:
+    - name: "Currency"
+      name_cn: "通货"
+      enabled: true
+    - name: "Fragment"
+      name_cn: "碎片"
+      enabled: true
+    - name: "Runegraft"
+      name_cn: "符文 graft"
+      enabled: true
+    - name: "AllflameEmber"
+      name_cn: "不灭余烬"
+      enabled: true
+    - name: "Tattoo"
+      name_cn: "纹身"
+      enabled: true
+    - name: "Omen"
+      name_cn: "预兆"
+      enabled: true
+    - name: "DjinnCoin"
+      name_cn: "精灵币"
+      enabled: true
+    - name: "Ducat"
+      name_cn: "达卡特"
+      enabled: true
+    - name: "EnshroudingCrystal"
+      name_cn: "裹尸水晶"
+      enabled: true
+    - name: "DivinationCard"
+      name_cn: "命运卡"
+      enabled: true
+    - name: "Artifact"
+      name_cn: "人工制品"
+      enabled: true
+    - name: "Oil"
+      name_cn: "油"
+      enabled: true
+    - name: "DeliriumOrb"
+      name_cn: "谵妄球"
+      enabled: true
+    - name: "Scarab"
+      name_cn: "圣甲虫"
+      enabled: true
+    - name: "Astrolabe"
+      name_cn: "星盘"
+      enabled: true
+    - name: "Fossil"
+      name_cn: "匂石"
+      enabled: true
+    - name: "Resonator"
+      name_cn: "共振器"
+      enabled: true
+    - name: "Essence"
+      name_cn: "精华"
+      enabled: true
+
+# ============================================================
+# 储藏物品端点 (Stash Item)
+# 端点: /poe1/api/economy/stash/current/item/overview
+# ============================================================
+stash_item:
+  endpoint: "/poe1/api/economy/stash/current/item/overview"
+  types:
+    - name: "Wombgift"
+      name_cn: "孕育石"
+      enabled: true
+    - name: "Incubator"
+      name_cn: "孵化器"
+      enabled: true
+    - name: "UniqueWeapon"
+      name_cn: "暗金武器"
+      enabled: true
+    - name: "UniqueArmour"
+      name_cn: "暗金护甲"
+      enabled: true
+    - name: "UniqueAccessory"
+      name_cn: "暗金饰品"
+      enabled: true
+    - name: "UniqueFlask"
+      name_cn: "暗金药水"
+      enabled: true
+    - name: "UniqueJewel"
+      name_cn: "暗金珠宝"
+      enabled: true
+    - name: "ForbiddenJewel"
+      name_cn: "禁忌珠宝"
+      enabled: true
+    - name: "ShrineBelt"
+      name_cn: "神龛腰带"
+      enabled: true
+    - name: "UniqueTincture"
+      name_cn: "暗金酊剂"
+      enabled: true
+    - name: "UniqueRelic"
+      name_cn: "暗金遗物"
+      enabled: true
+    - name: "SkillGem"
+      name_cn: "技能宝石"
+      enabled: true
+    - name: "ImbuedGem"
+      name_cn: "灌注宝石"
+      enabled: true
+    - name: "ClusterJewel"
+      name_cn: "星团珠宝"
+      enabled: true
+    - name: "Map"
+      name_cn: "地图"
+      enabled: true
+    - name: "BlightedMap"
+      name_cn: "腐化地图"
+      enabled: true
+    - name: "BlightRavagedMap"
+      name_cn: "腐化肆虐地图"
+      enabled: true
+    - name: "UniqueMap"
+      name_cn: "暗金地图"
+      enabled: true
+    - name: "ValdoMap"
+      name_cn: "瓦尔多地图"
+      enabled: true
+    - name: "Invitation"
+      name_cn: "邀请函"
+      enabled: true
+    - name: "Memory"
+      name_cn: "记忆"
+      enabled: true
+    - name: "IncursionTemple"
+      name_cn: "瓦尔寺庙"
+      enabled: true
+    - name: "BaseType"
+      name_cn: "基底类型"
+      enabled: true
+    - name: "Flask"
+      name_cn: "药水"
+      enabled: true
+    - name: "Beast"
+      name_cn: "野兽"
+      enabled: true
+    - name: "Vial"
+      name_cn: "小瓶"
+      enabled: true
+
+# ============================================================
+# 储藏货币端点 (Stash Currency)
+# 端点: /poe1/api/economy/stash/current/currency/overview
+# ============================================================
+stash_currency:
+  endpoint: "/poe1/api/economy/stash/current/currency/overview"
+  types:
+    - name: "Currency"
+      name_cn: "通货"
+      enabled: true
+    - name: "Fragment"
+      name_cn: "碎片"
+      enabled: true

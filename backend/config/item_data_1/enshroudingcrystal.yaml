@@ -1,0 +1,57 @@
+meta:
+  league: Allflame
+  item_type: EnshroudingCrystal
+  source: poe.ninja
+  generated_at: '2026-08-14T08:29:36Z'
+  total_items: 5
+items:
+- item_uuid: 8138e14cd9c050c7e485751104b18ee2
+  name_en: Imperial Enshrouding Crystal
+  name_cn: 帝国雾隐水晶
+  item_type_en: EnshroudingCrystal
+  item_type_cn: 雾魇宝珠
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: imperial-enshrouding-crystal
+- item_uuid: 4f223f456616939c80c2b2a8fb49574a
+  name_en: Karui Enshrouding Crystal
+  name_cn: 卡鲁雾隐水晶
+  item_type_en: EnshroudingCrystal
+  item_type_cn: 雾魇宝珠
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: karui-enshrouding-crystal
+- item_uuid: fc6c5cd79fe078d98623ee168dae0046
+  name_en: Vaal Enshrouding Crystal
+  name_cn: 瓦尔雾隐水晶
+  item_type_en: EnshroudingCrystal
+  item_type_cn: 雾魇宝珠
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: vaal-enshrouding-crystal
+- item_uuid: d112de68d8f6cc8865912fec16444d94
+  name_en: Maraketh Enshrouding Crystal
+  name_cn: 马拉克斯雾隐水晶
+  item_type_en: EnshroudingCrystal
+  item_type_cn: 雾魇宝珠
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: maraketh-enshrouding-crystal
+- item_uuid: 3b05afe7a3782d78adb77786f31906d9
+  name_en: Templar Enshrouding Crystal
+  name_cn: 圣堂雾隐水晶
+  item_type_en: EnshroudingCrystal
+  item_type_cn: 雾魇宝珠
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: templar-enshrouding-crystal

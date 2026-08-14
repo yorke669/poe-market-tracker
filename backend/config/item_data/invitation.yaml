@@ -9,7 +9,7 @@ items:
   name_en: Screaming Invitation
   name_cn: 咆哮的邀请
   item_type_en: Invitation
-  item_type_cn: 邀请函
+  item_type_cn: 贤主之邀
   category: item
   base_type: null
   variant: null
@@ -25,7 +25,7 @@ items:
   name_en: Incandescent Invitation
   name_cn: 炽焰的邀请
   item_type_en: Invitation
-  item_type_cn: 邀请函
+  item_type_cn: 贤主之邀
   category: item
   base_type: null
   variant: null
@@ -41,7 +41,7 @@ items:
   name_en: Writhing Invitation
   name_cn: 蠕动的邀请
   item_type_en: Invitation
-  item_type_cn: 邀请函
+  item_type_cn: 贤主之邀
   category: item
   base_type: null
   variant: null
@@ -57,7 +57,7 @@ items:
   name_en: Polaric Invitation
   name_cn: 极星的邀请
   item_type_en: Invitation
-  item_type_cn: 邀请函
+  item_type_cn: 贤主之邀
   category: item
   base_type: null
   variant: null

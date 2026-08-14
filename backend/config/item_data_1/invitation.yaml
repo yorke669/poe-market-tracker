@@ -1,0 +1,71 @@
+meta:
+  league: Allflame
+  item_type: Invitation
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:31Z'
+  total_items: 4
+items:
+- item_uuid: 913ad99a44a808f0e65ec5eb68aad192
+  name_en: Screaming Invitation
+  name_cn: 咆哮的邀请
+  item_type_en: Invitation
+  item_type_cn: 贤主之邀
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9UYW5nbGVkT3JiUXVlc3Q1IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/75de691c2b/TangledOrbQuest5.png
+  details_id: screaming-invitation
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: 3bc9392f13719aa975d3cf0f12d4ddde
+  name_en: Incandescent Invitation
+  name_cn: 炽焰的邀请
+  item_type_en: Invitation
+  item_type_cn: 贤主之邀
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9DbGVhbnNpbmdGaXJlT3JiUXVlc3Q1IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e6f9234053/CleansingFireOrbQuest5.png
+  details_id: incandescent-invitation
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: df402e5206b07364eab189b2cff3f811
+  name_en: Polaric Invitation
+  name_cn: 极星的邀请
+  item_type_en: Invitation
+  item_type_cn: 贤主之邀
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9DbGVhbnNpbmdGaXJlT3JiUXVlc3QwIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b2cc512e70/CleansingFireOrbQuest0.png
+  details_id: polaric-invitation
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: db0b480e81c3d4443db298b669df79ff
+  name_en: Writhing Invitation
+  name_cn: 蠕动的邀请
+  item_type_en: Invitation
+  item_type_cn: 贤主之邀
+  category: item
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVlc3RJdGVtcy9UYW5nbGVkT3JiUXVlc3QwIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/5dbc2f3ffc/TangledOrbQuest0.png
+  details_id: writhing-invitation
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null

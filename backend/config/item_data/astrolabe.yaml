@@ -7,7 +7,7 @@ meta:
 items:
 - item_uuid: 3c7bee8c0062c2d385985a805439bfe9
   name_en: Deceptive Astrolabe
-  name_cn: ''
+  name_cn: 欺诈星盘
   item_type_en: Astrolabe
   item_type_cn: 星盘
   category: currency

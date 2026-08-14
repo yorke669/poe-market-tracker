@@ -14599,7 +14599,7 @@ items:
   item_type: null
 - item_uuid: fc33059652145e79370af8f272fb32b5
   name_en: Torture Cage
-  name_cn: 刑罚头笼
+  name_cn: 灵骨之冠
   item_type_en: ValdoMap
   item_type_cn: 瓦尔多地图
   category: item
@@ -24727,7 +24727,7 @@ items:
   item_type: null
 - item_uuid: 82964c087097518fb244505f2a2e48c9
   name_en: Ancient Shard
-  name_cn: 远古石碎片
+  name_cn: 原始蓝晶命能
   item_type_en: ValdoMap
   item_type_cn: 瓦尔多地图
   category: item

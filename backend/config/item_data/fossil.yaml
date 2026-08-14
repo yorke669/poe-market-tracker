@@ -9,7 +9,7 @@ items:
   name_en: Bound Fossil
   name_cn: 绑缚化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -19,7 +19,7 @@ items:
   name_en: Aberrant Fossil
   name_cn: 畸变化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -29,7 +29,7 @@ items:
   name_en: Aetheric Fossil
   name_cn: 以太化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -39,7 +39,7 @@ items:
   name_en: Bloodstained Fossil
   name_cn: 溅血化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -49,7 +49,7 @@ items:
   name_en: Dense Fossil
   name_cn: 致密化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -59,7 +59,7 @@ items:
   name_en: Fractured Fossil
   name_cn: 分裂化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -69,7 +69,7 @@ items:
   name_en: Fundamental Fossil
   name_cn: 根基化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -79,7 +79,7 @@ items:
   name_en: Gilded Fossil
   name_cn: 镶金化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -89,7 +89,7 @@ items:
   name_en: Glyphic Fossil
   name_cn: 雕刻化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -99,7 +99,7 @@ items:
   name_en: Jagged Fossil
   name_cn: 锯齿化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -109,7 +109,7 @@ items:
   name_en: Lucent Fossil
   name_cn: 透光化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -119,7 +119,7 @@ items:
   name_en: Opulent Fossil
   name_cn: 丰裕化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -129,7 +129,7 @@ items:
   name_en: Prismatic Fossil
   name_cn: 五彩化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -139,7 +139,7 @@ items:
   name_en: Pristine Fossil
   name_cn: 原始化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -149,7 +149,7 @@ items:
   name_en: Corroded Fossil
   name_cn: 腐蚀化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -159,7 +159,7 @@ items:
   name_en: Deft Fossil
   name_cn: 机巧化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -169,7 +169,7 @@ items:
   name_en: Faceted Fossil
   name_cn: 棱面化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -179,7 +179,7 @@ items:
   name_en: Frigid Fossil
   name_cn: 冰冽化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -189,7 +189,7 @@ items:
   name_en: Hollow Fossil
   name_cn: 镂空化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -199,7 +199,7 @@ items:
   name_en: Metallic Fossil
   name_cn: 金属化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -209,7 +209,7 @@ items:
   name_en: Sanctified Fossil
   name_cn: 圣洁化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -219,7 +219,7 @@ items:
   name_en: Scorched Fossil
   name_cn: 炽炎化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -229,7 +229,7 @@ items:
   name_en: Serrated Fossil
   name_cn: 狼牙化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -239,7 +239,7 @@ items:
   name_en: Shuddering Fossil
   name_cn: 震颤化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null
@@ -249,7 +249,7 @@ items:
   name_en: Tangled Fossil
   name_cn: 纠缠化石
   item_type_en: Fossil
-  item_type_cn: 匂石
+  item_type_cn: 化石
   category: currency
   base_type: null
   variant: null

@@ -217,7 +217,7 @@ items:
   details_id: screaming-essence-of-rage
 - item_uuid: 2f81bf64f197df80d5eaf255f7aa2514
   name_en: Screaming Essence Of Spite
-  name_cn: 刻毒之巨吼精华
+  name_cn: 刻毒之咆哮精华
   item_type_en: Essence
   item_type_cn: 精华
   category: currency
@@ -837,7 +837,7 @@ items:
   details_id: screaming-essence-of-wrath
 - item_uuid: 1c3c26c0cda15255e06c75ef0b073393
   name_en: Screaming Essence Of Zeal
-  name_cn: 热情之巨吼精华
+  name_cn: 热情之咆哮精华
   item_type_en: Essence
   item_type_cn: 精华
   category: currency

@@ -1,0 +1,317 @@
+meta:
+  league: Allflame
+  item_type: Runegraft
+  source: poe.ninja
+  generated_at: '2026-08-14T08:29:31Z'
+  total_items: 31
+items:
+- item_uuid: eda32f720d6b7f8babf2c538300dfbdf
+  name_en: Runegraft Of Blasphemy
+  name_cn: 渎神之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-blasphemy
+- item_uuid: 4519fbe34afe80a565dc2305b5c00243
+  name_en: Runegraft Of Consecration
+  name_cn: 奉献之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-consecration
+- item_uuid: 6274dd2f6b6548876ebb6367c61c6836
+  name_en: Runegraft Of Gemcraft
+  name_cn: 宝石工艺之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-gemcraft
+- item_uuid: 5c1af972240448ed81143a2ec9355791
+  name_en: Runegraft Of Quaffing
+  name_cn: 畅饮之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-quaffing
+- item_uuid: 2af6711c6f90b24e845945d34a26677a
+  name_en: Runegraft Of Rallying
+  name_cn: 奋锐之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-rallying
+- item_uuid: 85d160eac0a72ceeb030cfd99cec0be7
+  name_en: Runegraft Of Restitching
+  name_cn: 缝合之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-restitching
+- item_uuid: 04aab9dedbb054480bbe8975396766bf
+  name_en: Runegraft Of Stability
+  name_cn: 稳定之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-stability
+- item_uuid: 8fe57c6884ab783a8b32bb5d1ebc7dc3
+  name_en: Runegraft Of The Agile
+  name_cn: 灵巧之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-agile
+- item_uuid: 2d0b67ee5a76f2ae8b64cac781bd7ae3
+  name_en: Runegraft Of The Combatant
+  name_cn: 战士之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-combatant
+- item_uuid: 698b5158e3eb8eb4752d1ad0b5a562f4
+  name_en: Runegraft Of The Imbued
+  name_cn: 灌注之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-imbued
+- item_uuid: ec6231b258d07aef6d2fa73893076979
+  name_en: Runegraft Of The Jeweller
+  name_cn: 珠宝匠之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-jeweller
+- item_uuid: 7df3a6e6d3007738846921fc1f42aa55
+  name_en: Runegraft Of The Novamark
+  name_cn: 新星印记之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-novamark
+- item_uuid: 95e0505eb8033e532809eba86816fbbc
+  name_en: Runegraft Of The River
+  name_cn: 河川之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-river
+- item_uuid: dcba903f3c8f155db10c8489412b91e3
+  name_en: Runegraft Of The Sinistral
+  name_cn: 左旋之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-sinistral
+- item_uuid: 28cf0f92de561d349ff38a78b74cbfb1
+  name_en: Runegraft Of The Spellbound
+  name_cn: 着魔之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-spellbound
+- item_uuid: cc51d549113b02c433d5dbf750abaade
+  name_en: Runegraft Of The Witchmark
+  name_cn: 女巫印记之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-witchmark
+- item_uuid: 0c93fc1c071636853ab7449cdc1565e2
+  name_en: Runegraft Of Time
+  name_cn: 时光之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-time
+- item_uuid: fb951139bfb0967e8849bcdf276535fa
+  name_en: Runegraft Of Treachery
+  name_cn: 背叛之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-treachery
+- item_uuid: 157df7f3478c439979c2ddba3b7642ff
+  name_en: Runegraft Of Bellows
+  name_cn: 咆哮之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-bellows
+- item_uuid: dfcbfd2aa640026b13ed4b80368a6d3c
+  name_en: Runegraft Of Connection
+  name_cn: 联结之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-connection
+- item_uuid: 5ea7364a21e98c1ef83e032cc589cb3d
+  name_en: Runegraft Of Fury
+  name_cn: 狂怒之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-fury
+- item_uuid: 7895e7b15350382956c6b990a349c4f7
+  name_en: Runegraft Of Loyalty
+  name_cn: 忠诚之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-loyalty
+- item_uuid: ec8c8a4e3d2a1b7179940bbc1198733c
+  name_en: Runegraft Of Refraction
+  name_cn: 折射之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-refraction
+- item_uuid: 42031a3f46915fa03eb5689820a6800e
+  name_en: Runegraft Of Resurgence
+  name_cn: 复苏之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-resurgence
+- item_uuid: 398e7e27bb8ace94480c7838d69d2bf4
+  name_en: Runegraft Of Rotblood
+  name_cn: 腐血之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-rotblood
+- item_uuid: 0e83a466ba66f9a61fbd89828837d53b
+  name_en: Runegraft Of Suffering
+  name_cn: 苦难之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-suffering
+- item_uuid: 8f39550af9c52e1d2b549d80eeff8164
+  name_en: Runegraft Of The Angler
+  name_cn: 渔夫之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-angler
+- item_uuid: 069174dd2cc38c33c4f80bb707d2b043
+  name_en: Runegraft Of The Bound
+  name_cn: 束缚之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-bound
+- item_uuid: 23708fa1f72416d83ce45cfd270d230c
+  name_en: Runegraft Of The Fortress
+  name_cn: 堡垒之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-fortress
+- item_uuid: b23b3915186eebc8e047079b553cb073
+  name_en: Runegraft Of The Soulwick
+  name_cn: 魂芯之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-soulwick
+- item_uuid: 36c9047938fcc736ec124264313aba7a
+  name_en: Runegraft Of The Warp
+  name_cn: 曲空之符文嵌板
+  item_type_en: Runegraft
+  item_type_cn: 嵌板
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runegraft-of-the-warp

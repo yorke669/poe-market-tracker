@@ -1057,7 +1057,7 @@ items:
   details_id: the-catch
 - item_uuid: 1303cbd5f41a2c16bb9ac5bca6bc509c
   name_en: The Chains That Bind
-  name_cn: 束缚之炼
+  name_cn: 束缚之链
   item_type_en: DivinationCard
   item_type_cn: 命运卡
   category: currency
@@ -2137,7 +2137,7 @@ items:
   details_id: lucky-bastion
 - item_uuid: 84c85be0f05b19b20d53ebb0253a5e80
   name_en: Pearls Before Swine
-  name_cn: ''
+  name_cn: 明珠暗投
   item_type_en: DivinationCard
   item_type_cn: 命运卡
   category: currency
@@ -2147,7 +2147,7 @@ items:
   details_id: pearls-before-swine
 - item_uuid: d238cc2a63d307be8a8ef9a27ea92d08
   name_en: Divine Shard
-  name_cn: ''
+  name_cn: 神性碎片
   item_type_en: DivinationCard
   item_type_cn: 命运卡
   category: currency
@@ -2247,7 +2247,7 @@ items:
   details_id: endless-night
 - item_uuid: b6cbcedf5dcf4dabe89aaf173d3bcef8
   name_en: Energy Sword
-  name_cn: ''
+  name_cn: 能量之刃
   item_type_en: DivinationCard
   item_type_cn: 命运卡
   category: currency
@@ -2597,7 +2597,7 @@ items:
   details_id: rebirth
 - item_uuid: 630a4ad39bffab5b9a73d845a2753e74
   name_en: Reflection Of The Heart
-  name_cn: 心之倒影
+  name_cn: 生命之树
   item_type_en: DivinationCard
   item_type_cn: 命运卡
   category: currency
@@ -3467,7 +3467,7 @@ items:
   details_id: the-twilight-moon
 - item_uuid: d815e4bf90877ac7a2c4b98c06e4d514
   name_en: The Tyrant
-  name_cn: 暴虐之灵
+  name_cn: ' 暴虐之灵'
   item_type_en: DivinationCard
   item_type_cn: 命运卡
   category: currency

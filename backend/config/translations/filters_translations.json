@@ -1,0 +1,2505 @@
+{
+  "status_filters.status.option.securable": {
+    "id": "status",
+    "option_id": "securable",
+    "field": "option.text",
+    "en": "Instant Buyout",
+    "cn": "立即购买"
+  },
+  "type_filters.title": {
+    "id": "type_filters",
+    "field": "title",
+    "en": "Type Filters",
+    "cn": "类型过滤器"
+  },
+  "type_filters.category": {
+    "id": "category",
+    "field": "text",
+    "en": "Item Category",
+    "cn": "物品类型"
+  },
+  "type_filters.category.option.null": {
+    "id": "category",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "type_filters.category.option.weapon": {
+    "id": "category",
+    "option_id": "weapon",
+    "field": "option.text",
+    "en": "Any Weapon",
+    "cn": "任何武器"
+  },
+  "type_filters.category.option.weapon.one": {
+    "id": "category",
+    "option_id": "weapon.one",
+    "field": "option.text",
+    "en": "One-Handed Weapon",
+    "cn": "单手武器"
+  },
+  "type_filters.category.option.weapon.onemelee": {
+    "id": "category",
+    "option_id": "weapon.onemelee",
+    "field": "option.text",
+    "en": "One-Handed Melee Weapon",
+    "cn": "单手近战武器"
+  },
+  "type_filters.category.option.weapon.twomelee": {
+    "id": "category",
+    "option_id": "weapon.twomelee",
+    "field": "option.text",
+    "en": "Two-Handed Melee Weapon",
+    "cn": "双手近战武器"
+  },
+  "type_filters.category.option.weapon.bow": {
+    "id": "category",
+    "option_id": "weapon.bow",
+    "field": "option.text",
+    "en": "Bow",
+    "cn": "弓"
+  },
+  "type_filters.category.option.weapon.claw": {
+    "id": "category",
+    "option_id": "weapon.claw",
+    "field": "option.text",
+    "en": "Claw",
+    "cn": "爪"
+  },
+  "type_filters.category.option.weapon.dagger": {
+    "id": "category",
+    "option_id": "weapon.dagger",
+    "field": "option.text",
+    "en": "Any Dagger",
+    "cn": "任何匕首"
+  },
+  "type_filters.category.option.weapon.basedagger": {
+    "id": "category",
+    "option_id": "weapon.basedagger",
+    "field": "option.text",
+    "en": "Base Dagger",
+    "cn": "基础匕首"
+  },
+  "type_filters.category.option.weapon.runedagger": {
+    "id": "category",
+    "option_id": "weapon.runedagger",
+    "field": "option.text",
+    "en": "Rune Dagger",
+    "cn": "符文匕首"
+  },
+  "type_filters.category.option.weapon.oneaxe": {
+    "id": "category",
+    "option_id": "weapon.oneaxe",
+    "field": "option.text",
+    "en": "One-Handed Axe",
+    "cn": "单手斧"
+  },
+  "type_filters.category.option.weapon.onesword": {
+    "id": "category",
+    "option_id": "weapon.onesword",
+    "field": "option.text",
+    "en": "Any One-Handed Sword",
+    "cn": "任意单手剑"
+  },
+  "type_filters.category.option.weapon.basesword": {
+    "id": "category",
+    "option_id": "weapon.basesword",
+    "field": "option.text",
+    "en": "Base One-Handed Sword",
+    "cn": "基础单手剑"
+  },
+  "type_filters.category.option.weapon.rapier": {
+    "id": "category",
+    "option_id": "weapon.rapier",
+    "field": "option.text",
+    "en": "Rapier",
+    "cn": "细剑"
+  },
+  "type_filters.category.option.weapon.onemace": {
+    "id": "category",
+    "option_id": "weapon.onemace",
+    "field": "option.text",
+    "en": "Any One-Handed Mace",
+    "cn": "任意单手锤"
+  },
+  "type_filters.category.option.weapon.basemace": {
+    "id": "category",
+    "option_id": "weapon.basemace",
+    "field": "option.text",
+    "en": "Base One-Handed Mace",
+    "cn": "基础单手锤"
+  },
+  "type_filters.category.option.weapon.sceptre": {
+    "id": "category",
+    "option_id": "weapon.sceptre",
+    "field": "option.text",
+    "en": "Sceptre",
+    "cn": "短杖"
+  },
+  "type_filters.category.option.weapon.staff": {
+    "id": "category",
+    "option_id": "weapon.staff",
+    "field": "option.text",
+    "en": "Any Staff",
+    "cn": "任何长杖"
+  },
+  "type_filters.category.option.weapon.basestaff": {
+    "id": "category",
+    "option_id": "weapon.basestaff",
+    "field": "option.text",
+    "en": "Base Staff",
+    "cn": "基础长杖"
+  },
+  "type_filters.category.option.weapon.warstaff": {
+    "id": "category",
+    "option_id": "weapon.warstaff",
+    "field": "option.text",
+    "en": "Warstaff",
+    "cn": "战争长杖"
+  },
+  "type_filters.category.option.weapon.twoaxe": {
+    "id": "category",
+    "option_id": "weapon.twoaxe",
+    "field": "option.text",
+    "en": "Two-Handed Axe",
+    "cn": "双手斧"
+  },
+  "type_filters.category.option.weapon.twomace": {
+    "id": "category",
+    "option_id": "weapon.twomace",
+    "field": "option.text",
+    "en": "Two-Handed Mace",
+    "cn": "双手锤"
+  },
+  "type_filters.category.option.weapon.twosword": {
+    "id": "category",
+    "option_id": "weapon.twosword",
+    "field": "option.text",
+    "en": "Two-Handed Sword",
+    "cn": "双手剑"
+  },
+  "type_filters.category.option.weapon.wand": {
+    "id": "category",
+    "option_id": "weapon.wand",
+    "field": "option.text",
+    "en": "Wand",
+    "cn": "法杖"
+  },
+  "type_filters.category.option.weapon.rod": {
+    "id": "category",
+    "option_id": "weapon.rod",
+    "field": "option.text",
+    "en": "Fishing Rod",
+    "cn": "鱼竿"
+  },
+  "type_filters.category.option.armour": {
+    "id": "category",
+    "option_id": "armour",
+    "field": "option.text",
+    "en": "Any Armour",
+    "cn": "任何护甲"
+  },
+  "type_filters.category.option.armour.chest": {
+    "id": "category",
+    "option_id": "armour.chest",
+    "field": "option.text",
+    "en": "Body Armour",
+    "cn": "胸甲"
+  },
+  "type_filters.category.option.armour.boots": {
+    "id": "category",
+    "option_id": "armour.boots",
+    "field": "option.text",
+    "en": "Boots",
+    "cn": "鞋子"
+  },
+  "type_filters.category.option.armour.gloves": {
+    "id": "category",
+    "option_id": "armour.gloves",
+    "field": "option.text",
+    "en": "Gloves",
+    "cn": "手套"
+  },
+  "type_filters.category.option.armour.helmet": {
+    "id": "category",
+    "option_id": "armour.helmet",
+    "field": "option.text",
+    "en": "Helmet",
+    "cn": "头盔"
+  },
+  "type_filters.category.option.armour.shield": {
+    "id": "category",
+    "option_id": "armour.shield",
+    "field": "option.text",
+    "en": "Shield",
+    "cn": "盾"
+  },
+  "type_filters.category.option.armour.quiver": {
+    "id": "category",
+    "option_id": "armour.quiver",
+    "field": "option.text",
+    "en": "Quiver",
+    "cn": "箭袋"
+  },
+  "type_filters.category.option.accessory": {
+    "id": "category",
+    "option_id": "accessory",
+    "field": "option.text",
+    "en": "Any Accessory",
+    "cn": "任何配件"
+  },
+  "type_filters.category.option.accessory.amulet": {
+    "id": "category",
+    "option_id": "accessory.amulet",
+    "field": "option.text",
+    "en": "Amulet",
+    "cn": "项链"
+  },
+  "type_filters.category.option.accessory.belt": {
+    "id": "category",
+    "option_id": "accessory.belt",
+    "field": "option.text",
+    "en": "Belt",
+    "cn": "腰带"
+  },
+  "type_filters.category.option.accessory.ring": {
+    "id": "category",
+    "option_id": "accessory.ring",
+    "field": "option.text",
+    "en": "Ring",
+    "cn": "戒指"
+  },
+  "type_filters.category.option.accessory.trinket": {
+    "id": "category",
+    "option_id": "accessory.trinket",
+    "field": "option.text",
+    "en": "Trinket",
+    "cn": "饰品"
+  },
+  "type_filters.category.option.gem": {
+    "id": "category",
+    "option_id": "gem",
+    "field": "option.text",
+    "en": "Any Gem",
+    "cn": "任何宝石"
+  },
+  "type_filters.category.option.gem.activegem": {
+    "id": "category",
+    "option_id": "gem.activegem",
+    "field": "option.text",
+    "en": "Skill Gem",
+    "cn": "技能宝石"
+  },
+  "type_filters.category.option.gem.supportgem": {
+    "id": "category",
+    "option_id": "gem.supportgem",
+    "field": "option.text",
+    "en": "Support Gem",
+    "cn": "辅助宝石"
+  },
+  "type_filters.category.option.gem.supportgemplus": {
+    "id": "category",
+    "option_id": "gem.supportgemplus",
+    "field": "option.text",
+    "en": "Awakened Support Gem",
+    "cn": "强化辅助宝石"
+  },
+  "type_filters.category.option.jewel": {
+    "id": "category",
+    "option_id": "jewel",
+    "field": "option.text",
+    "en": "Any Jewel",
+    "cn": "任何珠宝"
+  },
+  "type_filters.category.option.jewel.base": {
+    "id": "category",
+    "option_id": "jewel.base",
+    "field": "option.text",
+    "en": "Base Jewel",
+    "cn": "基础珠宝"
+  },
+  "type_filters.category.option.jewel.abyss": {
+    "id": "category",
+    "option_id": "jewel.abyss",
+    "field": "option.text",
+    "en": "Abyss Jewel",
+    "cn": "深渊珠宝"
+  },
+  "type_filters.category.option.jewel.cluster": {
+    "id": "category",
+    "option_id": "jewel.cluster",
+    "field": "option.text",
+    "en": "Cluster Jewel",
+    "cn": "星团珠宝"
+  },
+  "type_filters.category.option.flask": {
+    "id": "category",
+    "option_id": "flask",
+    "field": "option.text",
+    "en": "Flask",
+    "cn": "药剂"
+  },
+  "type_filters.category.option.map": {
+    "id": "category",
+    "option_id": "map",
+    "field": "option.text",
+    "en": "Map",
+    "cn": "地图"
+  },
+  "type_filters.category.option.map.fragment": {
+    "id": "category",
+    "option_id": "map.fragment",
+    "field": "option.text",
+    "en": "Map Fragment",
+    "cn": "地图碎片"
+  },
+  "type_filters.category.option.map.breachstone": {
+    "id": "category",
+    "option_id": "map.breachstone",
+    "field": "option.text",
+    "en": "Breachstone",
+    "cn": "裂隙石"
+  },
+  "type_filters.category.option.map.invitation": {
+    "id": "category",
+    "option_id": "map.invitation",
+    "field": "option.text",
+    "en": "Maven's Invitation",
+    "cn": "贤主之邀"
+  },
+  "type_filters.category.option.map.scarab": {
+    "id": "category",
+    "option_id": "map.scarab",
+    "field": "option.text",
+    "en": "Scarab",
+    "cn": "圣甲虫"
+  },
+  "type_filters.category.option.leaguestone": {
+    "id": "category",
+    "option_id": "leaguestone",
+    "field": "option.text",
+    "en": "Leaguestone",
+    "cn": "赛季石"
+  },
+  "type_filters.category.option.memoryline": {
+    "id": "category",
+    "option_id": "memoryline",
+    "field": "option.text",
+    "en": "Memory Line",
+    "cn": "回忆线"
+  },
+  "type_filters.category.option.card": {
+    "id": "category",
+    "option_id": "card",
+    "field": "option.text",
+    "en": "Divination Card",
+    "cn": "命运卡"
+  },
+  "type_filters.category.option.monster.beast": {
+    "id": "category",
+    "option_id": "monster.beast",
+    "field": "option.text",
+    "en": "Captured Beast",
+    "cn": "已捕魔物"
+  },
+  "type_filters.category.option.monster.yellowbeast": {
+    "id": "category",
+    "option_id": "monster.yellowbeast",
+    "field": "option.text",
+    "en": "Yellow Beast",
+    "cn": "黄魔物"
+  },
+  "type_filters.category.option.monster.redbeast": {
+    "id": "category",
+    "option_id": "monster.redbeast",
+    "field": "option.text",
+    "en": "Red Beast",
+    "cn": "红魔物"
+  },
+  "type_filters.category.option.heistequipment": {
+    "id": "category",
+    "option_id": "heistequipment",
+    "field": "option.text",
+    "en": "Any Heist Equipment",
+    "cn": "任何赏金物品"
+  },
+  "type_filters.category.option.heistequipment.heistweapon": {
+    "id": "category",
+    "option_id": "heistequipment.heistweapon",
+    "field": "option.text",
+    "en": "Heist Gear",
+    "cn": "赏金猎人装备"
+  },
+  "type_filters.category.option.heistequipment.heisttool": {
+    "id": "category",
+    "option_id": "heistequipment.heisttool",
+    "field": "option.text",
+    "en": "Heist Tool",
+    "cn": "赏金猎人工具"
+  },
+  "type_filters.category.option.heistequipment.heistutility": {
+    "id": "category",
+    "option_id": "heistequipment.heistutility",
+    "field": "option.text",
+    "en": "Heist Cloak",
+    "cn": "赏金猎人披风"
+  },
+  "type_filters.category.option.heistequipment.heistreward": {
+    "id": "category",
+    "option_id": "heistequipment.heistreward",
+    "field": "option.text",
+    "en": "Heist Brooch",
+    "cn": "赏金猎人胸针"
+  },
+  "type_filters.category.option.heistmission": {
+    "id": "category",
+    "option_id": "heistmission",
+    "field": "option.text",
+    "en": "Any Heist Mission",
+    "cn": "赏金任务"
+  },
+  "type_filters.category.option.heistmission.contract": {
+    "id": "category",
+    "option_id": "heistmission.contract",
+    "field": "option.text",
+    "en": "Heist Contract",
+    "cn": "赏金契约"
+  },
+  "type_filters.category.option.heistmission.blueprint": {
+    "id": "category",
+    "option_id": "heistmission.blueprint",
+    "field": "option.text",
+    "en": "Heist Blueprint",
+    "cn": "赏金蓝图"
+  },
+  "type_filters.category.option.logbook": {
+    "id": "category",
+    "option_id": "logbook",
+    "field": "option.text",
+    "en": "Any Expedition Logbook",
+    "cn": "任意先祖秘藏日志"
+  },
+  "type_filters.category.option.sanctum.research": {
+    "id": "category",
+    "option_id": "sanctum.research",
+    "field": "option.text",
+    "en": "Sanctum Research",
+    "cn": "永生禁域研究"
+  },
+  "type_filters.category.option.sanctum.relic": {
+    "id": "category",
+    "option_id": "sanctum.relic",
+    "field": "option.text",
+    "en": "Sanctum Relic",
+    "cn": "禁域遗物"
+  },
+  "type_filters.category.option.tincture": {
+    "id": "category",
+    "option_id": "tincture",
+    "field": "option.text",
+    "en": "Any Tincture",
+    "cn": "任意酊剂"
+  },
+  "type_filters.category.option.corpse": {
+    "id": "category",
+    "option_id": "corpse",
+    "field": "option.text",
+    "en": "Any Corpse",
+    "cn": "任意灵柩"
+  },
+  "type_filters.category.option.idol": {
+    "id": "category",
+    "option_id": "idol",
+    "field": "option.text",
+    "en": "Any Idol",
+    "cn": "任何魔偶"
+  },
+  "type_filters.category.option.graft": {
+    "id": "category",
+    "option_id": "graft",
+    "field": "option.text",
+    "en": "Any Graft",
+    "cn": "任何移植物"
+  },
+  "type_filters.category.option.wombgift": {
+    "id": "category",
+    "option_id": "wombgift",
+    "field": "option.text",
+    "en": "Any Wombgift",
+    "cn": "任何孕育之礼"
+  },
+  "type_filters.category.option.enshrouded": {
+    "id": "category",
+    "option_id": "enshrouded",
+    "field": "option.text",
+    "en": "Any Enshrouded Item",
+    "cn": "任意雾隐物品"
+  },
+  "type_filters.category.option.chart": {
+    "id": "category",
+    "option_id": "chart",
+    "field": "option.text",
+    "en": "Any Chart",
+    "cn": "任意海图"
+  },
+  "type_filters.category.option.currency": {
+    "id": "category",
+    "option_id": "currency",
+    "field": "option.text",
+    "en": "Any Currency",
+    "cn": "任何通货"
+  },
+  "type_filters.category.option.currency.piece": {
+    "id": "category",
+    "option_id": "currency.piece",
+    "field": "option.text",
+    "en": "Unique Fragment",
+    "cn": "任何碎片"
+  },
+  "type_filters.category.option.currency.resonator": {
+    "id": "category",
+    "option_id": "currency.resonator",
+    "field": "option.text",
+    "en": "Resonator",
+    "cn": "共振器"
+  },
+  "type_filters.category.option.currency.fossil": {
+    "id": "category",
+    "option_id": "currency.fossil",
+    "field": "option.text",
+    "en": "Fossil",
+    "cn": "化石"
+  },
+  "type_filters.category.option.currency.incubator": {
+    "id": "category",
+    "option_id": "currency.incubator",
+    "field": "option.text",
+    "en": "Incubator",
+    "cn": "孕育石"
+  },
+  "type_filters.category.option.currency.heistobjective": {
+    "id": "category",
+    "option_id": "currency.heistobjective",
+    "field": "option.text",
+    "en": "Heist Target",
+    "cn": "赏金目标"
+  },
+  "type_filters.category.option.currency.omen": {
+    "id": "category",
+    "option_id": "currency.omen",
+    "field": "option.text",
+    "en": "Omen",
+    "cn": "预兆"
+  },
+  "type_filters.category.option.currency.tattoo": {
+    "id": "category",
+    "option_id": "currency.tattoo",
+    "field": "option.text",
+    "en": "Tattoo",
+    "cn": "文身"
+  },
+  "type_filters.rarity": {
+    "id": "rarity",
+    "field": "text",
+    "en": "Item Rarity",
+    "cn": "物品稀有度"
+  },
+  "type_filters.rarity.option.null": {
+    "id": "rarity",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "type_filters.rarity.option.normal": {
+    "id": "rarity",
+    "option_id": "normal",
+    "field": "option.text",
+    "en": "Normal",
+    "cn": "一般"
+  },
+  "type_filters.rarity.option.magic": {
+    "id": "rarity",
+    "option_id": "magic",
+    "field": "option.text",
+    "en": "Magic",
+    "cn": "魔法"
+  },
+  "type_filters.rarity.option.rare": {
+    "id": "rarity",
+    "option_id": "rare",
+    "field": "option.text",
+    "en": "Rare",
+    "cn": "稀有"
+  },
+  "type_filters.rarity.option.unique": {
+    "id": "rarity",
+    "option_id": "unique",
+    "field": "option.text",
+    "en": "Unique",
+    "cn": "传奇"
+  },
+  "type_filters.rarity.option.uniquefoil": {
+    "id": "rarity",
+    "option_id": "uniquefoil",
+    "field": "option.text",
+    "en": "Unique (Foil)",
+    "cn": "传奇（烫金）"
+  },
+  "type_filters.rarity.option.nonunique": {
+    "id": "rarity",
+    "option_id": "nonunique",
+    "field": "option.text",
+    "en": "Any Non-Unique",
+    "cn": "任何非传奇"
+  },
+  "weapon_filters.title": {
+    "id": "weapon_filters",
+    "field": "title",
+    "en": "Weapon Filters",
+    "cn": "武器过滤"
+  },
+  "weapon_filters.damage": {
+    "id": "damage",
+    "field": "text",
+    "en": "Damage",
+    "cn": "伤害"
+  },
+  "weapon_filters.aps": {
+    "id": "aps",
+    "field": "text",
+    "en": "Attacks per Second",
+    "cn": "每秒攻击次数"
+  },
+  "weapon_filters.crit": {
+    "id": "crit",
+    "field": "text",
+    "en": "Critical Chance",
+    "cn": "暴击几率"
+  },
+  "weapon_filters.dps": {
+    "id": "dps",
+    "field": "text",
+    "en": "Damage per Second",
+    "cn": "每秒伤害"
+  },
+  "weapon_filters.pdps": {
+    "id": "pdps",
+    "field": "text",
+    "en": "Physical DPS",
+    "cn": "每秒物理伤害"
+  },
+  "weapon_filters.edps": {
+    "id": "edps",
+    "field": "text",
+    "en": "Elemental DPS",
+    "cn": "每秒元素伤害"
+  },
+  "armour_filters.title": {
+    "id": "armour_filters",
+    "field": "title",
+    "en": "Armour Filters",
+    "cn": "护甲过滤"
+  },
+  "armour_filters.ar": {
+    "id": "ar",
+    "field": "text",
+    "en": "Armour",
+    "cn": "护甲"
+  },
+  "armour_filters.ar.tip": {
+    "id": "ar",
+    "field": "tip",
+    "en": "Includes base value, local modifiers, and maximum quality",
+    "cn": "包括基础数值、本地词缀、最大品质"
+  },
+  "armour_filters.ev": {
+    "id": "ev",
+    "field": "text",
+    "en": "Evasion",
+    "cn": "闪避"
+  },
+  "armour_filters.ev.tip": {
+    "id": "ev",
+    "field": "tip",
+    "en": "Includes base value, local modifiers, and maximum quality",
+    "cn": "包括基础数值、本地词缀、最大品质"
+  },
+  "armour_filters.es": {
+    "id": "es",
+    "field": "text",
+    "en": "Energy Shield",
+    "cn": "能量护盾"
+  },
+  "armour_filters.es.tip": {
+    "id": "es",
+    "field": "tip",
+    "en": "Includes base value, local modifiers, and maximum quality",
+    "cn": "包括基础数值、本地词缀、最大品质"
+  },
+  "armour_filters.ward": {
+    "id": "ward",
+    "field": "text",
+    "en": "Ward",
+    "cn": "结界"
+  },
+  "armour_filters.ward.tip": {
+    "id": "ward",
+    "field": "tip",
+    "en": "Includes base value, local modifiers, and maximum quality",
+    "cn": "包括基础数值、本地词缀、最大品质"
+  },
+  "armour_filters.block": {
+    "id": "block",
+    "field": "text",
+    "en": "Block",
+    "cn": "格挡"
+  },
+  "armour_filters.block.tip": {
+    "id": "block",
+    "field": "tip",
+    "en": "Includes base value and local modifiers",
+    "cn": "包括基础数值和本地词缀"
+  },
+  "armour_filters.base_defence_percentile": {
+    "id": "base_defence_percentile",
+    "field": "text",
+    "en": "Base Percentile",
+    "cn": "基础百分比"
+  },
+  "armour_filters.base_defence_percentile.tip": {
+    "id": "base_defence_percentile",
+    "field": "tip",
+    "en": "The percentile of all base defence rolls, averaged (0-100%)",
+    "cn": "所有基础防御的百分数，平均（0-100%）"
+  },
+  "socket_filters.title": {
+    "id": "socket_filters",
+    "field": "title",
+    "en": "Socket Filters",
+    "cn": "插槽过滤"
+  },
+  "socket_filters.sockets": {
+    "id": "sockets",
+    "field": "text",
+    "en": "Sockets",
+    "cn": "插槽"
+  },
+  "socket_filters.links": {
+    "id": "links",
+    "field": "text",
+    "en": "Link Groups",
+    "cn": "连结组"
+  },
+  "req_filters.title": {
+    "id": "req_filters",
+    "field": "title",
+    "en": "Requirements",
+    "cn": "需求"
+  },
+  "req_filters.lvl": {
+    "id": "lvl",
+    "field": "text",
+    "en": "Level",
+    "cn": "等级"
+  },
+  "req_filters.str": {
+    "id": "str",
+    "field": "text",
+    "en": "Strength",
+    "cn": "力量"
+  },
+  "req_filters.dex": {
+    "id": "dex",
+    "field": "text",
+    "en": "Dexterity",
+    "cn": "敏捷"
+  },
+  "req_filters.int": {
+    "id": "int",
+    "field": "text",
+    "en": "Intelligence",
+    "cn": "智慧"
+  },
+  "req_filters.class": {
+    "id": "class",
+    "field": "text",
+    "en": "Character Class",
+    "cn": "角色"
+  },
+  "req_filters.class.option.null": {
+    "id": "class",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "req_filters.class.option.scion": {
+    "id": "class",
+    "option_id": "scion",
+    "field": "option.text",
+    "en": "Scion",
+    "cn": "贵族"
+  },
+  "req_filters.class.option.marauder": {
+    "id": "class",
+    "option_id": "marauder",
+    "field": "option.text",
+    "en": "Marauder",
+    "cn": "野蛮人"
+  },
+  "req_filters.class.option.ranger": {
+    "id": "class",
+    "option_id": "ranger",
+    "field": "option.text",
+    "en": "Ranger",
+    "cn": "游侠"
+  },
+  "req_filters.class.option.witch": {
+    "id": "class",
+    "option_id": "witch",
+    "field": "option.text",
+    "en": "Witch",
+    "cn": "女巫"
+  },
+  "req_filters.class.option.duelist": {
+    "id": "class",
+    "option_id": "duelist",
+    "field": "option.text",
+    "en": "Duelist",
+    "cn": "决斗者"
+  },
+  "req_filters.class.option.templar": {
+    "id": "class",
+    "option_id": "templar",
+    "field": "option.text",
+    "en": "Templar",
+    "cn": "圣堂武僧"
+  },
+  "req_filters.class.option.shadow": {
+    "id": "class",
+    "option_id": "shadow",
+    "field": "option.text",
+    "en": "Shadow",
+    "cn": "暗影刺客"
+  },
+  "map_filters.title": {
+    "id": "map_filters",
+    "field": "title",
+    "en": "Map/Chart Filters",
+    "cn": "地图/海图过滤器"
+  },
+  "map_filters.map_tier": {
+    "id": "map_tier",
+    "field": "text",
+    "en": "Map Tier",
+    "cn": "地图等级"
+  },
+  "map_filters.map_packsize": {
+    "id": "map_packsize",
+    "field": "text",
+    "en": "Increased Packsize",
+    "cn": "提高怪物群大小"
+  },
+  "map_filters.map_iiq": {
+    "id": "map_iiq",
+    "field": "text",
+    "en": "Increased Item Quantity",
+    "cn": "物品掉落数量增加"
+  },
+  "map_filters.map_iir": {
+    "id": "map_iir",
+    "field": "text",
+    "en": "Increased Item Rarity",
+    "cn": "物品稀有度增加"
+  },
+  "map_filters.map_gold": {
+    "id": "map_gold",
+    "field": "text",
+    "en": "Chart Gold",
+    "cn": "海图金币"
+  },
+  "map_filters.chart_sulphur": {
+    "id": "chart_sulphur",
+    "field": "text",
+    "en": "Chart Sulphur",
+    "cn": "海图硫磺"
+  },
+  "map_filters.chart_shape": {
+    "id": "chart_shape",
+    "field": "text",
+    "en": "Chart Shape",
+    "cn": "海图塑型"
+  },
+  "map_filters.chart_shape.option.null": {
+    "id": "chart_shape",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "map_filters.chart_shape.option.1": {
+    "id": "chart_shape",
+    "option_id": "1",
+    "field": "option.text",
+    "en": "End",
+    "cn": "结束"
+  },
+  "map_filters.chart_shape.option.2": {
+    "id": "chart_shape",
+    "option_id": "2",
+    "field": "option.text",
+    "en": "Corner",
+    "cn": "角落"
+  },
+  "map_filters.chart_shape.option.3": {
+    "id": "chart_shape",
+    "option_id": "3",
+    "field": "option.text",
+    "en": "Straight",
+    "cn": "直线"
+  },
+  "map_filters.chart_shape.option.4": {
+    "id": "chart_shape",
+    "option_id": "4",
+    "field": "option.text",
+    "en": "Junction",
+    "cn": "交汇"
+  },
+  "map_filters.chart_shape.option.5": {
+    "id": "chart_shape",
+    "option_id": "5",
+    "field": "option.text",
+    "en": "Crossing",
+    "cn": "岔路"
+  },
+  "map_filters.area_level": {
+    "id": "area_level",
+    "field": "text",
+    "en": "Area Level",
+    "cn": "区域等级"
+  },
+  "map_filters.map_series": {
+    "id": "map_series",
+    "field": "text",
+    "en": "Map Series",
+    "cn": "地图系列"
+  },
+  "map_filters.map_series.option.null": {
+    "id": "map_series",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "map_filters.map_series.option.current": {
+    "id": "map_series",
+    "option_id": "current",
+    "field": "option.text",
+    "en": "Current",
+    "cn": "当前"
+  },
+  "map_filters.map_series.option.keepers": {
+    "id": "map_series",
+    "option_id": "keepers",
+    "field": "option.text",
+    "en": "Keepers",
+    "cn": "守护者"
+  },
+  "map_filters.map_series.option.mercenary": {
+    "id": "map_series",
+    "option_id": "mercenary",
+    "field": "option.text",
+    "en": "Mercenaries",
+    "cn": "佣兵"
+  },
+  "map_filters.map_series.option.settlers": {
+    "id": "map_series",
+    "option_id": "settlers",
+    "field": "option.text",
+    "en": "Settlers",
+    "cn": "君锋城下"
+  },
+  "map_filters.map_series.option.necropolis": {
+    "id": "map_series",
+    "option_id": "necropolis",
+    "field": "option.text",
+    "en": "Necropolis",
+    "cn": "死寂亡城"
+  },
+  "map_filters.map_series.option.azmeri": {
+    "id": "map_series",
+    "option_id": "azmeri",
+    "field": "option.text",
+    "en": "Affliction",
+    "cn": "迷虫之雾"
+  },
+  "map_filters.map_series.option.ancestor": {
+    "id": "map_series",
+    "option_id": "ancestor",
+    "field": "option.text",
+    "en": "Ancestor",
+    "cn": "命运试炼"
+  },
+  "map_filters.map_series.option.crucible": {
+    "id": "map_series",
+    "option_id": "crucible",
+    "field": "option.text",
+    "en": "Crucible",
+    "cn": "古神熔炉"
+  },
+  "map_filters.map_series.option.sanctum": {
+    "id": "map_series",
+    "option_id": "sanctum",
+    "field": "option.text",
+    "en": "Sanctum",
+    "cn": "禁域"
+  },
+  "map_filters.map_series.option.lake": {
+    "id": "map_series",
+    "option_id": "lake",
+    "field": "option.text",
+    "en": "Kalandra",
+    "cn": "卡兰德"
+  },
+  "map_filters.map_series.option.sentinel": {
+    "id": "map_series",
+    "option_id": "sentinel",
+    "field": "option.text",
+    "en": "Sentinel",
+    "cn": "护卫"
+  },
+  "map_filters.map_series.option.archnemesis": {
+    "id": "map_series",
+    "option_id": "archnemesis",
+    "field": "option.text",
+    "en": "Archnemesis",
+    "cn": "罪恶枷锁"
+  },
+  "map_filters.map_series.option.scourge": {
+    "id": "map_series",
+    "option_id": "scourge",
+    "field": "option.text",
+    "en": "Scourge",
+    "cn": "异度天灾"
+  },
+  "map_filters.map_series.option.expedition": {
+    "id": "map_series",
+    "option_id": "expedition",
+    "field": "option.text",
+    "en": "Expedition",
+    "cn": "先祖秘藏"
+  },
+  "map_filters.map_series.option.ritual": {
+    "id": "map_series",
+    "option_id": "ritual",
+    "field": "option.text",
+    "en": "Ritual",
+    "cn": "S14驱灵赛季"
+  },
+  "map_filters.map_series.option.heist": {
+    "id": "map_series",
+    "option_id": "heist",
+    "field": "option.text",
+    "en": "Heist",
+    "cn": "S13夺宝赛季"
+  },
+  "map_filters.map_series.option.harvest": {
+    "id": "map_series",
+    "option_id": "harvest",
+    "field": "option.text",
+    "en": "Harvest",
+    "cn": "S12庄园赛季"
+  },
+  "map_filters.map_series.option.delirium": {
+    "id": "map_series",
+    "option_id": "delirium",
+    "field": "option.text",
+    "en": "Delirium",
+    "cn": "惊悸迷雾"
+  },
+  "map_filters.map_series.option.metamorph": {
+    "id": "map_series",
+    "option_id": "metamorph",
+    "field": "option.text",
+    "en": "Metamorph",
+    "cn": "S10灾变"
+  },
+  "map_filters.map_series.option.blight": {
+    "id": "map_series",
+    "option_id": "blight",
+    "field": "option.text",
+    "en": "Blight",
+    "cn": "菌潮"
+  },
+  "map_filters.map_series.option.legion": {
+    "id": "map_series",
+    "option_id": "legion",
+    "field": "option.text",
+    "en": "Legion",
+    "cn": "军团"
+  },
+  "map_filters.map_series.option.synthesis": {
+    "id": "map_series",
+    "option_id": "synthesis",
+    "field": "option.text",
+    "en": "Synthesis",
+    "cn": "虚空忆境"
+  },
+  "map_filters.map_series.option.betrayal": {
+    "id": "map_series",
+    "option_id": "betrayal",
+    "field": "option.text",
+    "en": "Betrayal",
+    "cn": "背叛者"
+  },
+  "map_filters.map_series.option.warfortheatlas": {
+    "id": "map_series",
+    "option_id": "warfortheatlas",
+    "field": "option.text",
+    "en": "War for the Atlas",
+    "cn": "异界争夺战"
+  },
+  "map_filters.map_series.option.atlasofworlds": {
+    "id": "map_series",
+    "option_id": "atlasofworlds",
+    "field": "option.text",
+    "en": "Atlas of Worlds",
+    "cn": "异界图鉴"
+  },
+  "map_filters.map_series.option.theawakening": {
+    "id": "map_series",
+    "option_id": "theawakening",
+    "field": "option.text",
+    "en": "The Awakening",
+    "cn": "大觉醒"
+  },
+  "map_filters.map_series.option.original": {
+    "id": "map_series",
+    "option_id": "original",
+    "field": "option.text",
+    "en": "Legacy",
+    "cn": "遗产"
+  },
+  "map_filters.map_blighted": {
+    "id": "map_blighted",
+    "field": "text",
+    "en": "Blighted Map",
+    "cn": "菌潮地图"
+  },
+  "map_filters.map_blighted.option.null": {
+    "id": "map_blighted",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "map_filters.map_blighted.option.true": {
+    "id": "map_blighted",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "map_filters.map_blighted.option.false": {
+    "id": "map_blighted",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "map_filters.map_uberblighted": {
+    "id": "map_uberblighted",
+    "field": "text",
+    "en": "Blight-ravaged Map",
+    "cn": "菌潮灭绝地图"
+  },
+  "map_filters.map_uberblighted.option.null": {
+    "id": "map_uberblighted",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "map_filters.map_uberblighted.option.true": {
+    "id": "map_uberblighted",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "map_filters.map_uberblighted.option.false": {
+    "id": "map_uberblighted",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "map_filters.map_completion_reward": {
+    "id": "map_completion_reward",
+    "field": "text",
+    "en": "Map Completion Reward",
+    "cn": "地图完成奖励"
+  },
+  "heist_filters.title": {
+    "id": "heist_filters",
+    "field": "title",
+    "en": "Heist Filters",
+    "cn": "夺宝玩法过滤"
+  },
+  "heist_filters.heist_wings": {
+    "id": "heist_wings",
+    "field": "text",
+    "en": "Wings Revealed",
+    "cn": "发现的侧厅"
+  },
+  "heist_filters.heist_max_wings": {
+    "id": "heist_max_wings",
+    "field": "text",
+    "en": "Total Wings",
+    "cn": "总侧厅"
+  },
+  "heist_filters.heist_escape_routes": {
+    "id": "heist_escape_routes",
+    "field": "text",
+    "en": "Escape Routes Revealed",
+    "cn": "发现逃亡路线"
+  },
+  "heist_filters.heist_max_escape_routes": {
+    "id": "heist_max_escape_routes",
+    "field": "text",
+    "en": "Total Escape Routes",
+    "cn": "总逃亡路线"
+  },
+  "heist_filters.heist_reward_rooms": {
+    "id": "heist_reward_rooms",
+    "field": "text",
+    "en": "Reward Rooms Revealed",
+    "cn": "破解的奖励室"
+  },
+  "heist_filters.heist_max_reward_rooms": {
+    "id": "heist_max_reward_rooms",
+    "field": "text",
+    "en": "Total Reward Rooms",
+    "cn": "总奖励室"
+  },
+  "heist_filters.heist_objective_value": {
+    "id": "heist_objective_value",
+    "field": "text",
+    "en": "Contract Objective Value",
+    "cn": "契约目标价值"
+  },
+  "heist_filters.heist_objective_value.option.null": {
+    "id": "heist_objective_value",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "heist_filters.heist_objective_value.option.moderate": {
+    "id": "heist_objective_value",
+    "option_id": "moderate",
+    "field": "option.text",
+    "en": "Moderate Value",
+    "cn": "价值中等"
+  },
+  "heist_filters.heist_objective_value.option.high": {
+    "id": "heist_objective_value",
+    "option_id": "high",
+    "field": "option.text",
+    "en": "High Value",
+    "cn": "价值很高"
+  },
+  "heist_filters.heist_objective_value.option.precious": {
+    "id": "heist_objective_value",
+    "option_id": "precious",
+    "field": "option.text",
+    "en": "Precious",
+    "cn": "珍稀之物"
+  },
+  "heist_filters.heist_objective_value.option.priceless": {
+    "id": "heist_objective_value",
+    "option_id": "priceless",
+    "field": "option.text",
+    "en": "Priceless",
+    "cn": "无价之宝"
+  },
+  "heist_filters.heist_lockpicking": {
+    "id": "heist_lockpicking",
+    "field": "text",
+    "en": "Lockpicking Level",
+    "cn": "解密术等级"
+  },
+  "heist_filters.heist_brute_force": {
+    "id": "heist_brute_force",
+    "field": "text",
+    "en": "Brute Force Level",
+    "cn": "凶蛮之力等级"
+  },
+  "heist_filters.heist_perception": {
+    "id": "heist_perception",
+    "field": "text",
+    "en": "Perception Level",
+    "cn": "洞察等级"
+  },
+  "heist_filters.heist_demolition": {
+    "id": "heist_demolition",
+    "field": "text",
+    "en": "Demolition Level",
+    "cn": "爆破等级"
+  },
+  "heist_filters.heist_counter_thaumaturgy": {
+    "id": "heist_counter_thaumaturgy",
+    "field": "text",
+    "en": "Counter-Thaum. Level",
+    "cn": "逆向奇术等级"
+  },
+  "heist_filters.heist_trap_disarmament": {
+    "id": "heist_trap_disarmament",
+    "field": "text",
+    "en": "Trap Disarmament Level",
+    "cn": "解除陷阱等级"
+  },
+  "heist_filters.heist_agility": {
+    "id": "heist_agility",
+    "field": "text",
+    "en": "Agility Level",
+    "cn": "灵敏等级"
+  },
+  "heist_filters.heist_deception": {
+    "id": "heist_deception",
+    "field": "text",
+    "en": "Deception Level",
+    "cn": "欺诈等级"
+  },
+  "heist_filters.heist_engineering": {
+    "id": "heist_engineering",
+    "field": "text",
+    "en": "Engineering Level",
+    "cn": "工程学等级"
+  },
+  "sanctum_filters.title": {
+    "id": "sanctum_filters",
+    "field": "title",
+    "en": "Sanctum Filters",
+    "cn": "禁域过滤"
+  },
+  "sanctum_filters.sanctum_resolve": {
+    "id": "sanctum_resolve",
+    "field": "text",
+    "en": "Resolve",
+    "cn": "坚毅"
+  },
+  "sanctum_filters.sanctum_max_resolve": {
+    "id": "sanctum_max_resolve",
+    "field": "text",
+    "en": "Maximum Resolve",
+    "cn": "最大坚毅"
+  },
+  "sanctum_filters.sanctum_inspiration": {
+    "id": "sanctum_inspiration",
+    "field": "text",
+    "en": "Inspiration",
+    "cn": "启迪"
+  },
+  "sanctum_filters.sanctum_gold": {
+    "id": "sanctum_gold",
+    "field": "text",
+    "en": "Aureus",
+    "cn": "耀金币"
+  },
+  "ultimatum_filters.title": {
+    "id": "ultimatum_filters",
+    "field": "title",
+    "en": "Ultimatum Filters",
+    "cn": "致命贪婪过滤器"
+  },
+  "ultimatum_filters.ultimatum_challenge": {
+    "id": "ultimatum_challenge",
+    "field": "text",
+    "en": "Challenge Type",
+    "cn": "挑战类型"
+  },
+  "ultimatum_filters.ultimatum_challenge.option.null": {
+    "id": "ultimatum_challenge",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "ultimatum_filters.ultimatum_challenge.option.Exterminate": {
+    "id": "ultimatum_challenge",
+    "option_id": "Exterminate",
+    "field": "option.text",
+    "en": "Defeat Waves of Enemies",
+    "cn": "击败的怪物波数"
+  },
+  "ultimatum_filters.ultimatum_challenge.option.Survival": {
+    "id": "ultimatum_challenge",
+    "option_id": "Survival",
+    "field": "option.text",
+    "en": "Survive",
+    "cn": "幸存"
+  },
+  "ultimatum_filters.ultimatum_challenge.option.Defense": {
+    "id": "ultimatum_challenge",
+    "option_id": "Defense",
+    "field": "option.text",
+    "en": "Protect the Altar",
+    "cn": "保护祭坛"
+  },
+  "ultimatum_filters.ultimatum_challenge.option.Conquer": {
+    "id": "ultimatum_challenge",
+    "option_id": "Conquer",
+    "field": "option.text",
+    "en": "Stand in the Stone Circles",
+    "cn": "站进石圈"
+  },
+  "ultimatum_filters.ultimatum_reward": {
+    "id": "ultimatum_reward",
+    "field": "text",
+    "en": "Reward Type",
+    "cn": "奖励类型"
+  },
+  "ultimatum_filters.ultimatum_reward.option.null": {
+    "id": "ultimatum_reward",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "ultimatum_filters.ultimatum_reward.option.DoubleCurrency": {
+    "id": "ultimatum_reward",
+    "option_id": "DoubleCurrency",
+    "field": "option.text",
+    "en": "Currency",
+    "cn": "通货"
+  },
+  "ultimatum_filters.ultimatum_reward.option.DoubleDivCards": {
+    "id": "ultimatum_reward",
+    "option_id": "DoubleDivCards",
+    "field": "option.text",
+    "en": "Divination Cards",
+    "cn": "命运卡"
+  },
+  "ultimatum_filters.ultimatum_reward.option.MirrorRare": {
+    "id": "ultimatum_reward",
+    "option_id": "MirrorRare",
+    "field": "option.text",
+    "en": "Mirrored Rare Item",
+    "cn": "镜像稀有物品"
+  },
+  "ultimatum_filters.ultimatum_reward.option.ExchangeUnique": {
+    "id": "ultimatum_reward",
+    "option_id": "ExchangeUnique",
+    "field": "option.text",
+    "en": "Unique Item",
+    "cn": "传奇物品"
+  },
+  "ultimatum_filters.ultimatum_input": {
+    "id": "ultimatum_input",
+    "field": "text",
+    "en": "Required Item",
+    "cn": "需要的物品"
+  },
+  "ultimatum_filters.ultimatum_output": {
+    "id": "ultimatum_output",
+    "field": "text",
+    "en": "Reward Unique",
+    "cn": "奖励传奇物品"
+  },
+  "misc_filters.title": {
+    "id": "misc_filters",
+    "field": "title",
+    "en": "Miscellaneous",
+    "cn": "其他"
+  },
+  "misc_filters.quality": {
+    "id": "quality",
+    "field": "text",
+    "en": "Quality",
+    "cn": "品质"
+  },
+  "misc_filters.ilvl": {
+    "id": "ilvl",
+    "field": "text",
+    "en": "Item Level",
+    "cn": "物品等级"
+  },
+  "misc_filters.gem_level": {
+    "id": "gem_level",
+    "field": "text",
+    "en": "Gem Level",
+    "cn": "技能宝石等级"
+  },
+  "misc_filters.gem_level_progress": {
+    "id": "gem_level_progress",
+    "field": "text",
+    "en": "Gem Experience %",
+    "cn": "宝石经验 %"
+  },
+  "misc_filters.gem_transfigured": {
+    "id": "gem_transfigured",
+    "field": "text",
+    "en": "Transfigured Gem",
+    "cn": "改造宝石"
+  },
+  "misc_filters.gem_transfigured.option.null": {
+    "id": "gem_transfigured",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.gem_transfigured.option.true": {
+    "id": "gem_transfigured",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.gem_transfigured.option.false": {
+    "id": "gem_transfigured",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.gem_vaal": {
+    "id": "gem_vaal",
+    "field": "text",
+    "en": "Vaal Gem",
+    "cn": "瓦尔宝石"
+  },
+  "misc_filters.gem_vaal.option.null": {
+    "id": "gem_vaal",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.gem_vaal.option.true": {
+    "id": "gem_vaal",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.gem_vaal.option.false": {
+    "id": "gem_vaal",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.fractured_item": {
+    "id": "fractured_item",
+    "field": "text",
+    "en": "Fractured Item",
+    "cn": "分裂之物"
+  },
+  "misc_filters.fractured_item.option.null": {
+    "id": "fractured_item",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.fractured_item.option.true": {
+    "id": "fractured_item",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.fractured_item.option.false": {
+    "id": "fractured_item",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.gem_imbued": {
+    "id": "gem_imbued",
+    "field": "text",
+    "en": "Imbued Gem",
+    "cn": "灌注宝石"
+  },
+  "misc_filters.gem_imbued.option.null": {
+    "id": "gem_imbued",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.gem_imbued.option.true": {
+    "id": "gem_imbued",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.gem_imbued.option.false": {
+    "id": "gem_imbued",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.synthesised_item": {
+    "id": "synthesised_item",
+    "field": "text",
+    "en": "Synthesised Item",
+    "cn": "忆境物品"
+  },
+  "misc_filters.synthesised_item.option.null": {
+    "id": "synthesised_item",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.synthesised_item.option.true": {
+    "id": "synthesised_item",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.synthesised_item.option.false": {
+    "id": "synthesised_item",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.searing_item": {
+    "id": "searing_item",
+    "field": "text",
+    "en": "Searing Exarch Item",
+    "cn": "焚界者物品"
+  },
+  "misc_filters.searing_item.option.null": {
+    "id": "searing_item",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.searing_item.option.true": {
+    "id": "searing_item",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.searing_item.option.false": {
+    "id": "searing_item",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.tangled_item": {
+    "id": "tangled_item",
+    "field": "text",
+    "en": "Eater of Worlds Item",
+    "cn": "灭界者物品"
+  },
+  "misc_filters.tangled_item.option.null": {
+    "id": "tangled_item",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.tangled_item.option.true": {
+    "id": "tangled_item",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.tangled_item.option.false": {
+    "id": "tangled_item",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.identified": {
+    "id": "identified",
+    "field": "text",
+    "en": "Identified",
+    "cn": "已鉴定"
+  },
+  "misc_filters.identified.option.null": {
+    "id": "identified",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.identified.option.true": {
+    "id": "identified",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.identified.option.false": {
+    "id": "identified",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.corrupted": {
+    "id": "corrupted",
+    "field": "text",
+    "en": "Corrupted",
+    "cn": "已腐化"
+  },
+  "misc_filters.corrupted.option.null": {
+    "id": "corrupted",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.corrupted.option.true": {
+    "id": "corrupted",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.corrupted.option.false": {
+    "id": "corrupted",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.mirrored": {
+    "id": "mirrored",
+    "field": "text",
+    "en": "Mirrored",
+    "cn": "已复制"
+  },
+  "misc_filters.mirrored.option.null": {
+    "id": "mirrored",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.mirrored.option.true": {
+    "id": "mirrored",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.mirrored.option.false": {
+    "id": "mirrored",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.split": {
+    "id": "split",
+    "field": "text",
+    "en": "Split",
+    "cn": "分裂"
+  },
+  "misc_filters.split.option.null": {
+    "id": "split",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.split.option.true": {
+    "id": "split",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.split.option.false": {
+    "id": "split",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.crafted": {
+    "id": "crafted",
+    "field": "text",
+    "en": "Crafted",
+    "cn": "工艺的"
+  },
+  "misc_filters.crafted.option.null": {
+    "id": "crafted",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.crafted.option.true": {
+    "id": "crafted",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.crafted.option.false": {
+    "id": "crafted",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.veiled": {
+    "id": "veiled",
+    "field": "text",
+    "en": "Veiled",
+    "cn": "影匿"
+  },
+  "misc_filters.veiled.option.null": {
+    "id": "veiled",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.veiled.option.true": {
+    "id": "veiled",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.veiled.option.false": {
+    "id": "veiled",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.foreseeing": {
+    "id": "foreseeing",
+    "field": "text",
+    "en": "Foreseeing",
+    "cn": "预知未来"
+  },
+  "misc_filters.foreseeing.option.null": {
+    "id": "foreseeing",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.foreseeing.option.true": {
+    "id": "foreseeing",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.foreseeing.option.false": {
+    "id": "foreseeing",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.vestigial": {
+    "id": "vestigial",
+    "field": "text",
+    "en": "Vestigial",
+    "cn": "退化"
+  },
+  "misc_filters.vestigial.option.null": {
+    "id": "vestigial",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.vestigial.option.true": {
+    "id": "vestigial",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.vestigial.option.false": {
+    "id": "vestigial",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.memory_level": {
+    "id": "memory_level",
+    "field": "text",
+    "en": "Memory Strands",
+    "cn": "回忆束丝"
+  },
+  "misc_filters.stored_experience": {
+    "id": "stored_experience",
+    "field": "text",
+    "en": "Stored Experience",
+    "cn": "存储的经验"
+  },
+  "misc_filters.stack_size": {
+    "id": "stack_size",
+    "field": "text",
+    "en": "Stack Size",
+    "cn": "堆叠数量"
+  },
+  "misc_filters.alternate_art": {
+    "id": "alternate_art",
+    "field": "text",
+    "en": "Alternate Art",
+    "cn": "特效"
+  },
+  "misc_filters.alternate_art.option.null": {
+    "id": "alternate_art",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.alternate_art.option.true": {
+    "id": "alternate_art",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.alternate_art.option.false": {
+    "id": "alternate_art",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.foil_variation": {
+    "id": "foil_variation",
+    "field": "text",
+    "en": "Foil Variation",
+    "cn": "烫金变体"
+  },
+  "misc_filters.foil_variation.option.null": {
+    "id": "foil_variation",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.foil_variation.option.none": {
+    "id": "foil_variation",
+    "option_id": "none",
+    "field": "option.text",
+    "en": "None",
+    "cn": "无"
+  },
+  "misc_filters.foil_variation.option.0": {
+    "id": "foil_variation",
+    "option_id": "0",
+    "field": "option.text",
+    "en": "Rainbow (Default)",
+    "cn": "彩虹（默认）"
+  },
+  "misc_filters.foil_variation.option.voidborn": {
+    "id": "foil_variation",
+    "option_id": "voidborn",
+    "field": "option.text",
+    "en": "Any Voidborn Variant",
+    "cn": "任意虚空血脉版本"
+  },
+  "misc_filters.foil_variation.option.1": {
+    "id": "foil_variation",
+    "option_id": "1",
+    "field": "option.text",
+    "en": "Amethyst",
+    "cn": "紫晶"
+  },
+  "misc_filters.foil_variation.option.2": {
+    "id": "foil_variation",
+    "option_id": "2",
+    "field": "option.text",
+    "en": "Verdant",
+    "cn": "翠绿"
+  },
+  "misc_filters.foil_variation.option.3": {
+    "id": "foil_variation",
+    "option_id": "3",
+    "field": "option.text",
+    "en": "Ruby",
+    "cn": "红玉"
+  },
+  "misc_filters.foil_variation.option.4": {
+    "id": "foil_variation",
+    "option_id": "4",
+    "field": "option.text",
+    "en": "Cobalt",
+    "cn": "钴蓝"
+  },
+  "misc_filters.foil_variation.option.5": {
+    "id": "foil_variation",
+    "option_id": "5",
+    "field": "option.text",
+    "en": "Sunset",
+    "cn": "夕阳"
+  },
+  "misc_filters.foil_variation.option.6": {
+    "id": "foil_variation",
+    "option_id": "6",
+    "field": "option.text",
+    "en": "Aureate",
+    "cn": "黄金"
+  },
+  "misc_filters.foil_variation.option.celestial": {
+    "id": "foil_variation",
+    "option_id": "celestial",
+    "field": "option.text",
+    "en": "Any Celestial Variant",
+    "cn": "任意众星版本"
+  },
+  "misc_filters.foil_variation.option.7": {
+    "id": "foil_variation",
+    "option_id": "7",
+    "field": "option.text",
+    "en": "Celestial Quartz",
+    "cn": "众星石英"
+  },
+  "misc_filters.foil_variation.option.8": {
+    "id": "foil_variation",
+    "option_id": "8",
+    "field": "option.text",
+    "en": "Celestial Ruby",
+    "cn": "众星红玉"
+  },
+  "misc_filters.foil_variation.option.9": {
+    "id": "foil_variation",
+    "option_id": "9",
+    "field": "option.text",
+    "en": "Celestial Emerald",
+    "cn": "众星翡翠"
+  },
+  "misc_filters.foil_variation.option.10": {
+    "id": "foil_variation",
+    "option_id": "10",
+    "field": "option.text",
+    "en": "Celestial Aureate",
+    "cn": "众星黄金"
+  },
+  "misc_filters.foil_variation.option.11": {
+    "id": "foil_variation",
+    "option_id": "11",
+    "field": "option.text",
+    "en": "Celestial Pearl",
+    "cn": "众星珠玉"
+  },
+  "misc_filters.foil_variation.option.12": {
+    "id": "foil_variation",
+    "option_id": "12",
+    "field": "option.text",
+    "en": "Celestial Amethyst",
+    "cn": "众星紫晶"
+  },
+  "misc_filters.corpse_type": {
+    "id": "corpse_type",
+    "field": "text",
+    "en": "Corpse Type",
+    "cn": "灵柩类型"
+  },
+  "misc_filters.corpse_type.option.null": {
+    "id": "corpse_type",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.corpse_type.option.eldritch": {
+    "id": "corpse_type",
+    "option_id": "eldritch",
+    "field": "option.text",
+    "en": "Eldritch",
+    "cn": "古灵"
+  },
+  "misc_filters.corpse_type.option.demon": {
+    "id": "corpse_type",
+    "option_id": "demon",
+    "field": "option.text",
+    "en": "Demon",
+    "cn": "恶魔"
+  },
+  "misc_filters.corpse_type.option.construct": {
+    "id": "corpse_type",
+    "option_id": "construct",
+    "field": "option.text",
+    "en": "Construct",
+    "cn": "构造体"
+  },
+  "misc_filters.corpse_type.option.undead": {
+    "id": "corpse_type",
+    "option_id": "undead",
+    "field": "option.text",
+    "en": "Undead",
+    "cn": "亡灵"
+  },
+  "misc_filters.corpse_type.option.beast": {
+    "id": "corpse_type",
+    "option_id": "beast",
+    "field": "option.text",
+    "en": "Beast",
+    "cn": "野兽"
+  },
+  "misc_filters.corpse_type.option.humanoid": {
+    "id": "corpse_type",
+    "option_id": "humanoid",
+    "field": "option.text",
+    "en": "Humanoid",
+    "cn": "人形"
+  },
+  "misc_filters.scourge_tier": {
+    "id": "scourge_tier",
+    "field": "text",
+    "en": "Scourge Tier",
+    "cn": "异度天灾位阶"
+  },
+  "misc_filters.crucible_item": {
+    "id": "crucible_item",
+    "field": "text",
+    "en": "Crucible Item",
+    "cn": "熔炉物品"
+  },
+  "misc_filters.crucible_item.option.null": {
+    "id": "crucible_item",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.crucible_item.option.true": {
+    "id": "crucible_item",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.crucible_item.option.false": {
+    "id": "crucible_item",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "misc_filters.mutated": {
+    "id": "mutated",
+    "field": "text",
+    "en": "Foulborn",
+    "cn": "秽生"
+  },
+  "misc_filters.mutated.option.null": {
+    "id": "mutated",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any",
+    "cn": "任何"
+  },
+  "misc_filters.mutated.option.true": {
+    "id": "mutated",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "misc_filters.mutated.option.false": {
+    "id": "mutated",
+    "option_id": "false",
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "trade_filters.title": {
+    "id": "trade_filters",
+    "field": "title",
+    "en": "Trade Filters",
+    "cn": "交易过滤"
+  },
+  "trade_filters.account": {
+    "id": "account",
+    "field": "text",
+    "en": "Seller Account",
+    "cn": "卖家帐号"
+  },
+  "trade_filters.collapse": {
+    "id": "collapse",
+    "field": "text",
+    "en": "Collapse Listings by Account",
+    "cn": "按账号收起列表"
+  },
+  "trade_filters.collapse.option.null": {
+    "id": "collapse",
+    "option_id": null,
+    "field": "option.text",
+    "en": "No",
+    "cn": "否"
+  },
+  "trade_filters.collapse.option.true": {
+    "id": "collapse",
+    "option_id": "true",
+    "field": "option.text",
+    "en": "Yes",
+    "cn": "是"
+  },
+  "trade_filters.indexed": {
+    "id": "indexed",
+    "field": "text",
+    "en": "Listed",
+    "cn": "已上架"
+  },
+  "trade_filters.indexed.option.null": {
+    "id": "indexed",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Any Time",
+    "cn": "任何时间"
+  },
+  "trade_filters.indexed.option.1hour": {
+    "id": "indexed",
+    "option_id": "1hour",
+    "field": "option.text",
+    "en": "Up to an Hour Ago",
+    "cn": "1小时内"
+  },
+  "trade_filters.indexed.option.3hours": {
+    "id": "indexed",
+    "option_id": "3hours",
+    "field": "option.text",
+    "en": "Up to 3 Hours Ago",
+    "cn": "3小时内"
+  },
+  "trade_filters.indexed.option.12hours": {
+    "id": "indexed",
+    "option_id": "12hours",
+    "field": "option.text",
+    "en": "Up to 12 Hours Ago",
+    "cn": "12小时内"
+  },
+  "trade_filters.indexed.option.1day": {
+    "id": "indexed",
+    "option_id": "1day",
+    "field": "option.text",
+    "en": "Up to a Day Ago",
+    "cn": "1天内"
+  },
+  "trade_filters.indexed.option.3days": {
+    "id": "indexed",
+    "option_id": "3days",
+    "field": "option.text",
+    "en": "Up to 3 Days Ago",
+    "cn": "3天内"
+  },
+  "trade_filters.indexed.option.1week": {
+    "id": "indexed",
+    "option_id": "1week",
+    "field": "option.text",
+    "en": "Up to a Week Ago",
+    "cn": "1周内"
+  },
+  "trade_filters.indexed.option.2weeks": {
+    "id": "indexed",
+    "option_id": "2weeks",
+    "field": "option.text",
+    "en": "Up to 2 Weeks Ago",
+    "cn": "2周内"
+  },
+  "trade_filters.indexed.option.1month": {
+    "id": "indexed",
+    "option_id": "1month",
+    "field": "option.text",
+    "en": "Up to 1 Month Ago",
+    "cn": "1月内"
+  },
+  "trade_filters.indexed.option.2months": {
+    "id": "indexed",
+    "option_id": "2months",
+    "field": "option.text",
+    "en": "Up to 2 Months Ago",
+    "cn": "1月内"
+  },
+  "trade_filters.sale_type": {
+    "id": "sale_type",
+    "field": "text",
+    "en": "Sale Type",
+    "cn": "交易类型"
+  },
+  "trade_filters.sale_type.option.null": {
+    "id": "sale_type",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Buyout or Fixed Price",
+    "cn": "任何"
+  },
+  "trade_filters.sale_type.option.priced_with_info": {
+    "id": "sale_type",
+    "option_id": "priced_with_info",
+    "field": "option.text",
+    "en": "Price with Note",
+    "cn": "备注标价"
+  },
+  "trade_filters.sale_type.option.unpriced": {
+    "id": "sale_type",
+    "option_id": "unpriced",
+    "field": "option.text",
+    "en": "No Listed Price",
+    "cn": "无定价"
+  },
+  "trade_filters.fee": {
+    "id": "fee",
+    "field": "text",
+    "en": "Gold Fee",
+    "cn": "金币费用"
+  },
+  "trade_filters.price": {
+    "id": "price",
+    "field": "text",
+    "en": "Buyout Price",
+    "cn": "一口价"
+  },
+  "trade_filters.price.option.null": {
+    "id": "price",
+    "option_id": null,
+    "field": "option.text",
+    "en": "Chaos Orb Equivalent",
+    "cn": "混沌石等价物"
+  },
+  "trade_filters.price.option.chaos_divine": {
+    "id": "price",
+    "option_id": "chaos_divine",
+    "field": "option.text",
+    "en": "Chaos or Divine Orbs",
+    "cn": "混沌石或神圣石"
+  },
+  "trade_filters.price.option.chaos": {
+    "id": "price",
+    "option_id": "chaos",
+    "field": "option.text",
+    "en": "Chaos Orb",
+    "cn": "混沌石"
+  },
+  "trade_filters.price.option.exalted": {
+    "id": "price",
+    "option_id": "exalted",
+    "field": "option.text",
+    "en": "Exalted Orb",
+    "cn": "崇高石"
+  },
+  "trade_filters.price.option.divine": {
+    "id": "price",
+    "option_id": "divine",
+    "field": "option.text",
+    "en": "Divine Orb",
+    "cn": "神圣石"
+  },
+  "trade_filters.price.option.mirror": {
+    "id": "price",
+    "option_id": "mirror",
+    "field": "option.text",
+    "en": "Mirror of Kalandra",
+    "cn": "卡兰德的魔镜"
+  },
+  "trade_filters.price.option.blessed": {
+    "id": "price",
+    "option_id": "blessed",
+    "field": "option.text",
+    "en": "Blessed Orb",
+    "cn": "祝福石"
+  },
+  "trade_filters.price.option.chrome": {
+    "id": "price",
+    "option_id": "chrome",
+    "field": "option.text",
+    "en": "Chromatic Orb",
+    "cn": "幻色石"
+  },
+  "trade_filters.price.option.gcp": {
+    "id": "price",
+    "option_id": "gcp",
+    "field": "option.text",
+    "en": "Gemcutter's Prism",
+    "cn": "珠宝匠的棱镜"
+  },
+  "trade_filters.price.option.jewellers": {
+    "id": "price",
+    "option_id": "jewellers",
+    "field": "option.text",
+    "en": "Jeweller's Orb",
+    "cn": "工匠石"
+  },
+  "trade_filters.price.option.scour": {
+    "id": "price",
+    "option_id": "scour",
+    "field": "option.text",
+    "en": "Orb of Scouring",
+    "cn": "重铸石"
+  },
+  "trade_filters.price.option.regret": {
+    "id": "price",
+    "option_id": "regret",
+    "field": "option.text",
+    "en": "Orb of Regret",
+    "cn": "后悔石"
+  },
+  "trade_filters.price.option.fusing": {
+    "id": "price",
+    "option_id": "fusing",
+    "field": "option.text",
+    "en": "Orb of Fusing",
+    "cn": "链接石"
+  },
+  "trade_filters.price.option.chance": {
+    "id": "price",
+    "option_id": "chance",
+    "field": "option.text",
+    "en": "Orb of Chance",
+    "cn": "机会石"
+  },
+  "trade_filters.price.option.alt": {
+    "id": "price",
+    "option_id": "alt",
+    "field": "option.text",
+    "en": "Orb of Alteration",
+    "cn": "改造石"
+  },
+  "trade_filters.price.option.alch": {
+    "id": "price",
+    "option_id": "alch",
+    "field": "option.text",
+    "en": "Orb of Alchemy",
+    "cn": "点金石"
+  },
+  "trade_filters.price.option.regal": {
+    "id": "price",
+    "option_id": "regal",
+    "field": "option.text",
+    "en": "Regal Orb",
+    "cn": "富豪石"
+  },
+  "trade_filters.price.option.vaal": {
+    "id": "price",
+    "option_id": "vaal",
+    "field": "option.text",
+    "en": "Vaal Orb",
+    "cn": "瓦尔宝珠"
+  }
+}

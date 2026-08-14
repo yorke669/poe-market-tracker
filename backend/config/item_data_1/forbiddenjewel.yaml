@@ -1,0 +1,5287 @@
+meta:
+  league: Allflame
+  item_type: ForbiddenJewel
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:04Z'
+  total_items: 330
+items:
+- item_uuid: 9bc9771861b245ddbf161ca6c0a9a8e3
+  name_en: Vile Bastion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-vile-bastion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 86c088e5a68d4b01dde1be0e98111b82
+  name_en: Ngamahu, Flame's Advance
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-ngamahu-flames-advance
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2930eac3ee580501c9673222252b706d
+  name_en: Indomitable Resolve
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-indomitable-resolve
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4bb32ad36d285d974a7c8b522db04b07
+  name_en: Heart of Destruction
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-heart-of-destruction
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5fb1d0e47e846889429a9acb33f7190b
+  name_en: Vile Bastion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-vile-bastion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3693b788afb5ea50af983b6c930c6952
+  name_en: More Than Skill
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-more-than-skill
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7248fe41aed548f8000f80dbf7e3719e
+  name_en: Indomitable Resolve
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-indomitable-resolve
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 15917777edbb2f64c9f984533d5d942b
+  name_en: More Than Skill
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-more-than-skill
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b14a020e5be9b26e92db46c4e6f287c4
+  name_en: Aspect of Carnage
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-aspect-of-carnage
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 055da73f948a4d71512f7374da119fa5
+  name_en: Liege of the Primordial
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6N31d/7b86da1df5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-liege-of-the-primordial
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 5b13fc31bc755523707bab0e4ea1a4ba
+  name_en: Ngamahu, Flame's Advance
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-ngamahu-flames-advance
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 85b2d1558a2003b46bd3691d8d06a603
+  name_en: Necromancer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-necromancer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 77cba38fd828dc8de59f31484a8d14df
+  name_en: Perfect Crime
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-perfect-crime
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 95785af50bb1d9a069e628c6e376c26f
+  name_en: Forbidden Power
+  name_cn: 禁忌之力
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-forbidden-power
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c7c013c2c8f4603415060c3dd151211b
+  name_en: Liege of the Primordial
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-liege-of-the-primordial
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 3bc236b5277b20b1eedb865ae829aa2d
+  name_en: Nine Lives
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-nine-lives
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 118451b16ca4a6a729af20c143f0fbb6
+  name_en: Frigid Wake
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-frigid-wake
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 30858a2cc31cf4901a89176c77efa778
+  name_en: Bringer of Ruin
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-bringer-of-ruin
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: cdf85a8de69eff6bad1d397456dfbabf
+  name_en: Unleashed Potential
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unleashed-potential
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 448b4c250efa1a8c2d3e508682fcfe13
+  name_en: Escape Artist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-escape-artist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a2abf052c60a146086271a993d701317
+  name_en: Heart of Destruction
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTB9XQ/2f38f1bec5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-heart-of-destruction
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 176b2da7908db8103d5e408d9241c577
+  name_en: Necromancer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-necromancer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 868f2676b5fb2e4143734889cfae54cd
+  name_en: Like Clockwork
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-like-clockwork
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 31ecb337ed1a110ae6019882fc214bde
+  name_en: Nine Lives
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-nine-lives
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4388a75c61ecca9fbe6940c1a6e3ac93
+  name_en: Opportunistic
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-opportunistic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f9c62c1f2333a43100c59647141577c4
+  name_en: Mastermind of Discord
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-mastermind-of-discord
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3857cda34d371e19e5c02f7a0e37890b
+  name_en: Aspect of Carnage
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-aspect-of-carnage
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c552c133f091fb8baec04cc76095ad3f
+  name_en: Perfect Crime
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-perfect-crime
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: da44a94e31addcc615d8c3819a2e88d7
+  name_en: Shaper of Storms
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-shaper-of-storms
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f594fc0875ae1eb69fb6d6c3f89f8d8c
+  name_en: Searing Purity
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-searing-purity
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 752184e4d2f06baf1202a566461cb5bb
+  name_en: Mastermind of Discord
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-mastermind-of-discord
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 12e260ed630145260d0b697fd5df0b39
+  name_en: Guardian
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTB9XQ/2f38f1bec5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-guardian
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: dc049f5e6ba06b29b37bdd7d6018652b
+  name_en: Shaper of Flames
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-shaper-of-flames
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 22d0301e0fa61af60320f9752f512e09
+  name_en: Gathering Winds
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-gathering-winds
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fc9ae80963ef066f20210df7a541e9af
+  name_en: Bastion of Elements
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-bastion-of-elements
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: f1a673e6644ae5b5051ecc72d5d09891
+  name_en: Knife in the Back
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-knife-in-the-back
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 06aacf1686d5d85063a8dee6114a662c
+  name_en: Shaper of Storms
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-shaper-of-storms
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 60d6b11d16e0297862e59b246ec2ac2f
+  name_en: Focal Point
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-focal-point
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8525c7ea07ceeb55e4cbe4b9987f9362
+  name_en: Oath of Spring
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-oath-of-spring
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 1c6eea9fabf08751cce92b3a9ce536d1
+  name_en: For the Jugular
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-for-the-jugular
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2174e92218258991eb14a47ea820363c
+  name_en: Forbidden Power
+  name_cn: 禁忌之力
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-forbidden-power
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8c307cb7a0a21d7ca1c95613c943b0e0
+  name_en: Unleashed Potential
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unleashed-potential
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f20d8b2f6aaa9d264dd13175bebe1c7a
+  name_en: Like Clockwork
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-like-clockwork
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 17d090726b04fe7637b20b969305c099
+  name_en: Unflinching
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MX1d/c7afbf04b0/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unflinching
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: c32d6fb73fc7f770885fac7045b5f9ee
+  name_en: Mystical Infusion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6N31d/7b86da1df5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-mystical-infusion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 0b6602b26e1d4eebd0189e3243cbbc70
+  name_en: Deadeye
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-deadeye
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 775f23d008ab11c31793758ce802e6d2
+  name_en: Void Beacon
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-void-beacon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d192f2efcf760f463e0004ff4a99612d
+  name_en: Gathering Winds
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-gathering-winds
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: d2dbf4fa33cbaf4473aeaa01a1f42c2a
+  name_en: Shaper of Flames
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-shaper-of-flames
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 617a2bea785c5778ea2e0d0c8d93eec0
+  name_en: Escape Artist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-escape-artist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 031b99a4fe53b7efeddb133796a6e1b7
+  name_en: Opportunistic
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEwfV0/b33a243cf0/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-opportunistic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 719d0a32a237e2fcb4057e15321f206f
+  name_en: Trickster
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-trickster
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3de4fc5b28729728510d98dd3440c37c
+  name_en: Valako, Storm's Embrace
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-valako-storms-embrace
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 21bd526c93e724cf8a0d5aff7343ab65
+  name_en: Master of Metal
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-master-of-metal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: ff2e3c6dd124d3fe23f7dfe430eb6b37
+  name_en: Profane Bloom
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-profane-bloom
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: b2cd189098d36a22bf45665a411ab216
+  name_en: Bringer of Ruin
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-bringer-of-ruin
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 72c50823ba44bb9f8021153c33d5121b
+  name_en: Instruments of Justice
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-instruments-of-justice
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 550db87c3fddd2ee87a4a88290bd4c34
+  name_en: Unflinching
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unflinching
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f80a36cc8f614f1ba45256de9c2e30d1
+  name_en: Inevitable Judgement
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-inevitable-judgement
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: dafbe699d40644c1d3c6626380fb30b1
+  name_en: Mistwalker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-mistwalker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9ff253a38deeb26dca03cc376ee4cf76
+  name_en: Bone Barrier
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-bone-barrier
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ac98a63694ea1da4d2f800b120f25a6c
+  name_en: Deathmarked
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-deathmarked
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6f85ef45bc2e84bd1035d1115100399f
+  name_en: Bastion of Elements
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-bastion-of-elements
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 745f52af0c4cda3d3ce5191ff472a090
+  name_en: Impact
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-impact
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1c340f8f71b5796f208dddc473722406
+  name_en: Deadeye
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-deadeye
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5b017b6247c61c845b57086bc40acc20
+  name_en: Champion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-champion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: ebc0054e31243f3b8d3f316593befde8
+  name_en: Fatal Flourish
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-fatal-flourish
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c17633ea0dca282a2d5bd8d72c70eb42
+  name_en: Fatal Flourish
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-fatal-flourish
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 29a0b1fc96df04d1e3171b5b1d4c989a
+  name_en: Masterful Form
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-masterful-form
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 610922fe7412a45c39d2fc0d4f36e79e
+  name_en: Plaguebringer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-plaguebringer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fcbf220704727a2a197d4795e19741b1
+  name_en: Knife in the Back
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-knife-in-the-back
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1e996aa91457c0ace49a2e1cad427f5a
+  name_en: Pathfinder
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-pathfinder
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1a92cf443f40e3c35581319b81a69df5
+  name_en: Valako, Storm's Embrace
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-valako-storms-embrace
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 59555fffba475681a03e9c49b5c3ad12
+  name_en: Saboteur
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-saboteur
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5aa3585f236b32c079891f9832fdaaab
+  name_en: Brutal Fervour
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-brutal-fervour
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 86cf09dcfc7008ee56cfbbda43920a22
+  name_en: For the Jugular
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-for-the-jugular
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e571c0074943c62eee3f57cf715f5e55
+  name_en: Endless Munitions
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-endless-munitions
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 382287ec59c9637f044030150bef0ecb
+  name_en: Frigid Wake
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-frigid-wake
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4571f7d74c652afd142009c333da1906
+  name_en: Champion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-champion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b4453d3a506e72693e4fe2524320f55a
+  name_en: Plaguebringer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-plaguebringer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b88c29092709ebfb3b1b4c3981a4e42f
+  name_en: Corpse Pact
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-corpse-pact
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3aa2fe7f5a135ac018289350497832e6
+  name_en: Mystical Infusion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-mystical-infusion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1021c3eac9be4d96684a4aa4fae421fa
+  name_en: Instruments of Justice
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-instruments-of-justice
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7cd6c7e627ade971110177ae8cf369c9
+  name_en: Radiant Faith
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-radiant-faith
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 143b9dd586b781cb0460abde400f958c
+  name_en: Fortitude
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OX1d/a7dde85c2c/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-fortitude
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 5b19f771a2c25c910825a1c8f702bed2
+  name_en: Unstoppable
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unstoppable
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 65a1ee6a69bb16a674f3731aefb3093c
+  name_en: Unnatural Strength
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unnatural-strength
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 21dd934fbdbe3bc54a9fef0f2af28ab8
+  name_en: Masterful Form
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-masterful-form
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 00c30a8dcaeb791b0a85c5cf9e02913e
+  name_en: Profane Bloom
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-profane-bloom
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e1d04f7184e91dbfcdbc2411e8b2a1a9
+  name_en: Endless Munitions
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-endless-munitions
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: a5eb91cfcac2772a1aa3d5441b35f8ed
+  name_en: Deathmarked
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-deathmarked
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 6bc5b5618c3ff7cc42c1a25d40379707
+  name_en: Mistwalker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTB9XQ/2f38f1bec5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-mistwalker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 16ff149e708fd2ca340c03be74dc19ff
+  name_en: Bone Barrier
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-bone-barrier
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b381f04a828848f0dded5c3e9f6333a5
+  name_en: Mistress of Sacrifice
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-mistress-of-sacrifice
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: bf4a39ddf1597df2b3363257eff45c70
+  name_en: Trickster
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-trickster
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a1e9c7a02fd93cdaabf502c90f0c8bdf
+  name_en: Fortitude
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-fortitude
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 24ea6f64fc5827ae7b403c4ac37f34bf
+  name_en: Guardian
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-guardian
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: eb7ce5364bed1d430814cac6ea733019
+  name_en: Headsman
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-headsman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 97ccdcc4c11b6834a4c61a3de429cae7
+  name_en: Arcane Blessing
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-arcane-blessing
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 476b253b9c3596156ecc3f7ac9ff412b
+  name_en: Saboteur
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjJ9XQ/4c0824ac8c/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-saboteur
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 7f1be8884046e4c08363a42c61677bc5
+  name_en: Harness the Void
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-harness-the-void
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c0cfe87fe87fae08f56c0e011e1e1749
+  name_en: Worthy Foe
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-worthy-foe
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b91a0322c77eb463a5e352f6e9c58a69
+  name_en: Mistress of Sacrifice
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-mistress-of-sacrifice
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d84efbe800135d21c83d098baf986beb
+  name_en: Corpse Pact
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-corpse-pact
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: d983a9d2ddaa17a69b0750e58096a9c0
+  name_en: Arcane Blessing
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-arcane-blessing
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: de3ec1a283aab500eecda73f6af975cb
+  name_en: Oath of Spring
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-oath-of-spring
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 34adf3d4a4b01bbef0482ef7c20af0d3
+  name_en: Brutal Fervour
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-brutal-fervour
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ca95e6da3769fa34c359ea113b8567ef
+  name_en: Assassin
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-assassin
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 705e37e1d712cdaae5f0bc94902c304a
+  name_en: Void Beacon
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-void-beacon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 937c3bf9450a2ef84ccdd05a4ae8bd97
+  name_en: Pathfinder
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-pathfinder
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0bf0c8e369e30af731fce86eee8bb6d2
+  name_en: Inevitable Judgement
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-inevitable-judgement
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1e2993e531b382784525c4cd12acb864
+  name_en: Bane of Legends
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-bane-of-legends
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ff0cf75ea871b5b2b1d8b7e43d0d13b4
+  name_en: Unnatural Strength
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unnatural-strength
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: baf566503cce967b945efa7823ff4a16
+  name_en: Undeniable
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-undeniable
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: aa91d7662550dbd12e853c5dec058b38
+  name_en: Radiant Faith
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-radiant-faith
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: bda369a2d1bf8decbecfbdbdb58a4d8c
+  name_en: Headsman
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-headsman
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 69fcc47744ac60ac784f109f98d78ef0
+  name_en: Harness the Void
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-harness-the-void
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f5b44f0b259b39855544190ea9cbc514
+  name_en: Impact
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-impact
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9e1d080bb6002fbc50f48ead31a3041b
+  name_en: Focal Point
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-focal-point
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a62f51f0cd9639e5e55260ffcaf74009
+  name_en: Fury of Nature
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-fury-of-nature
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fdccf65360f2952383e106833cc02af3
+  name_en: Master of Metal
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-master-of-metal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 68d5a3d86eccab9df4f392cc2035e556
+  name_en: Chain Reaction
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-chain-reaction
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5ed299b246f965070e4adda5e2536e53
+  name_en: Unstoppable
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unstoppable
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 88c52fe56e8b6807dea0d063fb0efd7a
+  name_en: Unwavering Crusade
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unwavering-crusade
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 17b79355b624dae138132ae05201ab26
+  name_en: Searing Purity
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-searing-purity
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8e0250dcf551920a31a296e08d7e3997
+  name_en: Bane of Legends
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-bane-of-legends
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9c7393447c46c5e763913cf633ecd339
+  name_en: Righteous Providence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-righteous-providence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ecb93ee6e0384c1d32db5f3ea337a95c
+  name_en: Undeniable
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-undeniable
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3c8eae97ed77d57b28fff93b3bf29e39
+  name_en: Righteous Providence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-righteous-providence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: adcefec159391b36cfa2caf07cf59b3a
+  name_en: Worthy Foe
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-worthy-foe
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1197f58ffb66730763093bbeda6cfe30
+  name_en: Conviction of Power
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-conviction-of-power
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 213a54398a1a4d1089a91fdc8638c15e
+  name_en: Juggernaut
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-juggernaut
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ec20b7bf54659762cfa95b269e142d8d
+  name_en: Tukohama, War's Herald
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-tukohama-wars-herald
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4b394061a0d9b63bde738f11015778d7
+  name_en: Assassin
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-assassin
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 36e3344275700ad81b76819ebf7beb70
+  name_en: Withering Presence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-withering-presence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fe09a93ef0e8fe3475636c9a51856d48
+  name_en: Shaper of Winter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-shaper-of-winter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 652b2a24c58fe443f1b30074de4b030f
+  name_en: Untiring
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-untiring
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b32aedb74ce58faf25e413921e898772
+  name_en: Untiring
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-untiring
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f83149a9ef20a6bb732efb47262fd823
+  name_en: Sione, Sun's Roar
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-sione-suns-roar
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d6734c259a1334d9cf49d11976fa1c32
+  name_en: Born in the Shadows
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-born-in-the-shadows
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0ffbd441eb57b9289219860b79909546
+  name_en: Shaper of Winter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-shaper-of-winter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ff93a4d842610b961895f104f9e2c662
+  name_en: Unrelenting
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unrelenting
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1e8f800f5e9ebc123fb38342cac818aa
+  name_en: Born in the Shadows
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-born-in-the-shadows
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: db34f07f0729561a01d9fa0ec573a690
+  name_en: Chain Reaction
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-chain-reaction
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1b50be215db35d6d3337d24d0ebce8d6
+  name_en: Unwavering Crusade
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unwavering-crusade
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e32b8c5219676b9475f3c4030f150333
+  name_en: Shrapnel Specialist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-shrapnel-specialist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 84818219566112d719380cd0c6ffb6d1
+  name_en: Shrapnel Specialist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-shrapnel-specialist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5f768d83b994957430f78119ad7ce027
+  name_en: Inquisitor
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-inquisitor
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b619da2ad6e1be15e9ff9bcedb3027df
+  name_en: Harmony of Purpose
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-harmony-of-purpose
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e18e7c500b24d79b5c1d9be0af2b405c
+  name_en: Commander of Darkness
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-commander-of-darkness
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 733840830b2a16bef50511abe9b5177f
+  name_en: Unrelenting
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unrelenting
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b59b49deee7ef416a307427fcf5c08de
+  name_en: Gladiator
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-gladiator
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7e58a9a973b0afba4ea0ae028ecd8d3a
+  name_en: Unyielding
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unyielding
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 26150d3cd91ab3fff2df8e327cc78a1e
+  name_en: Unholy Authority
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unholy-authority
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b3724da4226e47ea496bf160c98aa8f1
+  name_en: Commander of Darkness
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-commander-of-darkness
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f0c5ab032fe9423620d22ffa88530d4d
+  name_en: Juggernaut
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEwfV0/b33a243cf0/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-juggernaut
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: ee930d3f1fbcc239178ad373533ee9cb
+  name_en: Overwhelm
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-overwhelm
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 55849a3d7e409393ed5feef5c2ce03a0
+  name_en: Conviction of Power
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-conviction-of-power
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: bf61c22d5a389c043fe68f70ecbd27dc
+  name_en: Overwhelm
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-overwhelm
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fd3705dae6d66cda3922853eea88ea45
+  name_en: Oath of Winter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-oath-of-winter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4ee72d00dea41283f9d3a6096f3c65e6
+  name_en: Fury of Nature
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-fury-of-nature
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: eea1f685c9686ce5e3b3ddf03952465b
+  name_en: Sanctuary of Thought
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-sanctuary-of-thought
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 83c61663f7e2b49355c185c2d72ffbf5
+  name_en: Harmony of Purpose
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-harmony-of-purpose
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9b878af5bc3788beacc1e367d35a51c7
+  name_en: Sanctuary of Thought
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OX1d/a7dde85c2c/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-sanctuary-of-thought
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 450979c1f54bcedc664ca7ca72c21948
+  name_en: Withering Presence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-withering-presence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c3395e7384246fbe4dc4831a8f088fe6
+  name_en: Sione, Sun's Roar
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-sione-suns-roar
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3a02caea75c43cb273dae680e8922760
+  name_en: Avidity
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-avidity
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 73681a88a2d108e2e3ad0f1f0feaca74
+  name_en: Unhallowed Rite
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unhallowed-rite
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e9c63c0290f2368a8c3ee4a568be2c1c
+  name_en: Tukohama, War's Herald
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-tukohama-wars-herald
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 3840545280cd9be316f40f8219e4de91
+  name_en: Pious Path
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-pious-path
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 3709f61d4c03134bb21c7f20f5a1daa3
+  name_en: Slayer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEwfV0/b33a243cf0/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-slayer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 25e59d2c86696bff1d200acb889489b7
+  name_en: Unyielding
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unyielding
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e3bb8d57b5a74b08b7bbb52983c4d677
+  name_en: Soul Drinker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-soul-drinker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 76dc904cbd898006436b0c1f83390c52
+  name_en: Oath of Winter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-oath-of-winter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0e019ee78b4b267ae8e8817d27fc1444
+  name_en: Hierophant
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-hierophant
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8b0d7822b093c00de094d0cb52b99da7
+  name_en: Swift Killer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-swift-killer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ee310885058f8c69a8faead91c4b4a2d
+  name_en: Swift Killer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-swift-killer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b2c50689958fe1f9d03f593f6ba905ab
+  name_en: Unwavering Faith
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unwavering-faith
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: d6a87c952d99a1cec65d355b4f3d58a4
+  name_en: Unstoppable Hero
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unstoppable-hero
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 380cff07f20471318134475360cdf0dd
+  name_en: Inquisitor
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-inquisitor
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1736d05ec26a6a2a8b4b59d4d0e8b7b3
+  name_en: Gore Dancer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-gore-dancer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 59ca50fd171e3b7b2dd9d911ec57476d
+  name_en: Unholy Authority
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unholy-authority
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 9481c06d395a331c078f01ee4618d2c3
+  name_en: Unhallowed Rite
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unhallowed-rite
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1ae81b617ba954c1e1ec04802fc17be4
+  name_en: Soul Drinker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-soul-drinker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 83c6d47d7dd4e26f90d0dfefd00a3cdb
+  name_en: Hinekora, Death's Fury
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-hinekora-deaths-fury
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d06ecad76dabcda1eac3bc8aa8f8fdde
+  name_en: First to Strike, Last to Fall
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-first-to-strike-last-to-fall
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3738b22393ce46d7f6a6f64ef110601b
+  name_en: Augury of Penitence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-augury-of-penitence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0afdf8f49c521969774e4a03d183f871
+  name_en: Hierophant
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-hierophant
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f5c5674b05e1ff2c6f609f10eb8ac366
+  name_en: Unbreakable
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unbreakable
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d7d96fad1e977138a8f3d2e19d80060f
+  name_en: Avidity
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-avidity
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f767ae9ff3f107592b35550456b830b9
+  name_en: Augury of Penitence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-augury-of-penitence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6f49ee9b8c1d509605023a3392f763f5
+  name_en: Infused Toxins
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-infused-toxins
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c199e56a894887a45f571a29bd49fb13
+  name_en: Infused Toxins
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-infused-toxins
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 96e1fa1396b318ebcf3e5d2fa4e3a586
+  name_en: Defy Pain
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-defy-pain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 31686deb6d07a4c5003d8f8c12ff083a
+  name_en: Unwavering Faith
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unwavering-faith
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3b0798bb6eba35d12462d7ca2b542449
+  name_en: Slayer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-slayer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: a7e93e8e625517749692c7bcfcc0ab69
+  name_en: Unbreakable
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unbreakable
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 41698eed7eb0b70f8a60814ef66fa219
+  name_en: Endless Hunger
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-endless-hunger
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 28b74b7bf1a8d07fe9f7709b3d2021de
+  name_en: Gladiator
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-gladiator
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 911efd9177cd7210b20f6b6c9b2ac012
+  name_en: Occultist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-occultist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3e11e64a59681872b3b4e1480ec3241b
+  name_en: First to Strike, Last to Fall
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-first-to-strike-last-to-fall
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1331fd4973628f5667db1120d467bb6c
+  name_en: Toxic Delivery
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-toxic-delivery
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f11d4ac6a44c9b4300386c6b16eaf294
+  name_en: Endless Hunger
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-endless-hunger
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 56a2714cbb5b84d485610ff08539d53d
+  name_en: Nature's Reprisal
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-natures-reprisal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 39907339e03401d22782e4d8bfa829a6
+  name_en: Defy Pain
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-defy-pain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 142807d0a8eb7d4c95715f8cc5f147a9
+  name_en: Hinekora, Death's Fury
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-hinekora-deaths-fury
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6e242512e84c8fbeddb91062eeea8d2e
+  name_en: Pious Path
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjExfV0/c31ec4f6da/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-pious-path
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: d0458f10a2e4b936030cc0a6f3c63b39
+  name_en: Ricochet
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-ricochet
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: aecdabfe1c57827a85770f56329796d1
+  name_en: Polymath
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-polymath
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2781432db76219791cdd93c50195bc6f
+  name_en: Calculated Risk
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-calculated-risk
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 1fd57436d7dfaca5340d40f95d72d0aa
+  name_en: Ricochet
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-ricochet
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 164d91632536666b93a20dfd01081db1
+  name_en: Avatar of the Wilds
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-avatar-of-the-wilds
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4925e7325acd46a59e8a818a35d8b0d3
+  name_en: Mindless Aggression
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-mindless-aggression
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8b0025035bb4dbb0a08c537b968ffecc
+  name_en: Unstoppable Hero
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unstoppable-hero
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 309c7a7b7f51948f689220ccac9d5e3d
+  name_en: War Bringer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-war-bringer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3ac3a103d39ae17eea35f070c846ccc0
+  name_en: Polymath
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-polymath
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fff14e12a704af26b0e03dc28f2af045
+  name_en: Nature's Reprisal
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-natures-reprisal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 50bf2f75d996fe6ff03ea5c3f3725715
+  name_en: War Bringer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-war-bringer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 484282104efa7ba8818b2df0ded2f7f7
+  name_en: Mindless Aggression
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-mindless-aggression
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6b09b071ebed3cc6a0e5641386f019f6
+  name_en: Calculated Risk
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-calculated-risk
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7311aa9d8c6e27934ee3b29ea394c810
+  name_en: Gore Dancer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-gore-dancer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1445daa3fcbcca291fdf26575c9d1466
+  name_en: Warden
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-warden
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: bbfa959101653fc0f37eee9ae5bec241
+  name_en: Essence Glutton
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-essence-glutton
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ac368868fc2f6fe6b43581ce4f148778
+  name_en: Elementalist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-elementalist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 10bde5e90ac8af4d8aea1f51a5262f90
+  name_en: Elementalist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-elementalist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 51c2708ffc3c1ccb24123d583cee9c01
+  name_en: Far Shot
+  name_cn: 远射
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-far-shot
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 02907b5bd3b0053e968d2785d8c9bbc8
+  name_en: Toxic Delivery
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-toxic-delivery
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 4898754bb60fcf824e8fb804ae767cdc
+  name_en: Tasalio, Cleansing Water
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-tasalio-cleansing-water
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 87087442803a9dd04c42870ecc970a8a
+  name_en: Sanctuary
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-sanctuary
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7b7a71bdfb67e5986d14e8c2d451cc1e
+  name_en: Tasalio, Cleansing Water
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-tasalio-cleansing-water
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c707b10291fea4368367c299f69a49d1
+  name_en: Essence Glutton
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-essence-glutton
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 605c470b502cf49d8c8f11355ddf7b85
+  name_en: Avatar of the Wilds
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-avatar-of-the-wilds
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: fa1df8101709d5f117b8f3c68fb5507e
+  name_en: Sanctuary
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-sanctuary
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8f6c0f94188a612432c4521c4c9aac54
+  name_en: Chieftain
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-chieftain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1b9f19353cd502749e1df6eebbb7c0d2
+  name_en: Divine Guidance
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-divine-guidance
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2fe8cfbf116a23a8b19bd6e0d2e5c8ea
+  name_en: Crave the Slaughter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-crave-the-slaughter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a1bfc3e66bb5cde3d00a2b7290f4309c
+  name_en: Occultist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-occultist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 05765d2d437f1d367532b0ab7d70ca64
+  name_en: Divine Guidance
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-divine-guidance
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 0463278dc9e9c0ca8094cf3ebb81edf8
+  name_en: Bastion of Hope
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-bastion-of-hope
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a785028c94e0ba4269f7a6b3cd5c2f92
+  name_en: Spellbreaker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-spellbreaker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 80b484cfd4555708039bc6de82f75a6d
+  name_en: Unstable Infusion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-unstable-infusion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8ffc13b4afccdfccec6a4c952a8f89ad
+  name_en: Crave the Slaughter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-crave-the-slaughter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ab1c1f2f83b8015372306eeb782105cc
+  name_en: Gratuitous Violence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-gratuitous-violence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0b09a872c37326b90f9c3bb433abe143
+  name_en: Occupying Force
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-occupying-force
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 18972361cc485a113b83b27076afb6f8
+  name_en: Jagged Technique
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-jagged-technique
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e2db4ff0a60860dca78c104135d654b7
+  name_en: Determined Survivor
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-determined-survivor
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 07352fcca58d39df1b87c95ec63674a2
+  name_en: Inspirational
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-inspirational
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9c6be804607b694e413cb6f2f1ac83cd
+  name_en: Nature's Boon
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-natures-boon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4be9332dbfed1b4612855561db14770c
+  name_en: Far Shot
+  name_cn: 远射
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-far-shot
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: d6933f9805bab084412391336f504b13
+  name_en: Gratuitous Violence
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OX1d/a7dde85c2c/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-gratuitous-violence
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: b97387a8e49c5f53bc411d0b498dbc83
+  name_en: Shadowed Blood
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-shadowed-blood
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 516df302d0f254786fd8c1ae564d3bd8
+  name_en: Seasoned Hunter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-seasoned-hunter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 30a576458ca3dd0a8b1b0ae96826af85
+  name_en: Bomb Specialist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-bomb-specialist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 27de31db040a88975acac352cd58b2dc
+  name_en: Instruments of Virtue
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-instruments-of-virtue
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: bf83d4065d36e83b482fc84473b15eab
+  name_en: One Step Ahead
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-one-step-ahead
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9a14a7bc38051e212f9bcfc8e04c8b54
+  name_en: Oath of Summer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-oath-of-summer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a6252a53e74b5cb4a5521923ead2e78e
+  name_en: Weapon Master
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-weapon-master
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ed5d16831f9f4dc9ca79b5593d4932b9
+  name_en: Ritual of Awakening
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-ritual-of-awakening
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 93aa8c3b768f33258fc5b4702e2f04f1
+  name_en: Bastion of Hope
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-bastion-of-hope
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: dae445b58cf5f6b9390ba731a7823771
+  name_en: Ramako, Sun's Light
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-ramako-suns-light
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8dca76d9919642eee17af2d6a19e9714
+  name_en: One Step Ahead
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-one-step-ahead
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 24c82925a0d3cb087647bc33ba4767c6
+  name_en: Weapon Master
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-weapon-master
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: aef95d350749c61a48faf92950b5fce6
+  name_en: Ramako, Sun's Light
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-ramako-suns-light
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d321e372f294d69898a4105513adb5ba
+  name_en: Master Surgeon
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-master-surgeon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 86d600f3d60b7e9d06c311733b652ee8
+  name_en: Instruments of Zeal
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-instruments-of-zeal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 8a158f50a4590481322b774c9a817c50
+  name_en: Warden
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-warden
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: c4bc711e7ad63f574fa15740967982b5
+  name_en: Determined Survivor
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-determined-survivor
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5d22caa8b7a87b9a82670ffb1ede05ec
+  name_en: Instruments of Virtue
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTB9XQ/2f38f1bec5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-instruments-of-virtue
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: f994bef53ddbd447c175aeedfe8064ff
+  name_en: Heartstopper
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-heartstopper
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 348cbb57c6c19f5a627bf44a42452e2e
+  name_en: Unstable Infusion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-unstable-infusion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ee3da5c710f709e9a7c0b819eb64d90c
+  name_en: Nature's Boon
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-natures-boon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: c230bb0c1ecd4f64ffbb44ea6114dd27
+  name_en: Jagged Technique
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-jagged-technique
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c95935b38014102962301928e3d9b84c
+  name_en: Pyromaniac
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-pyromaniac
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: d7c7c8ec7eb8fba035c6090254682bbf
+  name_en: Oath of Summer
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-oath-of-summer
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 711798ebd0d0526641eb02589dd525c9
+  name_en: Occupying Force
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-occupying-force
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0cc7a79909cd71ba1570a84649d3eca7
+  name_en: Rite of Ruin
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-rite-of-ruin
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 4075f7b4c4ffdfea062eae0fec4c83d5
+  name_en: Ritual of Awakening
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-ritual-of-awakening
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e11bfc6ef3ad1b018a63d8ee4ffb582b
+  name_en: Seasoned Hunter
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-seasoned-hunter
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f40202cb7e758ac6323b778b55b9b03b
+  name_en: Berserker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-berserker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b7c778afa68f77edb2ae04bb303c704b
+  name_en: Instruments of Zeal
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-instruments-of-zeal
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 553e927c4b936b8edf980a97c1fb6df3
+  name_en: Chieftain
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-chieftain
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f6ee2bc882b474571718ed967ec078a0
+  name_en: Inspirational
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-inspirational
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 057d17100885127c6cdd4ff0fd1a0e80
+  name_en: Bomb Specialist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTB9XQ/2f38f1bec5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-bomb-specialist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 90d3745a963116c89ec8aeda33ef36e7
+  name_en: Rite of Ruin
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-rite-of-ruin
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 54a6e95b917bca9988acaefa8aa7461f
+  name_en: Pursuit of Faith
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-pursuit-of-faith
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 063e7c4c6ae355f84c4271f010b5f4e2
+  name_en: Nature's Adrenaline
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-natures-adrenaline
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: eb5a5f67952204d1c289ba1b0933d6a6
+  name_en: Master Surgeon
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-master-surgeon
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d1af8481dc75d89991de894d6b84c446
+  name_en: Pursuit of Faith
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-pursuit-of-faith
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 552ac6cec54fd128fba52b5cde35df6c
+  name_en: Master Toxicist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-master-toxicist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: fb18fb482a4a27e02936d5590b379810
+  name_en: Master Toxicist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-master-toxicist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: cfdd144d9f7d15d6f0d27eed96eae0d3
+  name_en: Radiant Crusade
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-radiant-crusade
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6201fc6353db3e4eb1792b56f53a3af0
+  name_en: War of Attrition
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-war-of-attrition
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c5b39648d4e03b005962948b1082640d
+  name_en: Worthy Causes
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-worthy-causes
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 851f54cbb0923dfe5143243e3c89aa91
+  name_en: Ancestral Fury
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-ancestral-fury
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3aad566c0831293af5d9f73b485a7012
+  name_en: Shadowed Blood
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-shadowed-blood
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6a4dfb9ee6b18a97e35adfa7fa5f9360
+  name_en: Nature's Adrenaline
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-natures-adrenaline
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 40ec7ba41d73c2d5a8834afdef8d501f
+  name_en: War of Attrition
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-war-of-attrition
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 9a2a9121c3afd04d1b067963c83fb54e
+  name_en: Ancestral Fury
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-ancestral-fury
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 33750cbecac3c7d21c376b45c7fa5af9
+  name_en: Berserker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-berserker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ad2e62aee6922b797eb789aea7f0c454
+  name_en: Pyromaniac
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-pyromaniac
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6fbe9065034ad913f4133cdb32e75f0c
+  name_en: Illuminated Devotion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OX1d/a7dde85c2c/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-illuminated-devotion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: fdaddcc2c72056ea843c0ec5070c4f57
+  name_en: Lesson of the Seasons
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-lesson-of-the-seasons
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 73f4101b72b7babd1eb61d322d5b3887
+  name_en: Spellbreaker
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-spellbreaker
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3c9857f6ab35f30c03998dc85163fa9c
+  name_en: Demolitions Specialist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6OH1d/71188ac7b5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-demolitions-specialist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 81082503c065eb14387d7f0c047101d6
+  name_en: Radiant Crusade
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-radiant-crusade
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e2b9c101d1afe498cf19bb357fba7c0b
+  name_en: Demolitions Specialist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-demolitions-specialist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5f10068ca9a3904d7243823fea4cfb55
+  name_en: Lesson of the Seasons
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-lesson-of-the-seasons
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 307fbbf6100ac41e2999e7100d569496
+  name_en: Master Distiller
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-master-distiller
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a0e0a69108c991a56f20c09459b7b2f2
+  name_en: Illuminated Devotion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-illuminated-devotion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 42e52bf062e1ae187448312e766b6a47
+  name_en: Time of Need
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-time-of-need
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d09789d80b5f55a891b426a406ddbd04
+  name_en: Measured Retaliation
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-measured-retaliation
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 02fa53e844a6b09411bce08d963aa8b4
+  name_en: Sign of Purpose
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-sign-of-purpose
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 298f12e2c663fcf7ce6b9bcb30e07524
+  name_en: Enduring Suffusion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-enduring-suffusion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fcf2115ac3be299761b394ba8b20c879
+  name_en: Master Distiller
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-master-distiller
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: af0b6f5e5ebfba5c88a59fd036de9eca
+  name_en: Master Alchemist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTJ9XQ/9da520ef71/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-master-alchemist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: a48dff538f328e96b5ea6fed881853a5
+  name_en: Measured Retaliation
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-measured-retaliation
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b9ab121d1b4ac2c30615ec62ea2a8fd7
+  name_en: Time of Need
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-time-of-need
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 497c2a06f5e21948aba978dbef90cf7b
+  name_en: Mother's Teachings
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-mothers-teachings
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 97dfca48adcb2c12052e1410e9bc5891
+  name_en: Worthy Causes
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-worthy-causes
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a73d563f321710f11f2e725643532daa
+  name_en: Experienced Herbalist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-experienced-herbalist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ce11a7bd57f26d58ad2c2474b10bb182
+  name_en: Marshal of Divinity
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-marshal-of-divinity
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b8dc1a490bd77638830dd7a95f007211
+  name_en: Marshal of Divinity
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-marshal-of-divinity
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: dc5527c056c553ca6eb5f0a282661d1a
+  name_en: Heartstopper
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-heartstopper
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 192af9529435a92639248c61e67212d3
+  name_en: Wind Ward
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Forbidden Flame
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6N31d/7b86da1df5/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-wind-ward
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 19c6a67cb766f95a7026b8ee26f30a17
+  name_en: Wind Ward
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-wind-ward
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f085ea3eaf27902b85cc4a87a27a9a45
+  name_en: Mother's Teachings
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-mothers-teachings
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: a3a4543237c6c0e4790265e12122bebe
+  name_en: Sign of Purpose
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-sign-of-purpose
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5169da0ae417e0944426b32edc5fe57e
+  name_en: Experienced Herbalist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjEyfV0/fc6d599997/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-experienced-herbalist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: d95dfe89ecc0453d56262d0c42a413e7
+  name_en: Enduring Suffusion
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-enduring-suffusion
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c9593710afc314cdb2f590486b5e5f9f
+  name_en: Master Alchemist
+  name_cn: ''
+  item_type_en: ForbiddenJewel
+  item_type_cn: 禁忌珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Forbidden Flesh
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/9035b9ffd4/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-master-alchemist
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel

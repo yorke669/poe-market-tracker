@@ -17,7 +17,7 @@ items:
   details_id: abyss-scarab-of-descending
 - item_uuid: c06ecd0182300cae4c5b5c185e22992a
   name_en: Abyss Scarab Of The Consort
-  name_cn: ''
+  name_cn: 配偶之深渊圣甲虫
   item_type_en: Scarab
   item_type_cn: 圣甲虫
   category: currency
@@ -217,7 +217,7 @@ items:
   details_id: abyss-scarab
 - item_uuid: b7cd058c029243d0dbd4558e132481db
   name_en: Abyss Scarab Of Crystals
-  name_cn: ''
+  name_cn: 水晶之深渊圣甲虫
   item_type_en: Scarab
   item_type_cn: 圣甲虫
   category: currency
@@ -757,7 +757,7 @@ items:
   details_id: torment-scarab-of-peculiarity
 - item_uuid: ac21d87e661a02c0e83c627467930345
   name_en: Trarthan Scarab
-  name_cn: ''
+  name_cn: 特拉特斯圣甲虫
   item_type_en: Scarab
   item_type_cn: 圣甲虫
   category: currency
@@ -767,7 +767,7 @@ items:
   details_id: trarthan-scarab
 - item_uuid: 3dd1fba57436ef4dbdee0637852b279c
   name_en: Trarthan Scarab Of Renown
-  name_cn: ''
+  name_cn: 威名之特拉特斯圣甲虫
   item_type_en: Scarab
   item_type_cn: 圣甲虫
   category: currency
@@ -1107,7 +1107,7 @@ items:
   details_id: torment-scarab-of-possession
 - item_uuid: 6cea245ce1d031e9062dcfa4ae350976
   name_en: Trarthan Scarab Of Infamy
-  name_cn: ''
+  name_cn: 恶名之特拉特斯圣甲虫
   item_type_en: Scarab
   item_type_cn: 圣甲虫
   category: currency
@@ -1117,7 +1117,7 @@ items:
   details_id: trarthan-scarab-of-infamy
 - item_uuid: 798aab12f5d934a72ddbd8979bb24750
   name_en: Trarthan Scarab Of Surprising Alliances
-  name_cn: ''
+  name_cn: 意外联盟之特拉特斯圣甲虫
   item_type_en: Scarab
   item_type_cn: 圣甲虫
   category: currency

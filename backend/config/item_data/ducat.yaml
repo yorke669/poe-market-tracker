@@ -9,7 +9,7 @@ items:
   name_en: Brinehooks Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -19,7 +19,7 @@ items:
   name_en: Katakohis Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -29,7 +29,7 @@ items:
   name_en: Kisharas Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -39,7 +39,7 @@ items:
   name_en: Merricks Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -49,7 +49,7 @@ items:
   name_en: Rotmothers Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -59,7 +59,7 @@ items:
   name_en: The Changelings Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -69,7 +69,7 @@ items:
   name_en: Tzamotos Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -79,7 +79,7 @@ items:
   name_en: Ukatoas Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -89,7 +89,7 @@ items:
   name_en: Cyaxans Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -99,7 +99,7 @@ items:
   name_en: Telesias Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null
@@ -109,7 +109,7 @@ items:
   name_en: The Genteels Ducat
   name_cn: ''
   item_type_en: Ducat
-  item_type_cn: 达卡特
+  item_type_cn: 纪念币
   category: currency
   base_type: null
   variant: null

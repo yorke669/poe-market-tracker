@@ -535,7 +535,7 @@ items:
   item_type: Jewel
 - item_uuid: 45de6e8f0cf71a051fae5da2e0da63a8
   name_en: Cooperation
-  name_cn: ''
+  name_cn: 合作
   item_type_en: UniqueJewel
   item_type_cn: 暗金珠宝
   category: item
@@ -551,7 +551,7 @@ items:
   item_type: null
 - item_uuid: ae0ffd5e0b0ffddb69aa8c59eace1a4e
   name_en: Ambition
-  name_cn: ''
+  name_cn: 雄心
   item_type_en: UniqueJewel
   item_type_cn: 暗金珠宝
   category: item
@@ -679,7 +679,7 @@ items:
   item_type: Jewel
 - item_uuid: 45ac168eaee7da65d269036c7b5b39e1
   name_en: Curiosity
-  name_cn: ''
+  name_cn: 求知
   item_type_en: UniqueJewel
   item_type_cn: 暗金珠宝
   category: item
@@ -951,7 +951,7 @@ items:
   item_type: Jewel
 - item_uuid: 7a7f3a70f71ac2372ae60e431b8236bb
   name_en: Beauty
-  name_cn: ''
+  name_cn: 美艳
   item_type_en: UniqueJewel
   item_type_cn: 暗金珠宝
   category: item

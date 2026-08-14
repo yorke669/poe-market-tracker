@@ -1,0 +1,87 @@
+meta:
+  league: Allflame
+  item_type: AllflameEmber
+  source: poe.ninja
+  generated_at: '2026-08-14T08:29:31Z'
+  total_items: 8
+items:
+- item_uuid: 6c55ac780be09b87543a4b97f89d21ab
+  name_en: Allflame Ember Of Flesh
+  name_cn: 血肉之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-flesh
+- item_uuid: 353e3e9987047821b4494fd4d24be3d9
+  name_en: Allflame Ember Of Propagation
+  name_cn: 传播之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-propagation
+- item_uuid: 2c91a11cc0b949072a781808c083131a
+  name_en: Allflame Ember Of The Gilded
+  name_cn: 亮丽之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-the-gilded
+- item_uuid: b0e0afe9e8bc3497d9454c38f70ed37e
+  name_en: Allflame Ember Of Kulemak
+  name_cn: 库勒马克之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-kulemak
+- item_uuid: d588ff36fe26d34799870a13342cd0cd
+  name_en: Allflame Ember Of Resplendence
+  name_cn: 炫灿之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-resplendence
+- item_uuid: f7f0b1c14a506cff1cf2e0faf7b0b4ad
+  name_en: Allflame Ember Of The Ethereal
+  name_cn: 虚无之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-the-ethereal
+- item_uuid: 9c7a62f2cb553b26567cf74d73b3b5aa
+  name_en: Allflame Ember Of The Wildwood
+  name_cn: 荒林之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-the-wildwood
+- item_uuid: a9d73476393522ee3c2a0e9cdce26e50
+  name_en: Allflame Ember Of Toads
+  name_cn: 蟾蜍之不灭余烬
+  item_type_en: AllflameEmber
+  item_type_cn: 不灭余烬
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: allflame-ember-of-toads

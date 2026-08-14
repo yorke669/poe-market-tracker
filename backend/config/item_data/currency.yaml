@@ -27,7 +27,7 @@ items:
   details_id: hinekoras-lock
 - item_uuid: add0bcbb89122898eeb3f289a806f517
   name_en: Broken Mirror of Kalandra
-  name_cn: ''
+  name_cn: 煎熬之尖啸精华
   item_type_en: Currency
   item_type_cn: 通货
   category: currency
@@ -327,7 +327,7 @@ items:
   details_id: accelerating-catalyst
 - item_uuid: 684520900fed1302e1ed0f73de76282b
   name_en: Scrying Orb
-  name_cn: ''
+  name_cn: 威能符文
   item_type_en: Currency
   item_type_cn: 通货
   category: currency
@@ -337,7 +337,7 @@ items:
   details_id: scrying-orb
 - item_uuid: 36cc0b92b0ed27e634c8e22d8c3eca85
   name_en: Dead Man's Sulphur
-  name_cn: ''
+  name_cn: 亡者硫磺
   item_type_en: Currency
   item_type_cn: 通货
   category: currency
@@ -357,7 +357,7 @@ items:
   details_id: exalted-orb
 - item_uuid: 8b0a3818df17933f25498f5225f1518d
   name_en: Gemcutter's Prism
-  name_cn: 宝石匠的棱镜
+  name_cn: 珠宝匠的棱镜
   item_type_en: Currency
   item_type_cn: 通货
   category: currency
@@ -617,7 +617,7 @@ items:
   details_id: armourers-scrap
 - item_uuid: b1119c3834d1beb9c76c72a627c01b78
   name_en: Orb of Fusing
-  name_cn: 链结石
+  name_cn: 链接石
   item_type_en: Currency
   item_type_cn: 通货
   category: currency
@@ -667,7 +667,7 @@ items:
   details_id: jewellers-orb
 - item_uuid: ab9d7ff4cf3f32822e5fe995c1f52a0e
   name_en: Vivid Crystallised Lifeforce
-  name_cn: 活性紫晶命能
+  name_cn: 活性黄晶命能
   item_type_en: Currency
   item_type_cn: 通货
   category: currency
@@ -687,7 +687,7 @@ items:
   details_id: portal-scroll
 - item_uuid: f64474a23833bf25d9c14bd0b4c90436
   name_en: Primal Crystallised Lifeforce
-  name_cn: 原始紫晶命能
+  name_cn: 原始蓝晶命能
   item_type_en: Currency
   item_type_cn: 通货
   category: currency

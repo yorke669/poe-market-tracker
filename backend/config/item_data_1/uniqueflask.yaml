@@ -1,0 +1,631 @@
+meta:
+  league: Allflame
+  item_type: UniqueFlask
+  source: poe.ninja
+  generated_at: '2026-08-14T08:30:01Z'
+  total_items: 39
+items:
+- item_uuid: 3207ad2ccb99cd659e1c907ed719cb0b
+  name_en: Progenesis
+  name_cn: 茁育助长
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Amethyst Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVWJlck1hdmVuRmxhc2siLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/b82c247a54/UberMavenFlask.png
+  details_id: progenesis
+  level_required: 60
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 17a08eeae51b634daf1f5f559852397c
+  name_en: Wine of the Prophet
+  name_cn: 先知之茗
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Gold Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQm90dGxlZEZ1dHVyZXMiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/b19cc88881/BottledFutures.png
+  details_id: wine-of-the-prophet
+  level_required: 33
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: fc9be381fe372d5c6c6a3ac9431e8134
+  name_en: Dying Sun
+  name_cn: 逝日
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Ruby Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvU2hhcGVyc0ZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/c6e2f8118d/ShapersFlask.png
+  details_id: dying-sun
+  level_required: 68
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: f69716a7709a59433b89893d58fc1c7f
+  name_en: Bottled Faith
+  name_cn: 瓶中信仰
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sulphur Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQm90dGxlZFB1cml0eSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwicmVsaWMiOjd9XQ/6ab33411b9/BottledPurity.png
+  details_id: bottled-faith
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Utility Flask
+- item_uuid: b4f53d2560893869df13846aae483b86
+  name_en: Starlight Chalice
+  name_cn: 星光圣杯
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Iron Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQWRhcHRhdGlvbkZsYXNrMDIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/5eefb64558/AdaptationFlask02.png
+  details_id: starlight-chalice
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: c24142868ee6954256ba099e8f65471d
+  name_en: Soul Ripper
+  name_cn: 裂魂者
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Quartz Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvU291bFJpcHBlciIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MSwiZmkiOnRydWV9XQ/949bea87ad/SoulRipper.png
+  details_id: soul-ripper
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: ed1e5f14262d35e54890f7de4812f0ca
+  name_en: Oriath's End
+  name_cn: 奥瑞亚的尽头
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Bismuth Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVWJlclNpcnVzRmxhc2siLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/559e44ad89/UberSirusFlask.png
+  details_id: oriaths-end
+  level_required: 56
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 6e23eea108819494f595d128b6f37a68
+  name_en: Elixir of the Unbroken Circle
+  name_cn: 不坏圣环灵药
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Iron Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZEZsYXNrMDMiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/d78b003b9a/WardFlask03.png
+  details_id: elixir-of-the-unbroken-circle
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 15080663300af84d928e0035532ee724
+  name_en: Olroth's Resolve
+  name_cn: 欧罗什的决心
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Iron Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZEZsYXNrMDIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/b6f390075a/WardFlask02.png
+  details_id: olroths-resolve
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 3f476cade96457ef2e024f986e833ac8
+  name_en: Cinderswallow Urn
+  name_cn: 灰烬之瓮
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Silver Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVmlhbG9mVW5saWZlIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/9911226887/VialofUnlife.png
+  details_id: cinderswallow-urn
+  level_required: 48
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 977907117441c5b0c47978f0760412f3
+  name_en: Stormblood
+  name_cn: 风暴之血
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sapphire Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvU3Rvcm1ibG9vZFNhcHBoaXJlIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/6d4650ebdd/StormbloodSapphire.png
+  details_id: stormblood
+  level_required: 36
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 21deaf66b10fd19c38ca7ab90fb8bf07
+  name_en: Atziri's Promise
+  name_cn: 阿兹里的诺言
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Amethyst Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQXR6aXJpc1Byb21pc2UiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/8a5f4f13b4/AtzirisPromise.png
+  details_id: atziris-promise
+  level_required: 68
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: f6de6b1d05611cccd20dadc33ca3ad9f
+  name_en: Sin's Rebirth
+  name_cn: 再生的罪恶
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Stibnite Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvU2luIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/897bffaad1/Sin.png
+  details_id: sins-rebirth
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 3d32c79ddda30ff55882ed419e1a3e62
+  name_en: Replica Witchfire Brew
+  name_cn: 巫酿之水【仿品】
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Stibnite Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2l0Y2hGaXJlQnJldyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1696a739f5/WitchFireBrew.png
+  details_id: replica-witchfire-brew
+  level_required: 48
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: b10786105dda19163be3d4ab634ca6b1
+  name_en: Vorana's Preparation
+  name_cn: 沃拉娜的准备
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Iron Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQWRhcHRhdGlvbkZsYXNrMDMiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/f67d3bf6f2/AdaptationFlask03.png
+  details_id: voranas-preparation
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: b5008963fa51de16b5d0a47484bfa101
+  name_en: Rumi's Concoction
+  name_cn: 鲁米的灵药
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Granite Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmxvY2tGbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/3bc27f19d5/BlockFlask.png
+  details_id: rumis-concoction
+  level_required: 68
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 48f7ccfc055aa3852f4ba2a100b1a9fa
+  name_en: Taste of Hate
+  name_cn: 恨意
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sapphire Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVGFzdGVPZkhhdGUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/37ff43c7ff/TasteOfHate.png
+  details_id: taste-of-hate
+  level_required: 18
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 1a15fa4b27baaaebe0944f3259c519f8
+  name_en: Replica Rumi's Concoction
+  name_cn: 鲁米的灵药【仿品】
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Granite Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmxvY2tGbGFzayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/3bc27f19d5/BlockFlask.png
+  details_id: replica-rumis-concoction
+  level_required: 68
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: f34b9359c42e26fb467224069d6cd6c8
+  name_en: Zerphi's Last Breath
+  name_cn: 泽佛伊的终息
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Grand Mana Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvWmVycGhpc0xhc3RCcmVhdGgiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/bf8cb7b943/ZerphisLastBreath.png
+  details_id: zerphis-last-breath
+  level_required: 18
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Mana Flask
+- item_uuid: 6f203864bd7786c2406d62c5000d39cd
+  name_en: Coruscating Elixir
+  name_cn: 闪耀精华
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Ruby Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQ29ydXNFbGl4aXIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/26769c58f3/CorusElixir.png
+  details_id: coruscating-elixir
+  level_required: 18
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: cab729515b843088cf01478fcebc8aba
+  name_en: Replica Sorrow of the Divine
+  name_cn: 神圣哀悼【仿品】
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sulphur Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvU29ycm93T2ZUaGVEaXZpbmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjEsImZpIjp0cnVlfV0/46fa5cc940/SorrowOfTheDivine.png
+  details_id: replica-sorrow-of-the-divine
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: c251d7ad32c655007ba24dfb37321d09
+  name_en: The Wise Oak
+  name_cn: 聪明的欧克
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Bismuth Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVGhlV2lzZU9hayIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/80a47134d5/TheWiseOak.png
+  details_id: the-wise-oak
+  level_required: 8
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: d5dd2e3f5bca3e381f97e9d9508127f5
+  name_en: The Writhing Jar
+  name_cn: 扭曲之罐
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Hallowed Hybrid Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV3JpdGhpbmdKYXIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/6d3e384036/WrithingJar.png
+  details_id: the-writhing-jar
+  level_required: 60
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Hybrid Flask
+- item_uuid: 5a006dc2d7cefd2bc64d050d12345aea
+  name_en: Witchfire Brew
+  name_cn: 巫酿之水
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Stibnite Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2l0Y2hGaXJlQnJldyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1696a739f5/WitchFireBrew.png
+  details_id: witchfire-brew
+  level_required: 48
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 3a70bf15845299694cbd0a1bca96a505
+  name_en: Soul Catcher
+  name_cn: 捕魂者
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Quartz Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvU291bENhdGNoZXIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/00e2d0f2b5/SoulCatcher.png
+  details_id: soul-catcher
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 8cfa6c7c5f00dc60146e8d608f4208e1
+  name_en: Replica Lavianga's Spirit
+  name_cn: 拉维安加之泉【仿品】
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sanctified Mana Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvTGF2aWFuZ2FzT2lsIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/44f064d737/LaviangasOil.png
+  details_id: replica-laviangas-spirit
+  level_required: 50
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Mana Flask
+- item_uuid: 56a625d4d04d262d5d02d54cbd270725
+  name_en: Wellwater Phylactery
+  name_cn: 井水灵器
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Colossal Mana Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvTXlzdGVyaW91c1BoeWxhY3RlcnkiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/b86da401c1/MysteriousPhylactery.png
+  details_id: wellwater-phylactery
+  level_required: 64
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Mana Flask
+- item_uuid: 369b29019953bf69ba2651810e4aac8a
+  name_en: Blood of the Karui
+  name_cn: 卡鲁之血
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sanctified Life Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvQmxvb2RPZlRoZUthcnVpIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/f70bd57e9f/BloodOfTheKarui.png
+  details_id: blood-of-the-karui
+  level_required: 50
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Life Flask
+- item_uuid: fd437deb66bec65b495aaa749ed69780
+  name_en: Divination Distillate
+  name_cn: 宝视精华
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Large Hybrid Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MveUZsYXNrczE3IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/df28fc612b/yFlasks17.png
+  details_id: divination-distillate
+  level_required: 30
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Hybrid Flask
+- item_uuid: 32fa408784b86e232ad356c125ae4f59
+  name_en: Doedre's Elixir
+  name_cn: 德瑞的妙药
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Greater Mana Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MveUZsYXNrNCIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/59c415efed/yFlask4.png
+  details_id: doedres-elixir
+  level_required: 12
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Mana Flask
+- item_uuid: acea107c81471b0190deb169a56e951c
+  name_en: Forbidden Taste
+  name_cn: 禁果
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Quartz Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvUGhhbnRvbUJsb29kIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/d04fc2ce16/PhantomBlood.png
+  details_id: forbidden-taste
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 118261b014cbe8782932b91d2b9ee4a5
+  name_en: Kiara's Determination
+  name_cn: 奇亚拉的决心
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Silver Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvS2lhcmFzRGV0ZXJtaW5hdGlvbiIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/591dcd7979/KiarasDetermination.png
+  details_id: kiaras-determination
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 5c9124850f6fe7bd22b4d2aaaab7eb3b
+  name_en: Lavianga's Spirit
+  name_cn: 拉维安加之泉
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sanctified Mana Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvTGF2aWFuZ2FzT2lsIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/44f064d737/LaviangasOil.png
+  details_id: laviangas-spirit
+  level_required: 50
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Mana Flask
+- item_uuid: c445cfe30e69afcffc8676bb98ba02d5
+  name_en: Lion's Roar
+  name_cn: 狮吼精华
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Granite Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MveUZsYXNrNSIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/69fe070e32/yFlask5.png
+  details_id: lions-roar
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: e7a685ae07a305573175e2972570163f
+  name_en: Rotgut
+  name_cn: 伤胃酒
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Quicksilver Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvUm90Z3V0IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/80c2799242/Rotgut.png
+  details_id: rotgut
+  level_required: 40
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 74d3288e878e4c0e092bc357e3f852c7
+  name_en: The Overflowing Chalice
+  name_cn: 高洁圣杯
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sulphur Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvT3ZlcmZsb3dpbmdDaGFsaWNlIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/ff0069d957/OverflowingChalice.png
+  details_id: the-overflowing-chalice
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: fe12e13aabce97bf2bad1bfdef1dedd1
+  name_en: The Sorrow of the Divine
+  name_cn: 神圣哀悼
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Sulphur Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvU29ycm93T2ZUaGVEaXZpbmUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/5d9eb26bd6/SorrowOfTheDivine.png
+  details_id: the-sorrow-of-the-divine
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: 4a7a76c29f3225c7af40758167fc4aff
+  name_en: Coralito's Signature
+  name_cn: 克拉里多之名
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Diamond Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvR29yZ29uc0ZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/8fa50a1974/GorgonsFlask.png
+  details_id: coralitos-signature
+  level_required: 27
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
+- item_uuid: d8d1ba299a929d195d3356782bf8d82c
+  name_en: Vessel of Vinktar
+  name_cn: 维克塔血器
+  item_type_en: UniqueFlask
+  item_type_cn: 暗金药水
+  category: item
+  base_type: Topaz Flask
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvVmlua3RhckZsYXNrIiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/caf5220901/VinktarFlask.png
+  details_id: vessel-of-vinktar
+  level_required: 68
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Utility Flask
