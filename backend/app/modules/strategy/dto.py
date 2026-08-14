@@ -7,12 +7,9 @@ from pydantic import BaseModel, Field
 
 
 class StrategyItemDTO(BaseModel):
-    """策略物品 DTO。"""
+    """策略物品 DTO（从物品库选择，用 item_uuid 关联）。"""
 
-    item_name: str
-    query_name_en: str
-    query_name_cn: str | None = None
-    icon_url: str | None = None
+    item_uuid: str = Field(description="关联 items.item_uuid（从物品库选择）")
     quantity: float = 0
     quantity_is_percent: bool = False
     is_input: bool = False
@@ -32,19 +29,23 @@ class StrategyUpsertReq(BaseModel):
 class StrategyItemRsp(BaseModel):
     """策略物品响应。"""
 
+    item_uuid: str | None = None
     item_name: str
     query_name_en: str
     query_name_cn: str | None = None
     icon_url: str | None = None
+    item_type_en: str | None = None
+    item_type_cn: str | None = None
     quantity: float
     quantity_is_percent: bool
     is_input: bool
+    last_sync_time: datetime | None = Field(default=None, description="最近同步时间（当前国际服）")
 
 
 class StrategyRsp(BaseModel):
     """策略响应。"""
 
-    id: int
+    strategy_uuid: str
     name: str
     category: str
     description: str | None = None

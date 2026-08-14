@@ -1,0 +1,2679 @@
+meta:
+  league: Allflame
+  item_type: UniqueJewel
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:24Z'
+  total_items: 167
+items:
+- item_uuid: 6e5fdaaa137b52b7e7e693be2931af03
+  name_en: Foulborn Unnatural Instinct
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: No Notables, Grant Notables
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VubmF0dXJhbEluc3RpbmN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ead845060d/UnnaturalInstinct.png
+  details_id: foulborn-unnatural-instinct-no-notables-grant-notables-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c7e3703a59bb956fd2a9ed1ea1ea3c5c
+  name_en: Foulborn Unnatural Instinct
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Grant Notables
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VubmF0dXJhbEluc3RpbmN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ead845060d/UnnaturalInstinct.png
+  details_id: foulborn-unnatural-instinct-grant-notables-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d342f8597c3ea420117bfb09888723bd
+  name_en: Voices
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Large Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZUpld2VsQmFzZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/314c9905c8/UniqueJewelBase3.png
+  details_id: voices-large-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Cluster Jewel
+- item_uuid: aed9548c67de27992370d1c6e6312f6e
+  name_en: Foulborn The Red Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire Lucky, Fire to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/3f2739d6e3/TheRedDreamUpgrade.png
+  details_id: foulborn-the-red-nightmare-fire-lucky-fire-to-chaos-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4ea370a249c4dc440da91586ecb71417
+  name_en: Voices
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Large Cluster Jewel
+  variant: 3 passives
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZUpld2VsQmFzZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/314c9905c8/UniqueJewelBase3.png
+  details_id: voices-3-passives-large-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Cluster Jewel
+- item_uuid: a3e7378a9259e8146f70ba352fe2b5ad
+  name_en: Foulborn Unnatural Instinct
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: No Notables
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VubmF0dXJhbEluc3RpbmN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ead845060d/UnnaturalInstinct.png
+  details_id: foulborn-unnatural-instinct-no-notables-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 46cea6c9ae73d68786e5c83e3dc501fe
+  name_en: Foulborn The Red Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Endurance Chaos, Fire Life
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ad9a659d67/TheRedDream.png
+  details_id: foulborn-the-red-dream-endurance-chaos-fire-life-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1d1b13cf026fb3cc30a52ef3651baaa0
+  name_en: Foulborn The Red Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire Lucky, Fire Life
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ad9a659d67/TheRedDream.png
+  details_id: foulborn-the-red-dream-fire-lucky-fire-life-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4ea5e706646137b86e04bd95055cac1b
+  name_en: Foulborn The Red Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Endurance Chaos, Fire to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/3f2739d6e3/TheRedDreamUpgrade.png
+  details_id: foulborn-the-red-nightmare-endurance-chaos-fire-to-chaos-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 385a61c1a9a7f99e173a90ce84971f38
+  name_en: Reclaimed Malevolence
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Assembled Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dsaW50aW5nRGVzcGFpckNvbWJpbmVkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/846059bcfd/GlintingDespairCombined.png
+  details_id: reclaimed-malevolence-assembled-eye-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6168615ed41655e7f438b22ae192f6f9
+  name_en: Foulborn Inspired Learning
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Large
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/da18cffeb2/unique7.png
+  details_id: foulborn-inspired-learning-large-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ef0dd93cc8a0f73ec24a39f43658b86d
+  name_en: Foulborn The Blue Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Crit Multi, Lightning to Shield
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c68d9ad41b/TheBlueDream.png
+  details_id: foulborn-the-blue-dream-crit-multi-lightning-to-shield-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 114d14549d95da659341f53a05d9cdc9
+  name_en: Foulborn The Blue Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Lightning Lucky, Lightning to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbVVwZ3JhZGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e01a4e6527/TheBlueDreamUpgrade.png
+  details_id: foulborn-the-blue-nightmare-lightning-lucky-lightning-to-chaos-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 75f9648f43a52d731891933b47b29fc5
+  name_en: The Red Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/69a20aa6e0/TheRedDreamUpgrade.png
+  details_id: the-red-nightmare-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: da0da497577068aab7fcc0c707878d70
+  name_en: Foulborn The Red Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Endurance Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/3f2739d6e3/TheRedDreamUpgrade.png
+  details_id: foulborn-the-red-nightmare-endurance-chaos-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 028fdfdd16cfebcb2f63d9c695648ce7
+  name_en: Foulborn The Red Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire Life
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ad9a659d67/TheRedDream.png
+  details_id: foulborn-the-red-dream-fire-life-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7c9ce77704cce9cd1ec7da48b6185329
+  name_en: Foulborn The Red Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire Lucky
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/3f2739d6e3/TheRedDreamUpgrade.png
+  details_id: foulborn-the-red-nightmare-fire-lucky-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: dab345626fe9c32faf3c75c8fa59868a
+  name_en: Emperor's Mastery
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Prismatic Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL01hc3RlcnkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/eb1cf5699e/Mastery.png
+  details_id: emperors-mastery-prismatic-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 19c5dc3438c093bdccd34456d075dd8f
+  name_en: Foulborn The Red Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/3f2739d6e3/TheRedDreamUpgrade.png
+  details_id: foulborn-the-red-nightmare-fire-to-chaos-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 596b159b02d644673c6e08bd1fc601e6
+  name_en: Foulborn The Red Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Endurance Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ad9a659d67/TheRedDream.png
+  details_id: foulborn-the-red-dream-endurance-chaos-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 516979ae14ae6948e12a8d23d9275373
+  name_en: Foulborn The Red Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire Lucky
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ad9a659d67/TheRedDream.png
+  details_id: foulborn-the-red-dream-fire-lucky-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: dc33c03b593a7f5e44ef5eb478f1f13c
+  name_en: Foulborn The Blue Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Crit Multi, Lightning to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbVVwZ3JhZGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e01a4e6527/TheBlueDreamUpgrade.png
+  details_id: foulborn-the-blue-nightmare-crit-multi-lightning-to-chaos-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d5fb6f83e8e3b0ba563e4bca094b0f65
+  name_en: Foulborn Witchbane
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Curse Explosion, Curse Duration
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTEzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/8aa6bd87ec/unique13.png
+  details_id: foulborn-witchbane-curse-explosion-curse-duration-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e1455f755aaf6d9c8c707dccfa5ebf9f
+  name_en: Foulborn Firesong
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire Multi, Ignite Duration
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEpld2VsNyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c463a7d656/RedJewel7.png
+  details_id: foulborn-firesong-fire-multi-ignite-duration-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 908b22a4bd3255102381788f4460adc6
+  name_en: Foulborn The Blue Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Lightning Lucky, Lightning to Shield
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c68d9ad41b/TheBlueDream.png
+  details_id: foulborn-the-blue-dream-lightning-lucky-lightning-to-shield-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d68712b29078e1e1616df4324f69d08d
+  name_en: Rational Doctrine
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ViZXJDb3J0ZXhKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJzeW50aGVzaXNlZCI6dHJ1ZX1d/75a97b9ff9/UberCortexJewel.png
+  details_id: rational-doctrine-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d118100ec11fa98bea3a9ddd43b700a8
+  name_en: Festering Vengeance
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Murderous Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dsaW50aW5nRGVzcGFpck11cmRlcm91cyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/79b525340a/GlintingDespairMurderous.png
+  details_id: festering-vengeance-murderous-eye-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 49122f333f8ad56d7d75c68707bd7f87
+  name_en: Foulborn Witchbane
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Curse Explosion
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTEzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/8aa6bd87ec/unique13.png
+  details_id: foulborn-witchbane-curse-explosion-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 63e775282b7710eec0dc1fc88c6fd073
+  name_en: Emperor's Might
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL01pZ2h0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/d1507b1ec4/Might.png
+  details_id: emperors-might-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 20833409dc804ed864f50f7b428b594e
+  name_en: Baleful Dominion
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Hypnotic Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dsaW50aW5nRGVzcGFpclJpdmV0ZWQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7a233ac972/GlintingDespairRiveted.png
+  details_id: baleful-dominion-hypnotic-eye-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1dad35b9a17ddaa6a92007030c8930ff
+  name_en: Destructive Aspiration
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Ghastly Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dsaW50aW5nRGVzcGFpckdoYXN0bHkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6955255dd7/GlintingDespairGhastly.png
+  details_id: destructive-aspiration-ghastly-eye-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 57f172c857d6804cb884542f2cfc6bc8
+  name_en: Extinguishing Grasp
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Searching Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dsaW50aW5nRGVzcGFpclNlYXJjaGluZyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/20b880c8a7/GlintingDespairSearching.png
+  details_id: extinguishing-grasp-searching-eye-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1c50372dfd713a76b65a8b78c4418174
+  name_en: Foulborn Stormshroud
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Shock Duration
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuSmV3ZWwyIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/10396bed9f/GreenJewel2.png
+  details_id: foulborn-stormshroud-shock-duration-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 45de6e8f0cf71a051fae5da2e0da63a8
+  name_en: Cooperation
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Vaal Aspect
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UcmlhbG1hc3RlclJpZ2h0RnJhZ21lbnQiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MX1d/923a1f4d20/TrialmasterRightFragment.png
+  details_id: cooperation-vaal-aspect
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: ae0ffd5e0b0ffddb69aa8c59eace1a4e
+  name_en: Ambition
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Vaal Aspect
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UcmlhbG1hc3Rlck1pZGRsZUZyYWdtZW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjF9XQ/ce938362fd/TrialmasterMiddleFragment.png
+  details_id: ambition-vaal-aspect
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 870474abb11e1641b753c8af514e13b3
+  name_en: Foulborn Ancestral Vision
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Prevent Suppressed, Suppress
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ByaXN0aW5lQ29uZGl0aW9uaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/38fcdc252d/PristineConditioning.png
+  details_id: foulborn-ancestral-vision-prevent-suppressed-suppress-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4127426f2a86e4dacfa01467d256d503
+  name_en: Melding of the Flesh
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0VudGFuZ2xlZEVsZW1lbnRzSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/781ab651c4/EntangledElementsJewel.png
+  details_id: melding-of-the-flesh-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 64d70c30b4784858d5505a37234a2655
+  name_en: Emperor's Cunning
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0N1bm5pbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/4b5d857ef3/Cunning.png
+  details_id: emperors-cunning-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ef5e3351eaa7c4ad42a0efe1ae305cb6
+  name_en: Foulborn Ancestral Vision
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Suppress
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ByaXN0aW5lQ29uZGl0aW9uaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/38fcdc252d/PristineConditioning.png
+  details_id: foulborn-ancestral-vision-suppress-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1d61b355886b5b87edf34277326a0041
+  name_en: Foulborn Ancestral Vision
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Suppress, Suppress Armour
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ByaXN0aW5lQ29uZGl0aW9uaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/38fcdc252d/PristineConditioning.png
+  details_id: foulborn-ancestral-vision-suppress-suppress-armour-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7172b81647d9bd0b3a5beaee46764748
+  name_en: Emperor's Wit
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1dpdCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWxpYyI6MTB9XQ/c391a6064a/Wit.png
+  details_id: emperors-wit-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 4bac171f94c618c937b26ee6371e554c
+  name_en: Fortress Covenant
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsdWVKZXdlbDQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjExfV0/7e43e0a160/BlueJewel4.png
+  details_id: fortress-covenant-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: 45ac168eaee7da65d269036c7b5b39e1
+  name_en: Curiosity
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Vaal Aspect
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UcmlhbG1hc3RlckJvdHRvbUZyYWdtZW50IiwidyI6MywiaCI6MSwic2NhbGUiOjF9XQ/78cddd2ad4/TrialmasterBottomFragment.png
+  details_id: curiosity-vaal-aspect
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 631e807f7e5501a63c2492cd27815901
+  name_en: Foulborn The Blue Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Lightning Lucky
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbVVwZ3JhZGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e01a4e6527/TheBlueDreamUpgrade.png
+  details_id: foulborn-the-blue-nightmare-lightning-lucky-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5c586c40956ba9f9d3f2cac928217635
+  name_en: Grand Spectrum
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsdWVHcmFuZFNwZWN0cnVtIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b1282ca004/BlueGrandSpectrum.png
+  details_id: grand-spectrum-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a75edfa55dfc26b35ecf79f49b4db6c3
+  name_en: Unnatural Instinct
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VubmF0dXJhbEluc3RpbmN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c37fa5c2b6/UnnaturalInstinct.png
+  details_id: unnatural-instinct-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ee1346e0fa157673284b8ed4f6dcf2da
+  name_en: Elegant Hubris
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Timeless Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0V0ZXJuYWxFbXBpcmVDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8d1d098584/EternalEmpireCivilization.png
+  details_id: elegant-hubris-timeless-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9f5684f39de12831dc7f9464b1c7e764
+  name_en: Tecrod's Gaze
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Murderous Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL011cmRlcm91c0V5ZVVuaXF1ZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/f54f211029/MurderousEyeUnique.png
+  details_id: tecrods-gaze-murderous-eye-jewel
+  level_required: 40
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b1fc587e686147ede306eb64fcc8f2c8
+  name_en: Sublime Vision
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Prismatic Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1N1YmxpbWVWaXNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/ecd19a7f80/SublimeVision.png
+  details_id: sublime-vision-prismatic-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b9d6a5da7913519006b354b8298528ef
+  name_en: Foulborn Might of the Meek
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Medium Effect
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1BvdGVuY3lPZlRoZVVucmVtYXJrYWJsZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/57c60a8de9/PotencyOfTheUnremarkable.png
+  details_id: foulborn-might-of-the-meek-medium-effect-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: cd0bc9b9b6e26944b2dee59085c21879
+  name_en: Transcendent Mind
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RyYW5zY2VuZGVudEJsdWUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/d02c69b7dc/TranscendentBlue.png
+  details_id: transcendent-mind-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2ab950a8f3ec663f0ce9751dec7aae47
+  name_en: Transcendent Flesh
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RyYW5zY2VuZGVudFJlZCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/7dcf8933ad/TranscendentRed.png
+  details_id: transcendent-flesh-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6095da42a2721543e93f87a72ed54362
+  name_en: Transcendent Spirit
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RyYW5zY2VuZGVudEdyZWVuIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/6eb091ee7a/TranscendentGreen.png
+  details_id: transcendent-spirit-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ac228a0850f407e9cc6e985fe8b18609
+  name_en: Stormshroud
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuSmV3ZWwyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/75f171fff6/GreenJewel2.png
+  details_id: stormshroud-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b63d556fc7664187d018d1733026ac94
+  name_en: Foulborn Intuitive Leap
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Keystone Allocate
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/04be237d76/unique6.png
+  details_id: foulborn-intuitive-leap-keystone-allocate-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: aff17873f4f15268bc798e53b66b9309
+  name_en: Apex Mode
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0ludGVuc2l0eUpld2VsMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/2b116c20d2/IntensityJewel1.png
+  details_id: apex-mode-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 963431d82bfa6071f8c1986921bb6b44
+  name_en: Foulborn The Blue Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Crit Multi
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbVVwZ3JhZGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e01a4e6527/TheBlueDreamUpgrade.png
+  details_id: foulborn-the-blue-nightmare-crit-multi-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b6fe461845e4f41e188bd3c8f673993b
+  name_en: The Blue Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbVVwZ3JhZGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e2474acca0/TheBlueDreamUpgrade.png
+  details_id: the-blue-nightmare-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 46df1bd7c4c7633a47767e89140925c7
+  name_en: The Red Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/5fc736ec75/TheRedDream.png
+  details_id: the-red-dream-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7a7f3a70f71ac2372ae60e431b8236bb
+  name_en: Beauty
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Vaal Aspect
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UcmlhbG1hc3RlckxlZnRGcmFnbWVudCIsInciOjEsImgiOjIsInNjYWxlIjoxfV0/ec9e7257ef/TrialmasterLeftFragment.png
+  details_id: beauty-vaal-aspect
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 1ed6ea9a74349b04aaa92a7ca4eec367
+  name_en: Combat Focus
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0VsZW1lbnRhbEhpdEZpcmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7dac7ceff8/ElementalHitFire.png
+  details_id: combat-focus-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7107824ee5b189029df480abafe49aef
+  name_en: Lethal Pride
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Timeless Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0thcnVpQ2l2aWxpemF0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/04aefd20e6/KaruiCivilization.png
+  details_id: lethal-pride-timeless-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7445f059f585e2d9abfd1ddc8a2c6d1e
+  name_en: Dissolution of the Flesh
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1Jlc2VydmVkQmxvb2RKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/1a4688f335/ReservedBloodJewel.png
+  details_id: dissolution-of-the-flesh-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 76903a4f9eb12f809b6b2b73be8427ff
+  name_en: Foulborn Stormshroud
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Shock Duration, Shock Effect
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuSmV3ZWwyIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/10396bed9f/GreenJewel2.png
+  details_id: foulborn-stormshroud-shock-duration-shock-effect-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e56ab226defaa799677947e52bb76943
+  name_en: Watcher's Eye
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Prismatic Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0VsZGVySmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/278c673716/ElderJewel.png
+  details_id: watchers-eye-prismatic-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: bc58f90eaa48928440b3e1fa29eb29d3
+  name_en: The Green Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW1VcGdyYWRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/2a2234606a/TheGreenDreamUpgrade.png
+  details_id: the-green-nightmare-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4b958604648f42712507002b656f7972
+  name_en: Foulborn Stormshroud
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Shock Effect
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuSmV3ZWwyIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/10396bed9f/GreenJewel2.png
+  details_id: foulborn-stormshroud-shock-effect-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: aa882f0947d460b8edbb63e57a6f0e00
+  name_en: Might of the Meek
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1BvdGVuY3lPZlRoZVVucmVtYXJrYWJsZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/10117c9173/PotencyOfTheUnremarkable.png
+  details_id: might-of-the-meek-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2c698ab81aba232c47591e324582a3b7
+  name_en: Voices
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Large Cluster Jewel
+  variant: 5 passives
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZUpld2VsQmFzZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/314c9905c8/UniqueJewelBase3.png
+  details_id: voices-5-passives-large-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Cluster Jewel
+- item_uuid: a6d547ff45c4c6ea6fd57dc1e001e059
+  name_en: Foulborn The Blue Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Lightning to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbVVwZ3JhZGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e01a4e6527/TheBlueDreamUpgrade.png
+  details_id: foulborn-the-blue-nightmare-lightning-to-chaos-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f7a60fff505839f2af319ca92c428162
+  name_en: Foulborn Inspired Learning
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Small
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/da18cffeb2/unique7.png
+  details_id: foulborn-inspired-learning-small-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3c3bf933c1c33c309b7eceac83caf0ba
+  name_en: Militant Faith
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Timeless Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RlbXBsYXJDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/09ecf8ac86/TemplarCivilization.png
+  details_id: militant-faith-timeless-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4d213fd7e11ef7d2acd590234a8de409
+  name_en: Quickening Covenant
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTEwIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/46d92a634d/unique10.png
+  details_id: quickening-covenant-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 29e83f8ed5769e11da7275b61dcf3dac
+  name_en: Intuitive Leap
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/f2dc5c37a5/unique6.png
+  details_id: intuitive-leap-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5c586c40956ba9f9d3f2cac928217635
+  name_en: Grand Spectrum
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEdyYW5kU3BlY3RydW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/3e6789a065/RedGrandSpectrum.png
+  details_id: grand-spectrum-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2f38c5b4f2df10a6b1a47b8aec54b9f8
+  name_en: Brutal Restraint
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Timeless Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL01hcmFrZXRoQ2l2aWxpemF0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/8e18d378b4/MarakethCivilization.png
+  details_id: brutal-restraint-timeless-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 191292d11b3aa8c23e071f6d62d32129
+  name_en: Forbidden Flesh
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfR3JlYXRUYW5nbGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVsaWMiOjh9XQ/a8a7da1e93/PuzzlePieceJewel_GreatTangle.png
+  details_id: forbidden-flesh-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 10
+  item_type: Jewel
+- item_uuid: edaae7df494a7b4220b518b1261ec704
+  name_en: Foulborn The Green Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Frenzy Speed
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW1VcGdyYWRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ba2782b3eb/TheGreenDreamUpgrade.png
+  details_id: foulborn-the-green-nightmare-frenzy-speed-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 303ceb8e3326a2f8834ace7a5dd8275b
+  name_en: Foulborn The Green Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Cold Lucky
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW1VcGdyYWRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ba2782b3eb/TheGreenDreamUpgrade.png
+  details_id: foulborn-the-green-nightmare-cold-lucky-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 670b77e41efb978e4bc8cd434f633a4c
+  name_en: Foulborn The Green Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Frenzy Speed, Cold to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW1VcGdyYWRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ba2782b3eb/TheGreenDreamUpgrade.png
+  details_id: foulborn-the-green-nightmare-frenzy-speed-cold-to-chaos-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9720ed903c3de824f5bf397116841216
+  name_en: Glorious Vanity
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Timeless Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ZhYWxDaXZpbGl6YXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/568c0e7c98/VaalCivilization.png
+  details_id: glorious-vanity-timeless-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 78e43c15296c22c8a9cec0ee3bbbb374
+  name_en: The Balance of Terror
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTE5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/72dbd8bd3d/unique19.png
+  details_id: the-balance-of-terror-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: aed4202e68ce788b5eee896f54c4b257
+  name_en: Forbidden Flame
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1enpsZVBpZWNlSmV3ZWxfQ2xlYW5zaW5nRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ddfe57ac90/PuzzlePieceJewel_CleansingFire.png
+  details_id: forbidden-flame-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1ed6ea9a74349b04aaa92a7ca4eec367
+  name_en: Combat Focus
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0VsZW1lbnRhbEhpdENvbGQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/2d08fbc4ec/ElementalHitCold.png
+  details_id: combat-focus-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a9444c097c6a6bebb4993b3fb2e7a176
+  name_en: Megalomaniac
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Medium Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZUpld2VsQmFzZTIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/659b3e6b90/UniqueJewelBase2.png
+  details_id: megalomaniac-medium-cluster-jewel
+  level_required: 60
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Cluster Jewel
+- item_uuid: 63ee3cb079a43e1757674ed52c2e4db5
+  name_en: Replica Reckless Defence
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlY2tsZXNzRGVmZW5zZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/923e6cb6b5/RecklessDefense.png
+  details_id: replica-reckless-defence-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 53ff5e53468aac739ca5aff9a7f1d8f6
+  name_en: Foulborn The Blue Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Crit Multi
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c68d9ad41b/TheBlueDream.png
+  details_id: foulborn-the-blue-dream-crit-multi-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6915984e6df3be3c922b39e2fbfacd78
+  name_en: Foulborn The Blue Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Lightning Lucky
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c68d9ad41b/TheBlueDream.png
+  details_id: foulborn-the-blue-dream-lightning-lucky-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ea95f17a9d644062208b22a84c272b0f
+  name_en: Foulborn Firesong
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Ignite Duration
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEpld2VsNyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c463a7d656/RedJewel7.png
+  details_id: foulborn-firesong-ignite-duration-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3a69ac7ba2a33a40e26d488b6c9df8e1
+  name_en: Foulborn The Blue Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Lightning to Shield
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c68d9ad41b/TheBlueDream.png
+  details_id: foulborn-the-blue-dream-lightning-to-shield-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: bae3fbc0311e9addced7e51354a1b248
+  name_en: Nadir Mode
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0ludGVuc2l0eUpld2VsMiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/dd6952365a/IntensityJewel2.png
+  details_id: nadir-mode-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 8d1ecfb7b499ede787d8b1cb344d11f7
+  name_en: Primordial Harmony
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dvbGVtVGVtcGVzdCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/aac7579ae7/GolemTempest.png
+  details_id: primordial-harmony-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 34935ef3e8bcdae85c11cfd47d9e6cac
+  name_en: Foulborn The Green Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Cold Lucky, Cold to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW1VcGdyYWRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ba2782b3eb/TheGreenDreamUpgrade.png
+  details_id: foulborn-the-green-nightmare-cold-lucky-cold-to-chaos-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0f2d2c27bc7cc3967534bcc49001567d
+  name_en: Foulborn The Green Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Frenzy Speed, Cold to Mana
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e7ca95fffb/TheGreenDream.png
+  details_id: foulborn-the-green-dream-frenzy-speed-cold-to-mana-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d0c460f9f8fb173e324c4826ceb74578
+  name_en: Primordial Eminence
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dvbGVtQXJjdGljIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/8461900064/GolemArctic.png
+  details_id: primordial-eminence-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 391320af29efdd313d537eb5f8e8f441
+  name_en: Primordial Might
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dvbGVtSW5mZXJuYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/a50b1917f5/GolemInfernal.png
+  details_id: primordial-might-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1ed6ea9a74349b04aaa92a7ca4eec367
+  name_en: Combat Focus
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0VsZW1lbnRhbEhpdExpZ2h0ZW5pbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e913bb8301/ElementalHitLightening.png
+  details_id: combat-focus-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 825741b89e4c70936a444e60b95d5cf2
+  name_en: Amanamu's Gaze
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Ghastly Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0doYXN0bHlFeWVVbmlxdWUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/301d98e6cb/GhastlyEyeUnique.png
+  details_id: amanamus-gaze-ghastly-eye-jewel
+  level_required: 40
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 7a08bde485040bc4f48ef7bb2069c1ea
+  name_en: Foulborn The Green Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Cold Lucky, Cold to Mana
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e7ca95fffb/TheGreenDream.png
+  details_id: foulborn-the-green-dream-cold-lucky-cold-to-mana-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5c586c40956ba9f9d3f2cac928217635
+  name_en: Grand Spectrum
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyYW5kU3BlY3RydW0yX0dyZWVuIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e45dcaecc4/GrandSpectrum2_Green.png
+  details_id: grand-spectrum-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5373ba67f7eec9960b4369a8c2e9a505
+  name_en: Healthy Mind
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsdWVKZXdlbDciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/73584bc29e/BlueJewel7.png
+  details_id: healthy-mind-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0b3cfda1c82943344b88bbb06370eef1
+  name_en: Rain of Splinters
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEthcnVpIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/283aad3d25/RedKarui.png
+  details_id: rain-of-splinters-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5f08869f9613189983966f3e07638f2a
+  name_en: Unending Hunger
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NwZWN0cmVKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/4e2d72df55/SpectreJewel.png
+  details_id: unending-hunger-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b249416a000a33cd85b476f5876f6384
+  name_en: The Blue Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUJsdWVEcmVhbSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/1cb1c74958/TheBlueDream.png
+  details_id: the-blue-dream-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 4a93f62d534f283c7a10be610bc9c084
+  name_en: Thread of Hope
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0Nvbm5lY3RlZEpld2VsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1d2c1f698a/ConnectedJewel.png
+  details_id: thread-of-hope-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: aa09eebbc89a6b0866cdd8082e8f391b
+  name_en: Natural Affinity
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Small Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05hdHVyZXNQYXRpZW5jZUpld2VsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1f4e80dd70/NaturesPatienceJewel.png
+  details_id: natural-affinity-small-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 79a37bda4c0bdffa915a2867e6057476
+  name_en: The Adorned
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RyaWFsbWFzdGVySmV3IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f04386d454/TrialmasterJew.png
+  details_id: the-adorned-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b7812982f7d1ac03f0e393ea37434350
+  name_en: The Light of Meaning
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Prismatic Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0FmZmxpY3Rpb25KZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0794886e1c/AfflictionJewel.png
+  details_id: the-light-of-meaning-prismatic-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e80fcf917629e8af5b2416b1298b796a
+  name_en: Bound By Destiny
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Prismatic Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JvdW5kQnlEZXN0aW55IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/93b1c79b20/BoundByDestiny.png
+  details_id: bound-by-destiny-prismatic-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b68f20fdb8a87ded373342c6e3d03731
+  name_en: Foulborn Firesong
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: Fire Multi
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEpld2VsNyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/c463a7d656/RedJewel7.png
+  details_id: foulborn-firesong-fire-multi-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a425a20bdda23ded1bae51859d7d465c
+  name_en: Tempered Flesh
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RlbXBlcmVkUmVkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/66e750a720/TemperedRed.png
+  details_id: tempered-flesh-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 1c42ede64a48937ec3e5667410b45afc
+  name_en: Tempered Spirit
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RlbXBlcmVkR3JlZW4iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/29ecf43831/TemperedGreen.png
+  details_id: tempered-spirit-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c2dbc22833f680640e1e2c2395023ed9
+  name_en: Immutable Force
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEpld2VsMiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/87ba4f5e53/RedJewel2.png
+  details_id: immutable-force-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2d8259d9ad0ba2676958661ebd470baf
+  name_en: Ancestral Vision
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ByaXN0aW5lQ29uZGl0aW9uaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/5ad58d3a2e/PristineConditioning.png
+  details_id: ancestral-vision-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e59fd9c6cf8fd5d2dcb013e619c1ae0f
+  name_en: Foulborn Ancestral Vision
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Suppress Armour
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ByaXN0aW5lQ29uZGl0aW9uaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/38fcdc252d/PristineConditioning.png
+  details_id: foulborn-ancestral-vision-suppress-armour-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: cb0a21d4f386060a9e4440a291a0e800
+  name_en: One With Nothing
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Small Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0RyYWdvblN0eWxlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/fa9a94b12e/DragonStyleJewel.png
+  details_id: one-with-nothing-small-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ff8d9924b4df97a866eda668cf0ebe9e
+  name_en: Foulborn Ancestral Vision
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Prevent Suppressed
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ByaXN0aW5lQ29uZGl0aW9uaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/38fcdc252d/PristineConditioning.png
+  details_id: foulborn-ancestral-vision-prevent-suppressed-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b59de199993a03e8416ff6968a5035c1
+  name_en: Inspired Learning
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/05e61f124f/unique7.png
+  details_id: inspired-learning-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 57e78c3eabc027a275d79ab757d42155
+  name_en: Foulborn The Green Nightmare
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Cold to Chaos
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW1VcGdyYWRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/ba2782b3eb/TheGreenDreamUpgrade.png
+  details_id: foulborn-the-green-nightmare-cold-to-chaos-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 52ad292b12c46f73654c8ba469015ff6
+  name_en: Pure Talent
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1B1cmVUYWxlbnQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/64b53e536e/PureTalent.png
+  details_id: pure-talent-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d487ca2f905c50c4895c53e14bb36b4a
+  name_en: Kurgal's Gaze
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Hypnotic Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0h5cG5vdGljRXllVW5pcXVlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f909ca8b69/HypnoticEyeUnique.png
+  details_id: kurgals-gaze-hypnotic-eye-jewel
+  level_required: 40
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6d5400468d6db08fbd6f4c5625655a8a
+  name_en: Ulaman's Gaze
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Searching Eye Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NlYXJjaGluZ0V5ZVVuaXF1ZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/fd2beeb2ad/SearchingEyeUnique.png
+  details_id: ulamans-gaze-searching-eye-jewel
+  level_required: 40
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: fc5d1dc0265f1224e840060b4189d487
+  name_en: Seething Fury
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NwZWN0cmFsVGhyb3dUaHJlc2hvbGQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6de1cd92c9/SpectralThrowThreshold.png
+  details_id: seething-fury-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f5f92f0ed16f8f2ab48c6e129c51bf0f
+  name_en: Bloodnotch
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0lnbm9yZVBhaW4iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/191f378925/IgnorePain.png
+  details_id: bloodnotch-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ec970e9ea511ed0d2c3aaaefb3286d96
+  name_en: Energy From Within
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsdWVKZXdlbDYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/43c313a2c4/BlueJewel6.png
+  details_id: energy-from-within-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 933e32eb724d1c5e727ff7c50be438da
+  name_en: The Anima Stone
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Prismatic Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dvbGVtQ2hhb3MiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/2daa0c1149/GolemChaos.png
+  details_id: the-anima-stone-prismatic-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: bd1a215d46f21853129734026bc43cbe
+  name_en: The Green Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/1a25683711/TheGreenDream.png
+  details_id: the-green-dream-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 19f47e8796d0e5db12ba2caca14ee7a0
+  name_en: Calamitous Visions
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Small Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0xvbmVNZXNzZW5nZXJKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/46f8de709e/LoneMessengerJewel.png
+  details_id: calamitous-visions-small-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: faf5d85c41fc17d3c19a409b7cdcfa95
+  name_en: The Front Line
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Small Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1ZldGVyYW4nc0F3YXJlbmVzc0pld2VsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7912a0c702/Veteran%27sAwarenessJewel.png
+  details_id: the-front-line-small-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: f8f75c8d5dcd2d0af2a16e8b5599dfd1
+  name_en: Kitava's Teachings
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Small Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0Rpc2NpcGxlT2ZLaXRhdmFKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/43d818445c/DiscipleOfKitavaJewel.png
+  details_id: kitavas-teachings-small-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3ecf09306327c8c1f7ee34d5564974c1
+  name_en: Foulborn Witchbane
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: Curse Duration
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTEzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm11dGF0ZWQiOnRydWV9XQ/8aa6bd87ec/unique13.png
+  details_id: foulborn-witchbane-curse-duration-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: dd96029436b6311275d0cdf4026e4c8b
+  name_en: Careful Planning
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0lOVHRvREVYIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/e30df474e0/INTtoDEX.png
+  details_id: careful-planning-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 06cbfea24ebc00f1cc0902e39cae08ca
+  name_en: Lioneye's Fall
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0xpb25leWVzRmFsbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/164c5c1080/LioneyesFall.png
+  details_id: lioneyes-fall-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: db40a54497b1e7a394f9bc8c05879c65
+  name_en: The Interrogation
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Small Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NlY3JldHNPZkFnb255SmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/fbc829657e/SecretsOfAgonyJewel.png
+  details_id: the-interrogation-small-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 45f12c55479a0c0ff1b1e1a3d1f3df15
+  name_en: Replica Primordial Might
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dvbGVtSW5mZXJuYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/a50b1917f5/GolemInfernal.png
+  details_id: replica-primordial-might-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: e8c28c0fc4a5c63e31b4d3713c19c06a
+  name_en: Impossible Escape
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL01pbmRib3JlUGVhcmwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/367683a1bb/MindborePearl.png
+  details_id: impossible-escape-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: db63cdf3f6157c5e8ef67ca08ec31a80
+  name_en: Replica Fragility
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZENvcnJ1cHQ2IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/161d0c411c/RedCorrupt6.png
+  details_id: replica-fragility-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 3f2eeed6afaf6b6f953751984c6f15d6
+  name_en: Atziri's Reign
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZENvcnJ1cHQxIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b14eb2eeb7/RedCorrupt1.png
+  details_id: atziris-reign-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 81480a1b07cd84c3963b7bc4ff6ba9fc
+  name_en: Brute Force Solution
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NUUnRvSU5UIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/d8b66f795b/STRtoINT.png
+  details_id: brute-force-solution-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 75e4b054f10a170623e75fe6d7023cc5
+  name_en: Chill of Corruption
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuQ29ycnVwdDIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/567ed38e5d/GreenCorrupt2.png
+  details_id: chill-of-corruption-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 439d964a1957de1b80023a61a32c8228
+  name_en: Dead Reckoning
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0FkZGl0aW9uYWxTa2VsZXRvbk1hZ2VzTW9kaWZpZXIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/64b5aa8a03/AdditionalSkeletonMagesModifier.png
+  details_id: dead-reckoning-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5160a44a7978127bd51b2418a662ca48
+  name_en: Efficient Training
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0lOVHRvU1RSIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/3631faae6d/INTtoSTR.png
+  details_id: efficient-training-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 0863b415b9054e841c179e41508814cf
+  name_en: Energised Armour
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEpld2VsNSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/5d09a69cbc/RedJewel5.png
+  details_id: energised-armour-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 145c381edafac533a25eee265810cd83
+  name_en: Fertile Mind
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0RFWHRvSU5UIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/b363fdbd52/DEXtoINT.png
+  details_id: fertile-mind-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 9dc5d2ebad6484a5a1c4f3738a1518b4
+  name_en: Fevered Mind
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsdWVDb3JydXB0NCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/ad8d514185/BlueCorrupt4.png
+  details_id: fevered-mind-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: bca819584477bd711bf20d9a88bd39ac
+  name_en: Fluid Motion
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NUUnRvREVYIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f5a4ea844d/STRtoDEX.png
+  details_id: fluid-motion-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 067d1bb6d1582361e5231305c87b361a
+  name_en: Hidden Potential
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTE3IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c445828c50/unique17.png
+  details_id: hidden-potential-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: b19a24ee5c287f42ee1d465dab77ab37
+  name_en: Inertia
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0RFWHRvU1RSIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/2fc9d85725/DEXtoSTR.png
+  details_id: inertia-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d6c79242cd7372ec2ab63a08fd28442a
+  name_en: Pacifism
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuQ29ycnVwdDYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/1b1c1912b2/GreenCorrupt6.png
+  details_id: pacifism-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 5a2407fc8eaeaca0f08d9d8c0cc76641
+  name_en: Powerlessness
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsdWVDb3JydXB0NiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/281293a0c5/BlueCorrupt6.png
+  details_id: powerlessness-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6e33288909b1f0220d27a1426dddec88
+  name_en: Reckless Defence
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlY2tsZXNzRGVmZW5zZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/923e6cb6b5/RecklessDefense.png
+  details_id: reckless-defence-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c4d47ce11bb40b5b1d6fae4302683acf
+  name_en: Self-Flagellation
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuQ29ycnVwdDUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6aa93279b6/GreenCorrupt5.png
+  details_id: self-flagellation-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 305efe328869f163f6a3c6c9742128b2
+  name_en: To Dust
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTgiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/50417e8914/unique8.png
+  details_id: to-dust-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6a09b10f05e8ebdd95fc12c49fd0ca14
+  name_en: The Golden Rule
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdvbGRlblJ1bGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/3c5f6382fc/TheGoldenRule.png
+  details_id: the-golden-rule-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 49bc3cc4459dd90f1edc52d92864fb93
+  name_en: Tempered Mind
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RlbXBlcmVkQmx1ZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/995f6d4810/TemperedBlue.png
+  details_id: tempered-mind-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: c187a7deb6cbb01c434a628565648d59
+  name_en: The Siege
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Small Cluster Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0tpbmV0aWNpc21KZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/d748a39b2e/KineticismJewel.png
+  details_id: the-siege-small-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: a5e6f200164d3914c1d4175be78f71b5
+  name_en: Split Personality
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZUpld2VsQmFzZTEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/166fecc863/UniqueJewelBase1.png
+  details_id: split-personality-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ec7d98cb65637c0f9e70c2cb1209d6c3
+  name_en: Voices
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Large Cluster Jewel
+  variant: 7 passives
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZUpld2VsQmFzZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/314c9905c8/UniqueJewelBase3.png
+  details_id: voices-7-passives-large-cluster-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Cluster Jewel
+- item_uuid: 344367a23c1ce6811341f8205d73171f
+  name_en: Firesong
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZEpld2VsNyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/dd6b13c77c/RedJewel7.png
+  details_id: firesong-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 041d44b4ec6744ab75e761585ed86711
+  name_en: Witchbane
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL3VuaXF1ZTEzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/9cc73bdf26/unique13.png
+  details_id: witchbane-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ad147288e91ecd142616c76af0478ea4
+  name_en: Replica Pacifism
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0dyZWVuQ29ycnVwdDYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/1b1c1912b2/GreenCorrupt6.png
+  details_id: replica-pacifism-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 89bfe39afb8837c5bb1bfe0115575512
+  name_en: Replica Powerlessness
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Cobalt Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsdWVDb3JydXB0NiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/281293a0c5/BlueCorrupt6.png
+  details_id: replica-powerlessness-cobalt-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 6f527f72eb890e1e37cf9813d811853d
+  name_en: Foulborn The Green Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Cold Lucky
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e7ca95fffb/TheGreenDream.png
+  details_id: foulborn-the-green-dream-cold-lucky-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: ef336157385f6654adee22fba2b10b33
+  name_en: Foulborn The Green Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Frenzy Speed
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e7ca95fffb/TheGreenDream.png
+  details_id: foulborn-the-green-dream-frenzy-speed-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 44b6521fa37c0a0dd958983edc1a0ac5
+  name_en: Foulborn Lioneye's Fall
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Evasion to Armour
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0xpb25leWVzRmFsbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtdXRhdGVkIjp0cnVlfV0/044edb8a8e/LioneyesFall.png
+  details_id: foulborn-lioneyes-fall-evasion-to-armour-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: d7ac8fac82e4566c731b0b8aac3f3e3f
+  name_en: Foulborn The Green Dream
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Viridian Jewel
+  variant: Cold to Mana
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZUdyZWVuRHJlYW0iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibXV0YXRlZCI6dHJ1ZX1d/e7ca95fffb/TheGreenDream.png
+  details_id: foulborn-the-green-dream-cold-to-mana-viridian-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel
+- item_uuid: 2f98ef62f48d811287e63a0bf140b37f
+  name_en: Fragility
+  name_cn: ''
+  item_type_en: UniqueJewel
+  item_type_cn: 暗金珠宝
+  category: item
+  base_type: Crimson Jewel
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1JlZENvcnJ1cHQ2IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/161d0c411c/RedCorrupt6.png
+  details_id: fragility-crimson-jewel
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: Jewel

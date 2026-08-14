@@ -1,0 +1,257 @@
+meta:
+  league: Allflame
+  item_type: Fossil
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:02Z'
+  total_items: 25
+items:
+- item_uuid: e44c29091e25c2ca2f4d514a914783a9
+  name_en: Bound Fossil
+  name_cn: 绑缚化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: bound-fossil
+- item_uuid: 104174f02955d2165f4a59e52c1cc857
+  name_en: Aberrant Fossil
+  name_cn: 畸变化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: aberrant-fossil
+- item_uuid: 8eece764b0db159ae9328cceae00ddf4
+  name_en: Aetheric Fossil
+  name_cn: 以太化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: aetheric-fossil
+- item_uuid: 8e3901512c90037d681eece1f1b0a187
+  name_en: Bloodstained Fossil
+  name_cn: 溅血化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: bloodstained-fossil
+- item_uuid: c48f7806430333257a34bfa8809bcb70
+  name_en: Dense Fossil
+  name_cn: 致密化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: dense-fossil
+- item_uuid: 35caa84512f2b4b66211249cdddee116
+  name_en: Fractured Fossil
+  name_cn: 分裂化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: fractured-fossil
+- item_uuid: bb971545c4f10bacdf1f3f8c321aff00
+  name_en: Fundamental Fossil
+  name_cn: 根基化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: fundamental-fossil
+- item_uuid: aa51d63518fd9961813543dd5e28c97d
+  name_en: Gilded Fossil
+  name_cn: 镶金化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: gilded-fossil
+- item_uuid: 974102ba49bd009933cd82ed99569ee1
+  name_en: Glyphic Fossil
+  name_cn: 雕刻化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: glyphic-fossil
+- item_uuid: edbea774c2c9d96bec49dfe99d30e743
+  name_en: Jagged Fossil
+  name_cn: 锯齿化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: jagged-fossil
+- item_uuid: 5526596da68448a7ac42db9d56bb122b
+  name_en: Lucent Fossil
+  name_cn: 透光化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: lucent-fossil
+- item_uuid: 5d1d44f273f15e4917dad0072eea244d
+  name_en: Opulent Fossil
+  name_cn: 丰裕化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: opulent-fossil
+- item_uuid: 631528f61bf7c6e83ab404469a58b483
+  name_en: Prismatic Fossil
+  name_cn: 五彩化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: prismatic-fossil
+- item_uuid: 9275866366bc089f389167c00241b24e
+  name_en: Pristine Fossil
+  name_cn: 原始化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: pristine-fossil
+- item_uuid: 81f2efd70e3645d68c2418832acda8bc
+  name_en: Corroded Fossil
+  name_cn: 腐蚀化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: corroded-fossil
+- item_uuid: 39f8fee22f3d99136521c8460a509bf8
+  name_en: Deft Fossil
+  name_cn: 机巧化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deft-fossil
+- item_uuid: e3fc7690e63bf98ce26c1118cbe565a7
+  name_en: Faceted Fossil
+  name_cn: 棱面化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: faceted-fossil
+- item_uuid: f528ba20be5411982056935efdc2854d
+  name_en: Frigid Fossil
+  name_cn: 冰冽化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: frigid-fossil
+- item_uuid: b0a8b46bcd8d584ebf98ce06a4f4d81d
+  name_en: Hollow Fossil
+  name_cn: 镂空化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: hollow-fossil
+- item_uuid: a2cec1e6674b6e072d955358476ab3b2
+  name_en: Metallic Fossil
+  name_cn: 金属化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: metallic-fossil
+- item_uuid: 9a74fbb544155592cc60ccd93ed4a580
+  name_en: Sanctified Fossil
+  name_cn: 圣洁化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: sanctified-fossil
+- item_uuid: b65bcb87dccc0c707550669b3cb6aeaf
+  name_en: Scorched Fossil
+  name_cn: 炽炎化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scorched-fossil
+- item_uuid: afa3de0456f36fc59b39f0894ebafe24
+  name_en: Serrated Fossil
+  name_cn: 狼牙化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: serrated-fossil
+- item_uuid: 118df3e0acdf26eb0266f2ff93b32bac
+  name_en: Shuddering Fossil
+  name_cn: 震颤化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shuddering-fossil
+- item_uuid: 8401b4759309d7bfc2df3db83f6ab436
+  name_en: Tangled Fossil
+  name_cn: 纠缠化石
+  item_type_en: Fossil
+  item_type_cn: 匂石
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tangled-fossil

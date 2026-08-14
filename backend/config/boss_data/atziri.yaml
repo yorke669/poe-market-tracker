@@ -1,0 +1,88 @@
+# 阿兹里 (Atziri) 掉落物品
+# 数据源: 游戏知识
+# 掉率: 需从 poewiki 或游戏数据补充
+meta:
+  boss: "Atziri"
+  boss_cn: "阿兹里"
+  zone: "阿兹里竞技场"
+  difficulty: "普通"
+  category: "Atziri"
+
+bosses:
+  - name: "阿兹里"
+    name_en: "Atziri"
+    zone: "阿兹里竞技场"
+    difficulty: "普通"
+
+items:
+  # 专属暗金
+  - name_en: "Atziri's Acuity"
+    name_cn: "阿兹里的卓越"
+    base_type: "Vaal Gauntlets"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Disfavour"
+    name_cn: "阿兹里的不悦"
+    base_type: "Vaal Axe"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Promise"
+    name_cn: "阿兹里的承诺"
+    base_type: "Amethyst Flask"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Rule"
+    name_cn: "阿兹里的统治"
+    base_type: "Judgement Staff"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Splendour"
+    name_cn: "阿兹里的华服"
+    base_type: "Sacrificial Garb"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Step"
+    name_cn: "阿兹里的步伐"
+    base_type: "Slink Boots"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  # 其他掉落
+  - name_en: "Sacrifice at Dusk"
+    name_cn: "黄昏祭品"
+    base_type: "Fragment"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Sacrifice at Midnight"
+    name_cn: "午夜祭品"
+    base_type: "Fragment"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Sacrifice at Dawn"
+    name_cn: "黎明祭品"
+    base_type: "Fragment"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null
+
+  - name_en: "Sacrifice at Noon"
+    name_cn: "正午祭品"
+    base_type: "Fragment"
+    drops:
+      - boss: "阿兹里"
+        drop_rate: null

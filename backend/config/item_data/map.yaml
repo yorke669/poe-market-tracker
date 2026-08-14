@@ -1,0 +1,567 @@
+meta:
+  league: Allflame
+  item_type: Map
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:47Z'
+  total_items: 35
+items:
+- item_uuid: 932aa8e11bf5e9270da359f4cd0a772c
+  name_en: Drox Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjR9XQ/0ba770a9f2/VaalTemple3.png
+  details_id: drox-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: e308105d6103c8181fffb2a01b65e13b
+  name_en: Veritania Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjJ9XQ/89cffbb69b/VaalTemple3.png
+  details_id: veritania-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ed7cad7ecd4066994dd552a9b6e24745
+  name_en: Al-Hezmin Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjN9XQ/d21f7e1e93/VaalTemple3.png
+  details_id: al-hezmin-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 5a739d5892fd59e3f24414f738b18281
+  name_en: Baran Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjF9XQ/13f71e3a1d/VaalTemple3.png
+  details_id: baran-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 13e73df873fd3ed0ad0942e87962366a
+  name_en: The Purifier Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjQsIm1pIjoyfV0/380776f68e/VaalTemple3.png
+  details_id: the-purifier-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: bccfe3f4b3cc6240a038ec0bcb40224b
+  name_en: The Enslaver Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjEsIm1pIjoyfV0/d9052fb67a/VaalTemple3.png
+  details_id: the-enslaver-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: cc8cef61237163f1456926bc3760e30a
+  name_en: The Constrictor Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjMsIm1pIjoyfV0/2d45b5e448/VaalTemple3.png
+  details_id: the-constrictor-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 4a492f25ca27a8580aac48a46a31bbfe
+  name_en: The Eradicator Vaal Temple Map
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Vaal Temple Map
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjIsIm1pIjoyfV0/163b79b62b/VaalTemple3.png
+  details_id: the-eradicator-vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b8fa9f42a561b9f987875c84678093ee
+  name_en: Vaal Temple Map
+  name_cn: 瓦尔密殿
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: Atlas
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhc01hcHMvVmFhbFRlbXBsZTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWQiOnRydWV9XQ/17bb1ec844/VaalTemple3.png
+  details_id: vaal-temple-map-t0-atlas
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 771c44f54cd098f2aed1d2e68e1a859d
+  name_en: Nightmare Map
+  name_cn: 梦魇地图
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9OaWdodG1hcmVNYXBTeW1ib2wiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibW5tIjp0cnVlfV0/1dbcda3237/NightmareMapSymbol.png
+  details_id: nightmare-map-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 5d619bcb2f79ca50250d63ff44b4ed6c
+  name_en: Drox Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjR9XQ/91cc211c55/MapNumbers16.png
+  details_id: drox-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 67598432375dc91c29425886878a499c
+  name_en: Veritania Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjIsIm1kIjp0cnVlfV0/cb7bfb8557/MapNumbers16.png
+  details_id: veritania-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: db8f71477a5865fcb59461f0ca0d4ec9
+  name_en: Al-Hezmin Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjMsIm1tIjp0cnVlfV0/bf3af4c40c/MapNumbers16.png
+  details_id: al-hezmin-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 29a27cceedc9d4ea8cd6189394035d39
+  name_en: Baran Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWMiOjF9XQ/48442c8868/MapNumbers16.png
+  details_id: baran-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: cba54f7266e5454209bac0328a152699
+  name_en: The Eradicator Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjIsIm1pIjoyfV0/5291ec6cdd/MapNumbers16.png
+  details_id: the-eradicator-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: ca9d07a13de215c81dd1977fcb430d75
+  name_en: The Purifier Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjQsIm1pIjoyfV0/174a2d0065/MapNumbers16.png
+  details_id: the-purifier-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: c5ff99f93817fe05b295e31f50912095
+  name_en: The Enslaver Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjEsIm1pIjoyfV0/c57a3b1dcd/MapNumbers16.png
+  details_id: the-enslaver-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: a127a31b15290b630ecd84ea0b13fee2
+  name_en: Map (Tier 10)
+  name_cn: 地图 (阶级 10)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibW0iOnRydWV9XQ/a7ad2433ab/MapNumbers10.png
+  details_id: map-tier-10-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: aa51cc8693883330dac45e177bc23701
+  name_en: Map (Tier 15)
+  name_cn: 地图 (阶级 15)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibW0iOnRydWV9XQ/458a62b13e/MapNumbers15.png
+  details_id: map-tier-15-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 1817a54cb124de208f562afa704c46d5
+  name_en: The Constrictor Map (Tier 16)
+  name_cn: ''
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWciOjMsIm1pIjoyLCJtbSI6dHJ1ZX1d/50e4f5d9a2/MapNumbers16.png
+  details_id: the-constrictor-map-tier-16-t0--gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: bd6b327a2532a1956ac93853b8b4b8c6
+  name_en: Map (Tier 14)
+  name_cn: 地图 (阶级 14)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/e8c094db28/MapNumbers14.png
+  details_id: map-tier-14-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: null
+- item_uuid: 5030a024ca845f442ec7951741965c00
+  name_en: Map (Tier 16)
+  name_cn: 地图 (阶级 16)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTYiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibW0iOnRydWUsIm1kIjp0cnVlfV0/87b7eafe70/MapNumbers16.png
+  details_id: map-tier-16-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b856d8a91be64505d948f0be773df207
+  name_en: Map (Tier 9)
+  name_cn: 地图 (阶级 9)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzOSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowLCJtbSI6dHJ1ZX1d/d13ae5c1cc/MapNumbers9.png
+  details_id: map-tier-9-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: null
+- item_uuid: 1dfd8d6208cc080f30af9fe7022364c2
+  name_en: Shaper Guardian Map
+  name_cn: 塑界守卫地图
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9TaGFwZXJHdWFyZGlhblN5bWJvbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowLCJtaSI6MX1d/b5e61824db/ShaperGuardianSymbol.png
+  details_id: shaper-guardian-map-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: b1888262e2e55548c35c976d6ade9b01
+  name_en: Map (Tier 12)
+  name_cn: 地图 (阶级 12)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/0d3cb107a7/MapNumbers12.png
+  details_id: map-tier-12-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: e1ecfc2fc62039d001ba2e678e9e5b35
+  name_en: Map (Tier 13)
+  name_cn: 地图 (阶级 13)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MCwibWQiOnRydWV9XQ/49a007bdf3/MapNumbers13.png
+  details_id: map-tier-13-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: 5927b829af1fda91d853310aad880ea2
+  name_en: Map (Tier 5)
+  name_cn: 地图 (阶级 5)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzNSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/017abfae5a/MapNumbers5.png
+  details_id: map-tier-5-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: 22b5a73eb0e96a2f2085acd5dc7da3b2
+  name_en: Map (Tier 1)
+  name_cn: 地图 (阶级 1)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/764c42d155/MapNumbers1.png
+  details_id: map-tier-1-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: null
+- item_uuid: 8e67f3854ce0af29fd7fa77bb620d7e0
+  name_en: Map (Tier 3)
+  name_cn: 地图 (阶级 3)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/4d6d2331da/MapNumbers3.png
+  details_id: map-tier-3-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: ced759782a5da8c71c81571bc717cdbb
+  name_en: Map (Tier 6)
+  name_cn: 地图 (阶级 6)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzNiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/0a0ad13351/MapNumbers6.png
+  details_id: map-tier-6-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null
+- item_uuid: e90681ecc7b562bd5a2fd1b797199587
+  name_en: Map (Tier 11)
+  name_cn: 地图 (阶级 11)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMTEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/497a6d15de/MapNumbers11.png
+  details_id: map-tier-11-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 1
+  item_type: null
+- item_uuid: 4eb4bddb733f7b3457303b269d82bb0b
+  name_en: Map (Tier 7)
+  name_cn: 地图 (阶级 7)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzNyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/c9eaf889bc/MapNumbers7.png
+  details_id: map-tier-7-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 2e29061fbbf2e186b5174b91c410f469
+  name_en: Map (Tier 8)
+  name_cn: 地图 (阶级 8)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzOCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/d0a8b07334/MapNumbers8.png
+  details_id: map-tier-8-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 44acace543e12184f15ff89efc8b5bb6
+  name_en: Map (Tier 2)
+  name_cn: 地图 (阶级 2)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzMiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/f7034052ac/MapNumbers2.png
+  details_id: map-tier-2-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 2
+  item_type: null
+- item_uuid: 9d75680dc19a178565be78f372399ff6
+  name_en: Map (Tier 4)
+  name_cn: 地图 (阶级 4)
+  item_type_en: Map
+  item_type_cn: 地图
+  category: item
+  base_type: null
+  variant: ', Gen-24'
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9NYXBOdW1iZXJzNCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/595a2fa3b8/MapNumbers4.png
+  details_id: map-tier-4-t0-gen-24
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 0
+  item_type: null

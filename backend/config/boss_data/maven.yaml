@@ -1,0 +1,134 @@
+# 贤主（The Maven）boss + 物品 + 掉率数据
+# 数据源：poedb / poe 怪物掉落页
+# 结构说明：
+#   - bosses: boss 列表（每条 = 一个具体难度的 boss）
+#   - items: 物品列表 + 各自掉落来源（drops 支持多路径）
+#   - drop_source: boss/world/map/craft
+#   - drop_rate: 掉率百分比（0 或省略 = 掉率未知）
+# 掉率归属分组（来自掉落页截图）：
+#   Items found（普通）= 贤主84，Uber（终极）= 贤主85，Both = 84/85 共有
+meta:
+  league: "Allflame"
+
+bosses:
+  - name: "贤主 84"
+    name_en: "The Maven 84"
+    zone: "贤者的试炼场"
+  - name: "贤主 85"
+    name_en: "The Maven 85"
+    zone: "贤者的试炼场"
+
+items:
+  # ===== 贤主 85 独有（Uber 终极掉落）=====
+  - name_en: "Viridi's Veil"
+    name_cn: "维里迪的面纱"
+    item_type_en: "UniqueAccessory"
+    item_type_cn: "传奇饰品"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.52
+
+  - name_en: "Impossible Escape"
+    name_cn: "无所遁形"
+    item_type_en: "UniqueJewel"
+    item_type_cn: "传奇珠宝"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.33
+
+  - name_en: "Grace of the Goddess"
+    name_cn: "女神的恩典"
+    item_type_en: "UniqueWeapon"
+    item_type_cn: "传奇武器"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.13
+
+  - name_en: "Progenesis"
+    name_cn: "茁育助长"
+    item_type_en: "UniqueFlask"
+    item_type_cn: "传奇药剂"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.02
+
+  - name_en: "Awakened Empower Support"
+    name_cn: "觉醒赋予辅助"
+    item_type_en: "SkillGem"
+    item_type_cn: "技能宝石"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.000833
+
+  - name_en: "Awakened Enhance Support"
+    name_cn: "觉醒增强辅助"
+    item_type_en: "SkillGem"
+    item_type_cn: "技能宝石"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.000833
+
+  - name_en: "Awakened Enlighten Support"
+    name_cn: "觉醒启迪辅助"
+    item_type_en: "SkillGem"
+    item_type_cn: "技能宝石"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.000833
+
+  - name_en: "Shiny Reliquary Key"
+    name_cn: "闪亮遗物钥匙"
+    item_type_en: "Fragment"
+    item_type_cn: "碎片"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.015
+
+  - name_en: "Curio of Potential"
+    name_cn: "潜能奇珍"
+    item_type_en: "Fragment"
+    item_type_cn: "碎片"
+    drops:
+      - boss: "贤主 85"
+        drop_rate: 0.05
+
+  # ===== 贤主 84·85 共有（Both）=====
+  - name_en: "Eclipse Support"
+    name_cn: "日蚀辅助"
+    item_type_en: "SkillGem"
+    item_type_cn: "技能宝石"
+    drops:
+      - boss: "贤主 84"
+        drop_rate: 0.05
+      - boss: "贤主 85"
+        drop_rate: 0.05
+
+  - name_en: "Invert the Rules Support"
+    name_cn: "逆转规则辅助"
+    item_type_en: "SkillGem"
+    item_type_cn: "技能宝石"
+    drops:
+      - boss: "贤主 84"
+        drop_rate: 0.05
+      - boss: "贤主 85"
+        drop_rate: 0.05
+
+  - name_en: "Orb of Conflict"
+    name_cn: "冲突石"
+    item_type_en: "Currency"
+    item_type_cn: "通货"
+    drops:
+      - boss: "贤主 84"
+        drop_rate: 0.35
+      - boss: "贤主 85"
+        drop_rate: 0.35
+
+  - name_en: "Reality Fragment"
+    name_cn: "现实碎片"
+    item_type_en: "Fragment"
+    item_type_cn: "碎片"
+    drops:
+      - boss: "贤主 84"
+        drop_rate: 0.0
+      - boss: "贤主 85"
+        drop_rate: 0.0

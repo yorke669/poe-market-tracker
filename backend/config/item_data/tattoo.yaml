@@ -1,0 +1,537 @@
+meta:
+  league: Allflame
+  item_type: Tattoo
+  source: poe.ninja
+  generated_at: '2026-08-13T09:38:49Z'
+  total_items: 53
+items:
+- item_uuid: e3f2e257123f15c4a13e8b9c3eef1e96
+  name_en: Journey Tattoo Of The Mind
+  name_cn: 意志的旅途文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: journey-tattoo-of-the-mind
+- item_uuid: 0132cbaa864477a13da7ed75497721a3
+  name_en: Journey Tattoo Of The Soul
+  name_cn: 灵魂的旅途文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: journey-tattoo-of-the-soul
+- item_uuid: aebb84a8e4662bcfb5a88903253b38a1
+  name_en: Tattoo Of The Arohongui Warmonger
+  name_cn: 亚欧红古好战者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-arohongui-warmonger
+- item_uuid: 91c47e74f60a4baf2a27e6173bf2c303
+  name_en: Tattoo Of The Arohongui Warrior
+  name_cn: 亚欧红古战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-arohongui-warrior
+- item_uuid: c0bdd43c91cec9feb9c9596ce591d0b4
+  name_en: Tattoo Of The Hinekora Deathwarden
+  name_cn: 辛格拉死亡守卫的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-hinekora-deathwarden
+- item_uuid: a4559b41e71e57b0bcd90253137af907
+  name_en: Tattoo Of The Hinekora Storyteller
+  name_cn: 辛格拉说书人的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-hinekora-storyteller
+- item_uuid: d7da40e0f2cf48dd064f1e2171ad3e2b
+  name_en: Tattoo Of The Hinekora Warmonger
+  name_cn: 辛格拉好战者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-hinekora-warmonger
+- item_uuid: 3b28078859364639ffa642db6c7d0d19
+  name_en: Tattoo Of The Kitava Heart Eater
+  name_cn: 奇塔弗吞心者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-kitava-heart-eater
+- item_uuid: c9087d4e8f8169d7a20dbc8474154f58
+  name_en: Tattoo Of The Kitava Rebel
+  name_cn: 奇塔弗义军的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-kitava-rebel
+- item_uuid: 1133c76691476325b6df1f15ed3ed38a
+  name_en: Tattoo Of The Kitava Warrior
+  name_cn: 奇塔弗战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-kitava-warrior
+- item_uuid: b2d76fb12442d0edee16ca62e53d6d23
+  name_en: Tattoo Of The Ngamahu Shaman
+  name_cn: 努葛玛呼萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ngamahu-shaman
+- item_uuid: db02452cde485e1f8334e2e65620d42a
+  name_en: Tattoo Of The Ngamahu Warmonger
+  name_cn: 努葛玛呼好战者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ngamahu-warmonger
+- item_uuid: be270a341712e6e321ab110319273f5f
+  name_en: Tattoo Of The Ngamahu Warrior
+  name_cn: 努葛玛呼战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ngamahu-warrior
+- item_uuid: 85a613297a4469aeeddd182b5effa88d
+  name_en: Tattoo Of The Ramako Archer
+  name_cn: 雷默科弓手的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ramako-archer
+- item_uuid: 2761e18f28636b38503465569f47aa8f
+  name_en: Tattoo Of The Ramako Fleetfoot
+  name_cn: 雷默科捷足者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ramako-fleetfoot
+- item_uuid: eaa4b8205f703344097694f8ebf6c610
+  name_en: Tattoo Of The Ramako Scout
+  name_cn: 雷默科斥候的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ramako-scout
+- item_uuid: b8f80519026c898eebb6b200c5a37392
+  name_en: Tattoo Of The Ramako Sniper
+  name_cn: 雷默科狙击手的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ramako-sniper
+- item_uuid: fdbd262b7b7a027ef0c61cca82992aae
+  name_en: Tattoo Of The Rongokurai Brute
+  name_cn: 隆戈库莱野蛮人的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-rongokurai-brute
+- item_uuid: 8b8e6a5899e0f187960af941500e11cf
+  name_en: Tattoo Of The Rongokurai Goliath
+  name_cn: 隆戈库莱巨人的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-rongokurai-goliath
+- item_uuid: 092ec207a0407b5e7bc314ed9300ede0
+  name_en: Tattoo Of The Rongokurai Guard
+  name_cn: 隆戈库莱守卫的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-rongokurai-guard
+- item_uuid: 9505258eec269425dec909b64d4da8ff
+  name_en: Tattoo Of The Rongokurai Turtle
+  name_cn: 隆戈库莱巨龟的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-rongokurai-turtle
+- item_uuid: 993807ae754a7ae9c78aae34314c86d8
+  name_en: Tattoo Of The Rongokurai Warrior
+  name_cn: 隆戈库莱战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-rongokurai-warrior
+- item_uuid: 33acd0a3e2e2ce824d41f5acda38e9df
+  name_en: Tattoo Of The Tasalio Bladedancer
+  name_cn: 塔萨里奥剑舞者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tasalio-bladedancer
+- item_uuid: 77adf5e11d210f27e8a0c72bfa05a2e2
+  name_en: Tattoo Of The Tasalio Scout
+  name_cn: 塔萨里奥斥候的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tasalio-scout
+- item_uuid: cef4187043bb604de77e8e7667862ad9
+  name_en: Tattoo Of The Tasalio Tideshifter
+  name_cn: 塔萨里奥潮汐变换者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tasalio-tideshifter
+- item_uuid: 0f13d20eb32a007127dcd5ab24dd450d
+  name_en: Tattoo Of The Tasalio Warrior
+  name_cn: 塔萨里奥战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tasalio-warrior
+- item_uuid: cbeed71e663338eafcf6c3855d022d88
+  name_en: Tattoo Of The Tawhoa Herbalist
+  name_cn: 塔赫亚草药师的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tawhoa-herbalist
+- item_uuid: a7f8cf7c9a03e09a4f82c03235e2c5cc
+  name_en: Tattoo Of The Tawhoa Scout
+  name_cn: 塔赫亚斥候的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tawhoa-scout
+- item_uuid: ff74f0d7e1918861d70708221e1de2a1
+  name_en: Tattoo Of The Tawhoa Shaman
+  name_cn: 塔赫亚萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tawhoa-shaman
+- item_uuid: 12034aba0cbc933d8f067f801c8edb91
+  name_en: Tattoo Of The Tukohama Shaman
+  name_cn: 图克哈玛萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tukohama-shaman
+- item_uuid: 98859de8afcca80d80d80a683478b271
+  name_en: Tattoo Of The Tukohama Warrior
+  name_cn: 图克哈玛战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tukohama-warrior
+- item_uuid: 5e8c483e71be2a3b48a6f0348891f6cc
+  name_en: Tattoo Of The Valako Scout
+  name_cn: 瓦拉克斥候的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-valako-scout
+- item_uuid: 0230715acfb424baa63dff5eff78b8aa
+  name_en: Tattoo Of The Valako Shaman
+  name_cn: 瓦拉克萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-valako-shaman
+- item_uuid: 2a521d351d4b0ce21efe86e342a77a19
+  name_en: Tattoo Of The Valako Shieldbearer
+  name_cn: 瓦拉克盾卫的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-valako-shieldbearer
+- item_uuid: 430c9d4ba6bbe4dc40c5bedc49f47ddc
+  name_en: Tattoo Of The Valako Stormrider
+  name_cn: 瓦拉克驭雷者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-valako-stormrider
+- item_uuid: db8e77ed333db03c3e3cdf00d6d13443
+  name_en: Tattoo Of The Valako Warrior
+  name_cn: 瓦拉克战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-valako-warrior
+- item_uuid: d3eca91633b9ba08f657e572218081f4
+  name_en: Journey Tattoo Of The Body
+  name_cn: 身躯的旅途文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: journey-tattoo-of-the-body
+- item_uuid: 926e4fb864ce765f06475e36eb2df641
+  name_en: Tattoo Of The Arohongui Moonwarden
+  name_cn: 亚欧红古月之守卫的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-arohongui-moonwarden
+- item_uuid: 5c460ec36caa8becf191063e3d16d163
+  name_en: Tattoo Of The Arohongui Scout
+  name_cn: 亚欧红古斥候的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-arohongui-scout
+- item_uuid: 2d1161feb82e031ca0dd9a9fb02a3d6f
+  name_en: Tattoo Of The Arohongui Shaman
+  name_cn: 亚欧红古萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-arohongui-shaman
+- item_uuid: af981190470641f7a61e7f53afc7075f
+  name_en: Tattoo Of The Hinekora Shaman
+  name_cn: 辛格拉萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-hinekora-shaman
+- item_uuid: ced91f6c82bd08e6d8baf4cbf680c202
+  name_en: Tattoo Of The Hinekora Warrior
+  name_cn: 辛格拉战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-hinekora-warrior
+- item_uuid: cfc6345469fda6d9f83f7cdbc874c6de
+  name_en: Tattoo Of The Kitava Blood Drinker
+  name_cn: 奇塔弗汲血者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-kitava-blood-drinker
+- item_uuid: 0a1fb968cdfbded816d811cbe8674b8a
+  name_en: Tattoo Of The Kitava Shaman
+  name_cn: 奇塔弗萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-kitava-shaman
+- item_uuid: b38b18cd314fb3a00e17bbbee9eb63b5
+  name_en: Tattoo Of The Ngamahu Firewalker
+  name_cn: 努葛玛呼烈焰行者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ngamahu-firewalker
+- item_uuid: 42842e0ba16760c7cf7ea4f131263963
+  name_en: Tattoo Of The Ngamahu Woodcarver
+  name_cn: 努葛玛呼木匠的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ngamahu-woodcarver
+- item_uuid: 66e102bc5532277cfe0006a03ff72165
+  name_en: Tattoo Of The Ramako Shaman
+  name_cn: 雷默科萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-ramako-shaman
+- item_uuid: 815ef6b3114b223550377d3b17cd88b6
+  name_en: Tattoo Of The Tasalio Shaman
+  name_cn: 塔萨里奥萨满的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tasalio-shaman
+- item_uuid: 28492f8eb9ced7ab32d4b05be9a78a6c
+  name_en: Tattoo Of The Tawhoa Naturalist
+  name_cn: 塔赫亚自然术士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tawhoa-naturalist
+- item_uuid: 97bdde549dea2bb87eed1352ef95d09e
+  name_en: Tattoo Of The Tawhoa Warrior
+  name_cn: 塔赫亚战士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tawhoa-warrior
+- item_uuid: e77be266be3008a2f210d7d389808db6
+  name_en: Tattoo Of The Tukohama Brawler
+  name_cn: 图克哈玛斗士的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tukohama-brawler
+- item_uuid: 1433e88e477e6a0e69bf8534dd30bcd0
+  name_en: Tattoo Of The Tukohama Warcaller
+  name_cn: 图克哈玛战争司号的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tukohama-warcaller
+- item_uuid: 654be4547bfe1894263f6ed79dbe23ea
+  name_en: Tattoo Of The Tukohama Warmonger
+  name_cn: 图克哈玛好战者的文身
+  item_type_en: Tattoo
+  item_type_cn: 纹身
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: tattoo-of-the-tukohama-warmonger

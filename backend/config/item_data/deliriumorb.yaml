@@ -1,0 +1,127 @@
+meta:
+  league: Allflame
+  item_type: DeliriumOrb
+  source: poe.ninja
+  generated_at: '2026-08-13T09:38:59Z'
+  total_items: 12
+items:
+- item_uuid: e6c7d2e0755feb16b4f99427aa665233
+  name_en: Cartographers Delirium Orb
+  name_cn: ''
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: cartographers-delirium-orb
+- item_uuid: a6d405d5e36f20a50959eb35979df23a
+  name_en: Armoursmiths Delirium Orb
+  name_cn: ''
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: armoursmiths-delirium-orb
+- item_uuid: ee8a21cac81780944cb86eaee348e40d
+  name_en: Blacksmiths Delirium Orb
+  name_cn: ''
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: blacksmiths-delirium-orb
+- item_uuid: 240cd2b8f3ae2c95470c4bb16bce56ce
+  name_en: Blighted Delirium Orb
+  name_cn: 枯萎的雾魇宝珠
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: blighted-delirium-orb
+- item_uuid: a3e87af43bd4458603e8d81f37375641
+  name_en: Fine Delirium Orb
+  name_cn: 良好的雾魇宝珠
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: fine-delirium-orb
+- item_uuid: fa9912fdb0dd288889cdf4e2810d2371
+  name_en: Fragmented Delirium Orb
+  name_cn: 破碎的雾魇宝珠
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: fragmented-delirium-orb
+- item_uuid: bde16b9d02d9d9274c8007cf6800517f
+  name_en: Jewellers Delirium Orb
+  name_cn: ''
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: jewellers-delirium-orb
+- item_uuid: 27fb7ddaf660eb4c7123909a3bf01fd3
+  name_en: Singular Delirium Orb
+  name_cn: 单独的雾魇宝珠
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: singular-delirium-orb
+- item_uuid: 6ed9362d9c533a90d25c7f9e362eac4e
+  name_en: Thaumaturges Delirium Orb
+  name_cn: ''
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: thaumaturges-delirium-orb
+- item_uuid: 275b674e4c37a74bd25cba6b518f24de
+  name_en: Whispering Delirium Orb
+  name_cn: 低语的雾魇宝珠
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: whispering-delirium-orb
+- item_uuid: 4de996de9ab33fc4557d536d148f054a
+  name_en: Diviners Delirium Orb
+  name_cn: ''
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: diviners-delirium-orb
+- item_uuid: 1600808f770d7737319d947edb87a835
+  name_en: Skittering Delirium Orb
+  name_cn: 迷踪的雾魇宝珠
+  item_type_en: DeliriumOrb
+  item_type_cn: 谵妄球
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: skittering-delirium-orb

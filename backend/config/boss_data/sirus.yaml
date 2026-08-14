@@ -1,0 +1,222 @@
+# 西鲁斯 (Sirus) 掉落物品
+# 数据源: 游戏知识
+# 掉率: 需从 poewiki 或游戏数据补充
+meta:
+  boss: "Sirus"
+  boss_cn: "西鲁斯"
+  zone: "西鲁斯的领域"
+  difficulty: "普通"
+  category: "Sirus"
+
+bosses:
+  - name: "西鲁斯"
+    name_en: "Sirus"
+    zone: "西鲁斯的领域"
+    difficulty: "普通"
+
+items:
+  # 专属暗金
+  - name_en: "Crystallised Omniscience"
+    name_cn: "结晶全知"
+    base_type: "Hubris Circlet"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Hand of Fated"
+    name_cn: "命运之手"
+    base_type: "Unset Ring"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakener's Orb"
+    name_cn: "觉醒石"
+    base_type: "Currency"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  # 觉醒宝石（Awakened Gems）
+  - name_en: "Awakened Ancestral Call Support"
+    name_cn: "觉醒先祖召唤辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Arrow Support"
+    name_cn: "觉醒箭矢辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Blasphemy Support"
+    name_cn: "觉醒诅咒光环辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Burning Damage Support"
+    name_cn: "觉醒燃烧伤害辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Cast On Critical Strike Support"
+    name_cn: "觉醒暴击时施放辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Cold Penetration Support"
+    name_cn: "觉醒冰冷穿透辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Elemental Damage with Attacks Support"
+    name_cn: "觉醒攻击元素伤害辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Fire Penetration Support"
+    name_cn: "觉醒火焰穿透辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Generals' Cry Support"
+    name_cn: "觉醒将军之吼辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Greater Multiple Projectiles Support"
+    name_cn: "觉醒高阶多重投射辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Hextouch Support"
+    name_cn: "觉醒诅咒光环辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Lightning Penetration Support"
+    name_cn: "觉醒闪电穿透辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Melee Physical Damage Support"
+    name_cn: "觉醒近战物理伤害辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Melee Splash Support"
+    name_cn: "觉醒近战范围辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Minion Damage Support"
+    name_cn: "觉醒召唤生物伤害辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Multistrike Support"
+    name_cn: "觉醒多重打击辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened New Skill Support"
+    name_cn: "觉醒新技能辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Physical Projectile Damage Support"
+    name_cn: "觉醒物理投射物伤害辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Precision Support"
+    name_cn: "觉醒精准辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Punishment Support"
+    name_cn: "觉醒惩罚辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Spell Cascade Support"
+    name_cn: "觉醒法术回响辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Swift Affliction Support"
+    name_cn: "觉醒极速腐化辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Unbound Illness Support"
+    name_cn: "觉醒无绑疾病辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Awakened Vicious Projectiles Support"
+    name_cn: "觉醒恶毒投射辅助"
+    base_type: "Skill Gem"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  # 其他掉落
+  - name_en: "Awakening Fragment"
+    name_cn: "觉醒碎片"
+    base_type: "Fragment"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null
+
+  - name_en: "Cortex"
+    name_cn: "大脑"
+    base_type: "Map"
+    drops:
+      - boss: "西鲁斯"
+        drop_rate: null

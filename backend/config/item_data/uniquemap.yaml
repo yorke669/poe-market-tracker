@@ -1,0 +1,423 @@
+meta:
+  league: Allflame
+  item_type: UniqueMap
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:50Z'
+  total_items: 26
+items:
+- item_uuid: e48ae608095a10aab32be90eb40f5861
+  name_en: Doryani's Machinarium
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Eb3J5YW5pcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/ba4df2e497/Doryanis.png
+  details_id: doryanis-machinarium-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 3b13a623d08ade1a7e6eba141d716a0d
+  name_en: Replica Cortex
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TeW50aGVzaXNCb3NzR3VhcmRpYW5NYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/bbd69e73c8/SynthesisBossGuardianMap.png
+  details_id: replica-cortex-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 701ae3e6c75d1e666b6ab255f6fade83
+  name_en: Cortex
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 14)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TeW50aGVzaXNCb3NzR3VhcmRpYW5NYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/bbd69e73c8/SynthesisBossGuardianMap.png
+  details_id: cortex-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: cc5060990eebd5b410126540a1599c4e
+  name_en: Replica Poorjoy's Asylum
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Qb29yam95c0FzeWx1bSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/87575db134/PoorjoysAsylum.png
+  details_id: replica-poorjoys-asylum-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: fda8566e68fe88addf8a60e13426a249
+  name_en: The Vinktar Square
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9UaGVWaW5rdGFyU3F1YXJlIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/95b91cc554/TheVinktarSquare.png
+  details_id: the-vinktar-square-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: cd824f25b33b341f727edf485eda1d8d
+  name_en: The Coward's Trial
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VbmRlYWRTaWVnZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/b2817756b4/UndeadSiege.png
+  details_id: the-cowards-trial-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: c3122b8bc369f0387af149ee95487ca4
+  name_en: The Putrid Cloister
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9QdXRyaWRDbG9pc3RlciIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/51f3f79997/PutridCloister.png
+  details_id: the-putrid-cloister-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 5b4a404b108b567693d5433e4907abb3
+  name_en: Vaults of Atziri
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 13)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VbmlxdWVNYXAxIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/d042ce3df2/UniqueMap1.png
+  details_id: vaults-of-atziri-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: e67361f1e57da33b8a37691e738fc263
+  name_en: The Twilight Temple
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 14)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9DZWxlc3RpYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/f5166d981e/Celestial.png
+  details_id: the-twilight-temple-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 01c695ecebec3b71aaaf00761f6693c2
+  name_en: Replica Pillars of Arun
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9QaWxsYXJzT2ZWYXN0aXJpIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/70c5f7ccce/PillarsOfVastiri.png
+  details_id: replica-pillars-of-arun-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: ca24c2dd61efc7431c50962e2b95a81f
+  name_en: Altered Distant Memory
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TeW50aGVzaXNDb2xkR3VhcmRpYW5NYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/605ef3f51c/SynthesisColdGuardianMap.png
+  details_id: altered-distant-memory-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: d8e26aa52bc453fb2ffe3e5e7aa9151d
+  name_en: Twisted Distant Memory
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TeW50aGVzaXNMaWdodG5pbmdHdWFyZGlhbk1hcCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/6c70284cc4/SynthesisLightningGuardianMap.png
+  details_id: twisted-distant-memory-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: c6ce90e5236f1169f62d00c5f37d2832
+  name_en: Poorjoy's Asylum
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Qb29yam95c0FzeWx1bSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/87575db134/PoorjoysAsylum.png
+  details_id: poorjoys-asylum-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: d1a5f9b60743ca6c9066e5cdbbaec4ee
+  name_en: Rewritten Distant Memory
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TeW50aGVzaXNHb2xlbUd1YXJkaWFuTWFwIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/f31a999e79/SynthesisGolemGuardianMap.png
+  details_id: rewritten-distant-memory-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: e4c02ccc7fc57d634abff00e03b57c74
+  name_en: Death and Taxes
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9EZWF0aGFuZFRheGVzIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/2d20eafe4c/DeathandTaxes.png
+  details_id: death-and-taxes-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 70902fccd9158958db61403ea63ccfcb
+  name_en: Acton's Nightmare
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9tdXNpY2JveCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/2eb6b89311/musicbox.png
+  details_id: actons-nightmare-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 7fc79a7ecc8ba7035559ebedfbe228a4
+  name_en: Hall of Grandmasters
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9IYWxsT2ZHcmFuZG1hc3RlcnMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/84d3aa60be/HallOfGrandmasters.png
+  details_id: hall-of-grandmasters-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 84229e9262b8fc89271af3de5e2a556a
+  name_en: Augmented Distant Memory
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9TeW50aGVzaXNGaXJlR3VhcmRpYW5NYXAiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/543f8db0de/SynthesisFireGuardianMap.png
+  details_id: augmented-distant-memory-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: aad05b810aa4cbf3aaad1d748c3644de
+  name_en: Maelström of Chaos
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 15)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9NYWVsc3Ryb21vZkNoYW9zIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/5f59e895c9/MaelstromofChaos.png
+  details_id: maelstrom-of-chaos-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: a9ddae579ab21fbc1945e940ca348fb7
+  name_en: Pillars of Arun
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9QaWxsYXJzT2ZWYXN0aXJpIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/70c5f7ccce/PillarsOfVastiri.png
+  details_id: pillars-of-arun-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: fc2819023c691ef9fdf6ce8ec8142171
+  name_en: Oba's Cursed Trove
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9vYmEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/78a07b14c6/oba.png
+  details_id: obas-cursed-trove-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 6fe0f31d4a1e32be76818e6b039e6a83
+  name_en: Caer Blaidd, Wolfpack's Den
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 14)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9Xb2xmTWFwIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsIm1uIjoyNCwibXQiOjB9XQ/294b8c909d/WolfMap.png
+  details_id: caer-blaidd-wolfpacks-den-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 88dd4474e5246eb72ec39ee0026a2237
+  name_en: Mao Kun
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9GYWlyZ3JhdmVzTWFwMDEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/e4060f2188/FairgravesMap01.png
+  details_id: mao-kun-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 4f5b2bc9706af05b66b1b9a19b377d71
+  name_en: Olmec's Sanctum
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9vbG1lYyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowfV0/061791da75/olmec.png
+  details_id: olmecs-sanctum-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 5db58da179a0de33eaae5871b3a338b1
+  name_en: Hallowed Ground
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 11)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9IYWxsb3dlZEdyb3VuZCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjMsIm10IjowfV0/837daecaea/HallowedGround.png
+  details_id: hallowed-ground-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: f8b5f53dfbbf5e9a933d0eee9840ccab
+  name_en: Whakawairua Tuahu
+  name_cn: ''
+  item_type_en: UniqueMap
+  item_type_cn: 暗金地图
+  category: item
+  base_type: Map (Tier 16)
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9VbmlxdWVNYXBFeWUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwibW4iOjI0LCJtdCI6MH1d/4c106d0ed6/UniqueMapEye.png
+  details_id: whakawairua-tuahu-t0
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null

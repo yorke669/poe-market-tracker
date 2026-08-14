@@ -1,0 +1,247 @@
+# 异界者系列 (Eldritch) 掉落物品
+# 包含: 吞噬天地者、灼热祭祀者、无尽饥饿者、黑星
+# 数据源: 游戏知识
+# 掉率: 需从 poewiki 或游戏数据补充
+meta:
+  category: "Eldritch"
+  bosses:
+    - "Eater of Worlds"
+    - "Searing Exarch"
+    - "The Infinite Hunger"
+    - "The Black Star"
+
+bosses:
+  - name: "吞噬天地者"
+    name_en: "Eater of Worlds"
+    zone: "吞噬天地者的领域"
+    difficulty: "普通"
+  - name: "终极吞噬天地者"
+    name_en: "Uber Eater of Worlds"
+    zone: "吞噬天地者的领域"
+    difficulty: "Uber"
+  - name: "灼热祭祀者"
+    name_en: "Searing Exarch"
+    zone: "灼热祭祀者的领域"
+    difficulty: "普通"
+  - name: "终极灼热祭祀者"
+    name_en: "Uber Searing Exarch"
+    zone: "灼热祭祀者的领域"
+    difficulty: "Uber"
+  - name: "无尽饥饿者"
+    name_en: "The Infinite Hunger"
+    zone: "无尽饥饿者的领域"
+    difficulty: "普通"
+  - name: "黑星"
+    name_en: "The Black Star"
+    zone: "黑星的领域"
+    difficulty: "普通"
+
+items:
+  # 吞噬天地者专属
+  - name_en: "Eater of Worlds Boss"
+    name_cn: "吞噬天地者"
+    base_type: "Map Fragment"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Crystallised Lifeforce"
+    name_cn: "结晶生命力"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Eldritch Orb of Annulment"
+    name_cn: "异界抹杀石"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Eldritch Chaos Orb"
+    name_cn: "异界混沌石"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Lesser Eldritch Ember"
+    name_cn: "小型异界余烬"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Greater Eldritch Ember"
+    name_cn: "大型异界余烬"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Grand Eldritch Ember"
+    name_cn: "卓越异界余烬"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Lesser Eldritch Ichor"
+    name_cn: "小型异界灵液"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Greater Eldritch Ichor"
+    name_cn: "大型异界灵液"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  - name_en: "Grand Eldritch Ichor"
+    name_cn: "卓越异界灵液"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+
+  # 灼热祭祀者专属
+  - name_en: "Searing Exarch Boss"
+    name_cn: "灼热祭祀者"
+    base_type: "Map Fragment"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Crystallised Lifeforce"
+    name_cn: "结晶生命力"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Eldritch Orb of Annulment"
+    name_cn: "异界抹杀石"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Eldritch Chaos Orb"
+    name_cn: "异界混沌石"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Lesser Eldritch Ember"
+    name_cn: "小型异界余烬"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Greater Eldritch Ember"
+    name_cn: "大型异界余烬"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Grand Eldritch Ember"
+    name_cn: "卓越异界余烬"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Lesser Eldritch Ichor"
+    name_cn: "小型异界灵液"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Greater Eldritch Ichor"
+    name_cn: "大型异界灵液"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Grand Eldritch Ichor"
+    name_cn: "卓越异界灵液"
+    base_type: "Currency"
+    drops:
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  # 无尽饥饿者专属
+  - name_en: "Infinite Hunger Boss"
+    name_cn: "无尽饥饿者"
+    base_type: "Map Fragment"
+    drops:
+      - boss: "无尽饥饿者"
+        drop_rate: null
+
+  - name_en: "Crystallised Lifeforce"
+    name_cn: "结晶生命力"
+    base_type: "Currency"
+    drops:
+      - boss: "无尽饥饿者"
+        drop_rate: null
+
+  # 黑星专属
+  - name_en: "Black Star Boss"
+    name_cn: "黑星"
+    base_type: "Map Fragment"
+    drops:
+      - boss: "黑星"
+        drop_rate: null
+
+  - name_en: "Crystallised Lifeforce"
+    name_cn: "结晶生命力"
+    base_type: "Currency"
+    drops:
+      - boss: "黑星"
+        drop_rate: null
+
+  # 通用异界通货
+  - name_en: "Orb of Conflict"
+    name_cn: "冲突石"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Tainted Chromatic Orb"
+    name_cn: "污秽染色石"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Tainted Armourer's Scrap"
+    name_cn: "污秽护甲碎片"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+      - boss: "灼热祭祀者"
+        drop_rate: null
+
+  - name_en: "Tainted Catalyst"
+    name_cn: "污秽催化剂"
+    base_type: "Currency"
+    drops:
+      - boss: "吞噬天地者"
+        drop_rate: null
+      - boss: "灼热祭祀者"
+        drop_rate: null

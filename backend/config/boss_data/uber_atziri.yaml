@@ -1,0 +1,95 @@
+# 终极阿兹里 (Uber Atziri) 掉落物品
+# 数据源: 游戏知识
+# 掉率: 需从 poewiki 或游戏数据补充
+meta:
+  boss: "Uber Atziri"
+  boss_cn: "终极阿兹里"
+  zone: "终极阿兹里竞技场"
+  difficulty: "Uber"
+  category: "Uber Atziri"
+
+bosses:
+  - name: "终极阿兹里"
+    name_en: "Uber Atziri"
+    zone: "终极阿兹里竞技场"
+    difficulty: "Uber"
+
+items:
+  # 专属暗金（与普通阿兹里共享池）
+  - name_en: "Atziri's Acuity"
+    name_cn: "阿兹里的卓越"
+    base_type: "Vaal Gauntlets"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Disfavour"
+    name_cn: "阿兹里的不悦"
+    base_type: "Vaal Axe"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Promise"
+    name_cn: "阿兹里的承诺"
+    base_type: "Amethyst Flask"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Rule"
+    name_cn: "阿兹里的统治"
+    base_type: "Judgement Staff"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Splendour"
+    name_cn: "阿兹里的华服"
+    base_type: "Sacrificial Garb"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Atziri's Step"
+    name_cn: "阿兹里的步伐"
+    base_type: "Slink Boots"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  # Uber 专属
+  - name_en: "Mortal Grief"
+    name_cn: "凡人悲伤"
+    base_type: "Fragment"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Mortal Rage"
+    name_cn: "凡人愤怒"
+    base_type: "Fragment"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Mortal Ignorance"
+    name_cn: "凡人无知"
+    base_type: "Fragment"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Mortal Hope"
+    name_cn: "凡人希望"
+    base_type: "Fragment"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null
+
+  - name_en: "Unrelenting Timeless Karui Emblem"
+    name_cn: "不屈的永恒卡鲁伊徽章"
+    base_type: "Emblem"
+    drops:
+      - boss: "终极阿兹里"
+        drop_rate: null

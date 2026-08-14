@@ -1,0 +1,707 @@
+meta:
+  league: Allflame
+  item_type: Currency
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:08Z'
+  total_items: 70
+items:
+- item_uuid: ec48ffe5706520eb1bd87e22617d42e2
+  name_en: Mirror of Kalandra
+  name_cn: 卡兰德的魔镜
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lEdXBsaWNhdGUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/7111e35254/CurrencyDuplicate.png
+  details_id: mirror-of-kalandra
+- item_uuid: d12d5244f47c123414f1195b11f3b42e
+  name_en: Hinekora's Lock
+  name_cn: 辛格拉的发辫
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGluZWtvcmFzTG9jayIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/9fe8aa2704/HinekorasLock.png
+  details_id: hinekoras-lock
+- item_uuid: add0bcbb89122898eeb3f289a806f517
+  name_en: Broken Mirror of Kalandra
+  name_cn: ''
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVlcHdhdGVyL0Jyb2tlbk1pcnJvcm9mS2FsYW5kcmEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e6b944c65c/BrokenMirrorofKalandra.png
+  details_id: broken-mirror-of-kalandra
+- item_uuid: 39eb63ef728f7a411b42689ea0776599
+  name_en: Orb of Dominance
+  name_cn: 统御宝珠
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvTWF2ZW5PcmIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8396ed7d8d/MavenOrb.png
+  details_id: orb-of-dominance
+- item_uuid: 9e44d32606ac92f10e82c8ea2e292ab3
+  name_en: Awakener's Orb
+  name_cn: 觉醒者之石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVHJhbnNmZXJPcmIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6db384ea6e/TransferOrb.png
+  details_id: awakeners-orb
+- item_uuid: d3525b0161cd9ccbfc30b82e1f689177
+  name_en: Fracturing Orb
+  name_cn: 破溃宝珠
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRnJhY3R1cmluZ09yYkNvbWJpbmVkIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/bb12c8fdcc/FracturingOrbCombined.png
+  details_id: fracturing-orb
+- item_uuid: 665992459f6cfef5f0a0aee888d5b81a
+  name_en: Tailoring Orb
+  name_cn: 裁剪石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGl2aW5lRW5jaGFudFdlYXBvbkN1cnJlbmN5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c5f4a79b45/DivineEnchantWeaponCurrency.png
+  details_id: tailoring-orb
+- item_uuid: 80f454b36624f156614dec8c8cba2101
+  name_en: Divine Orb
+  name_cn: 神圣石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lNb2RWYWx1ZXMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/e1a54ff97d/CurrencyModValues.png
+  details_id: divine-orb
+- item_uuid: e21b899a8dae5c5e3ab1acc2bbaacf7a
+  name_en: Tempering Orb
+  name_cn: 回火石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGl2aW5lRW5jaGFudEJvZHlBcm1vdXJDdXJyZW5jeSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/41418e201d/DivineEnchantBodyArmourCurrency.png
+  details_id: tempering-orb
+- item_uuid: 6630755c9fbae9cbd6ae074bc756b75c
+  name_en: Reflecting Mist
+  name_cn: 倒映薄雾
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVmbGVjdGl2ZU1pc3QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/c04e507406/ReflectiveMist.png
+  details_id: reflecting-mist
+- item_uuid: 50d02078aa78d45df82137cdd71f720a
+  name_en: Orb of Conflict
+  name_cn: 冲突石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29uZmxpY3RPcmJSYW5rMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/e1919976c3/ConflictOrbRank1.png
+  details_id: orb-of-conflict
+- item_uuid: b718f1544b7696173d257f4cce09872f
+  name_en: Exceptional Eldritch Ember
+  name_cn: 卓越古灵余烬
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbms0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/920113641f/CleansingFireOrbRank4.png
+  details_id: exceptional-eldritch-ember
+- item_uuid: cc3caf20439a6d0042297dcfe02b38e6
+  name_en: Orb of Remembrance
+  name_cn: 铭记石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/955fc75eee/ZanaPinnacleOrb1.png
+  details_id: orb-of-remembrance
+- item_uuid: dccaab09504264567d20354dcf66074a
+  name_en: Veiled Chaos Orb
+  name_cn: 加密混沌石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVmVpbGVkQ2hhb3NPcmIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/fe00a81cbc/VeiledChaosOrb.png
+  details_id: veiled-chaos-orb
+- item_uuid: 20f27c897c9f51d042db241a72c8f8b7
+  name_en: Sacred Orb
+  name_cn: 崇神石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2FjcmVkT3JiIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f5a07465c5/SacredOrb.png
+  details_id: sacred-orb
+- item_uuid: bed59c06955649ded527b1749e424de6
+  name_en: Eldritch Orb of Annulment
+  name_cn: 古灵剥离石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hBbm51bG1lbnRPcmIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/cd03411d81/EldritchAnnulmentOrb.png
+  details_id: eldritch-orb-of-annulment
+- item_uuid: 41eb4641ad87f68c520268382eeac763
+  name_en: Orb of Intention
+  name_cn: 意念石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2VjcmV0c29mdGhlQXRsYXMvWmFuYVBpbm5hY2xlT3JiMyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0ccbd52cd2/ZanaPinnacleOrb3.png
+  details_id: orb-of-intention
+- item_uuid: 1a2578f530a9cd4a813e628d4f74f997
+  name_en: Eldritch Chaos Orb
+  name_cn: 古灵混沌石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRWxkcml0Y2hDaGFvc09yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/afdc1d40be/EldritchChaosOrb.png
+  details_id: eldritch-chaos-orb
+- item_uuid: cef5f3b24324588ae88c940895bbdb56
+  name_en: Prismatic Catalyst
+  name_cn: 棱光催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1ByaXNtYXRpY0NhdGFseXN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/5e51d41a0e/PrismaticCatalyst.png
+  details_id: prismatic-catalyst
+- item_uuid: 084cb91c5193e1aa10760cdebe6fd542
+  name_en: Ritual Vessel
+  name_cn: 驱灵法器
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUml0dWFsL0VmZmlneSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/445939b722/Effigy.png
+  details_id: ritual-vessel
+- item_uuid: 4a6760e3a391f4b022d2062e2f0bd14c
+  name_en: Ancient Orb
+  name_cn: 远古石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5jaWVudE9yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/08feb97abf/AncientOrb.png
+  details_id: ancient-orb
+- item_uuid: b40dc8e6aeaf3e330ffe681f4069ffb7
+  name_en: Tainted Catalyst
+  name_cn: 污秽催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RhaW50ZWRDYXRhbHlzdCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/c096cd4f25/TaintedCatalyst.png
+  details_id: tainted-catalyst
+- item_uuid: 7365f06717f828c1dbf256a84986dd51
+  name_en: Unstable Catalyst
+  name_cn: 不稳定的催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NyaXRpY2FsTW9kaWZpZXJDYXRhbHlzdCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/18e5522c0e/CriticalModifierCatalyst.png
+  details_id: unstable-catalyst
+- item_uuid: befdcca186f42e04328518bb44eb97bc
+  name_en: Grand Eldritch Ember
+  name_cn: 上级古灵余烬
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmszIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/65093ad252/CleansingFireOrbRank3.png
+  details_id: grand-eldritch-ember
+- item_uuid: 40994ecdf69a9e5d6aab01176f8ab8cc
+  name_en: Orb of Annulment
+  name_cn: 剥离石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQW5udWxsT3JiIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/88cfdbe1e5/AnnullOrb.png
+  details_id: orb-of-annulment
+- item_uuid: f54c5e31df1ed5e51cbba6039a66ff28
+  name_en: Chromatic Orb
+  name_cn: 幻色石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRDb2xvdXJzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/136314c10a/CurrencyRerollSocketColours.png
+  details_id: chromatic-orb
+- item_uuid: 965be17b4fdcc95170a7b0e2cac8eb89
+  name_en: Turbulent Catalyst
+  name_cn: 猛烈催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/fc41fe8950/TurbulentCatalyst.png
+  details_id: turbulent-catalyst
+- item_uuid: 808b52e55207b83095e31a789bafa7b4
+  name_en: Imbued Catalyst
+  name_cn: 灌注催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ltYnVlZENhdGFseXN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/9053293cf6/ImbuedCatalyst.png
+  details_id: imbued-catalyst
+- item_uuid: 5cfd99a8e794b342a3c6a1a9687de8ad
+  name_en: Abrasive Catalyst
+  name_cn: 研磨催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0FicmFzaXZlQ2F0YWx5c3QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/c4e7f7f379/AbrasiveCatalyst.png
+  details_id: abrasive-catalyst
+- item_uuid: dc8515d27e17b031de4aae33e6c07546
+  name_en: Tempering Catalyst
+  name_cn: 回火催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1RlbXBlcmluZ0NhdGFseXN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7b6277022e/TemperingCatalyst.png
+  details_id: tempering-catalyst
+- item_uuid: 6b9b3b79c656ab89b4fe328235a79b0b
+  name_en: Fertile Catalyst
+  name_cn: 丰沃催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ZlcnRpbGVDYXRhbHlzdCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/4b4ca5d929/FertileCatalyst.png
+  details_id: fertile-catalyst
+- item_uuid: 5ce0f56672412d34fef681a4addc447b
+  name_en: Accelerating Catalyst
+  name_cn: 加速催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1NwZWVkTW9kaWZpZXJDYXRhbHlzdCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/592075333a/SpeedModifierCatalyst.png
+  details_id: accelerating-catalyst
+- item_uuid: 684520900fed1302e1ed0f73de76282b
+  name_en: Scrying Orb
+  name_cn: ''
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvU2NyeWluZ09yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/045d452175/ScryingOrb.png
+  details_id: scrying-orb
+- item_uuid: 36cc0b92b0ed27e634c8e22d8c3eca85
+  name_en: Dead Man's Sulphur
+  name_cn: ''
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVlcHdhdGVyL0RlZXB3YXRlckNvcmFsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/68d5e24818/DeepwaterCoral.png
+  details_id: dead-mans-sulphur
+- item_uuid: 5a9dfdefcb3fd8cc5ae77809ad28e96a
+  name_en: Exalted Orb
+  name_cn: 崇高石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/b102771c23/CurrencyAddModToRare.png
+  details_id: exalted-orb
+- item_uuid: 8b0a3818df17933f25498f5225f1518d
+  name_en: Gemcutter's Prism
+  name_cn: 宝石匠的棱镜
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lHZW1RdWFsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1be1273b91/CurrencyGemQuality.png
+  details_id: gemcutters-prism
+- item_uuid: 3085639ebd5ec79be1c20521179b6c81
+  name_en: Intrinsic Catalyst
+  name_cn: 内在催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0ludHJpbnNpY0NhdGFseXN0IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/107ffb799e/IntrinsicCatalyst.png
+  details_id: intrinsic-catalyst
+- item_uuid: ad166499de95637ee7b0f12c69a4fd5f
+  name_en: Noxious Catalyst
+  name_cn: 有害催化剂
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0NoYW9zUGh5c2ljYWxDYXRhbHlzdCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/bbdf8917e4/ChaosPhysicalCatalyst.png
+  details_id: noxious-catalyst
+- item_uuid: da9b4c4080908a0f2af59c6ea0134f22
+  name_en: Tainted Armourer's Scrap
+  name_cn: 污秽护甲片
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUFybW91cmVyc1NjcmFwIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/05e0065a80/HellscapeArmourersScrap.png
+  details_id: tainted-armourers-scrap
+- item_uuid: e285054ac1edd8bf5b00a8908997aa7b
+  name_en: Grand Eldritch Ichor
+  name_cn: 上级古灵溶液
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazMiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/80772bd510/TangleOrbRank3.png
+  details_id: grand-eldritch-ichor
+- item_uuid: 6fee381eeb52733c42b97d64798ace58
+  name_en: Tainted Chromatic Orb
+  name_cn: 污秽幻色石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVsbHNjYXBlL0hlbGxzY2FwZUNocm9tYXRpY09yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/c0a50953c2/HellscapeChromaticOrb.png
+  details_id: tainted-chromatic-orb
+- item_uuid: 0ba0774a0f66671a46a3923e009bea10
+  name_en: Enkindling Orb
+  name_cn: 启明石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza1BsYXRlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c03aace282/FlaskPlate.png
+  details_id: enkindling-orb
+- item_uuid: d721fc9d9306ffe536d435691a00afef
+  name_en: Stacked Deck
+  name_cn: 未知的命运卡
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/962aa0e620/Deck.png
+  details_id: stacked-deck
+- item_uuid: 73224b8266a0fa03c47333c1d0c881ed
+  name_en: Glassblower's Bauble
+  name_cn: 玻璃弹珠
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lGbGFza1F1YWxpdHkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8a36dffe11/CurrencyFlaskQuality.png
+  details_id: glassblowers-bauble
+- item_uuid: 7860ae6bc37d47d301bb8dbe5c6f0713
+  name_en: Vaal Orb
+  name_cn: 瓦尔宝珠
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lWYWFsIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/304f775089/CurrencyVaal.png
+  details_id: vaal-orb
+- item_uuid: 4d4deb5476b1aa5161d2599691638701
+  name_en: Orb of Regret
+  name_cn: 后悔石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQYXNzaXZlU2tpbGxSZWZ1bmQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6b8ab3ff07/CurrencyPassiveSkillRefund.png
+  details_id: orb-of-regret
+- item_uuid: a71c586fa3806c8111b12de9fdc73960
+  name_en: Orb of Scouring
+  name_cn: 重铸石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lDb252ZXJ0VG9Ob3JtYWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/6953e90545/CurrencyConvertToNormal.png
+  details_id: orb-of-scouring
+- item_uuid: 57144e6192ccbd809cd3c6a6c12be9d4
+  name_en: Blessed Orb
+  name_cn: 祝福石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJbXBsaWNpdE1vZCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/c3cbf3e5ab/CurrencyImplicitMod.png
+  details_id: blessed-orb
+- item_uuid: f5427eaa78c387548cd9e1e136cd7e4f
+  name_en: Orb of Transmutation
+  name_cn: 蜕变石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9NYWdpYyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/130762c82d/CurrencyUpgradeToMagic.png
+  details_id: orb-of-transmutation
+- item_uuid: d268d0322b1bf0ac82ddbd23d75fa1df
+  name_en: Scroll of Wisdom
+  name_cn: 知识卷轴
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lJZGVudGlmaWNhdGlvbiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/3a1e615322/CurrencyIdentification.png
+  details_id: scroll-of-wisdom
+- item_uuid: 255a30e2cb121d29a1a760e46cc3d81e
+  name_en: Orb of Binding
+  name_cn: 高阶点金石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQmluZGluZ09yYiIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/66ef64410c/BindingOrb.png
+  details_id: orb-of-binding
+- item_uuid: 1c631d065f241a63c37c616ab310103a
+  name_en: Orb of Unmaking
+  name_cn: 粉碎石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUmVncmV0T3JiIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/a2ebb4b5a3/RegretOrb.png
+  details_id: orb-of-unmaking
+- item_uuid: bcf79cbf37c0cb48c31a7d361ef08044
+  name_en: Instilling Orb
+  name_cn: 灌顶石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbi9GbGFza0luamVjdG9yIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/08e3793591/FlaskInjector.png
+  details_id: instilling-orb
+- item_uuid: d59f7f5c00ac3c20f24600c2eef626b4
+  name_en: Greater Eldritch Ember
+  name_cn: 高级古灵余烬
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/33fd210c40/CleansingFireOrbRank2.png
+  details_id: greater-eldritch-ember
+- item_uuid: 60f5c13632df4e468b6569f1c9673c13
+  name_en: Lesser Eldritch Ichor
+  name_cn: 次级古灵溶液
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazEiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/3135dab202/TangleOrbRank1.png
+  details_id: lesser-eldritch-ichor
+- item_uuid: 180811ee4bd9b0a94155db3ce719261d
+  name_en: Greater Eldritch Ichor
+  name_cn: 高级古灵溶液
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvVGFuZ2xlT3JiUmFuazIiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/37b581d6b1/TangleOrbRank2.png
+  details_id: greater-eldritch-ichor
+- item_uuid: 837dd5501fd81ec34074bae8694470df
+  name_en: Regal Orb
+  name_cn: 富豪石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlTWFnaWNUb1JhcmUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/898378b439/CurrencyUpgradeMagicToRare.png
+  details_id: regal-orb
+- item_uuid: 56255cbe5ef9db95ce52945ee3f8c42e
+  name_en: Lesser Eldritch Ember
+  name_cn: 次级古灵余烬
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2xlYW5zaW5nRmlyZU9yYlJhbmsxIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/62c98f8357/CleansingFireOrbRank1.png
+  details_id: lesser-eldritch-ember
+- item_uuid: 9f4ee33cb0a7df0a45e93f3ee4260bee
+  name_en: Orb of Alteration
+  name_cn: 改造石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxNYWdpYyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/28212545fd/CurrencyRerollMagic.png
+  details_id: orb-of-alteration
+- item_uuid: a74e386535ae29a3d5222b92299899e0
+  name_en: Orb of Alchemy
+  name_cn: 点金石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlVG9SYXJlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f0dc27cd7c/CurrencyUpgradeToRare.png
+  details_id: orb-of-alchemy
+- item_uuid: c7dcd05ea35d57e6f1bd23fe249bb0be
+  name_en: Armourer's Scrap
+  name_cn: 护甲片
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBcm1vdXJRdWFsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0b964e9b9e/CurrencyArmourQuality.png
+  details_id: armourers-scrap
+- item_uuid: b1119c3834d1beb9c76c72a627c01b78
+  name_en: Orb of Fusing
+  name_cn: 链结石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXRMaW5rcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/f38529edfc/CurrencyRerollSocketLinks.png
+  details_id: orb-of-fusing
+- item_uuid: 89eaf68d5eae6ee85cf57080eec30a40
+  name_en: Orb of Augmentation
+  name_cn: 增幅石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb01hZ2ljIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/1a6cb2ad17/CurrencyAddModToMagic.png
+  details_id: orb-of-augmentation
+- item_uuid: 3ef524cc4d14e4f88170f796ac18933c
+  name_en: Orb of Chance
+  name_cn: 机会石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lVcGdyYWRlUmFuZG9tbHkiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/eaeece27be/CurrencyUpgradeRandomly.png
+  details_id: orb-of-chance
+- item_uuid: 1eb21724e6758b07bf4bbdcdbd44c387
+  name_en: Blacksmith's Whetstone
+  name_cn: 磨刀石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lXZWFwb25RdWFsaXR5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/c874e03eb7/CurrencyWeaponQuality.png
+  details_id: blacksmiths-whetstone
+- item_uuid: 2201f3d62a93e6c0bb93bd60cb1f17c9
+  name_en: Jeweller's Orb
+  name_cn: 工匠石
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lSZXJvbGxTb2NrZXROdW1iZXJzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/685633cb14/CurrencyRerollSocketNumbers.png
+  details_id: jewellers-orb
+- item_uuid: ab9d7ff4cf3f32822e5fe995c1f52a0e
+  name_en: Vivid Crystallised Lifeforce
+  name_cn: 活性紫晶命能
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9WaXZpZExpZmVmb3JjZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/9e3d712362/VividLifeforce.png
+  details_id: vivid-crystallised-lifeforce
+- item_uuid: 353c94eea3accdc5b70214513129aff9
+  name_en: Portal Scroll
+  name_cn: 传送卷轴
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQb3J0YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/a55c72f398/CurrencyPortal.png
+  details_id: portal-scroll
+- item_uuid: f64474a23833bf25d9c14bd0b4c90436
+  name_en: Primal Crystallised Lifeforce
+  name_cn: 原始紫晶命能
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9QcmltYWxMaWZlZm9yY2UiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/d5d53c61c3/PrimalLifeforce.png
+  details_id: primal-crystallised-lifeforce
+- item_uuid: 4005d744ded2aca970c70bb51ae216ab
+  name_en: Wild Crystallised Lifeforce
+  name_cn: 狂野紫晶命能
+  item_type_en: Currency
+  item_type_cn: 通货
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGFydmVzdC9XaWxkTGlmZWZvcmNlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/facb3683d5/WildLifeforce.png
+  details_id: wild-crystallised-lifeforce

@@ -1,0 +1,199 @@
+meta:
+  league: Allflame
+  item_type: UniqueRelic
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:30Z'
+  total_items: 12
+items:
+- item_uuid: 9de69732de9f470be5d60708789f577c
+  name_en: The Original Scripture
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Papyrus Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlNHgxIiwidyI6NCwiaCI6MSwic2NhbGUiOjF9XQ/e6e8bfb6e4/RelicUnique4x1.png
+  details_id: the-original-scripture-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 5f3b90cea7f4d0f8018de5ffd94ff6a7
+  name_en: The Gilded Chalice
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Processional Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMXgzIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/7a0ff8a041/RelicUnique1x3.png
+  details_id: the-gilded-chalice-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 4a99966b7e67e7aa5da772e6ecf0191a
+  name_en: The Hour of Divinity
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Censer Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMXgyIiwidyI6MSwiaCI6Miwic2NhbGUiOjF9XQ/f39ebcc337/RelicUnique1x2.png
+  details_id: the-hour-of-divinity-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 39d1831ddee6553c7623c6364a6399b8
+  name_en: The First Crest
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Coffer Relic
+  variant: Relics
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMngyIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/15bd9eec94/RelicUnique2x2.png
+  details_id: the-first-crest-relics-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: c6ebfe781a0f894c005f97398e2252d5
+  name_en: The Second Sacrament
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Candlestick Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMXg0IiwidyI6MSwiaCI6NCwic2NhbGUiOjF9XQ/adaa7ec07c/RelicUnique1x4.png
+  details_id: the-second-sacrament-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 6b2e32b36877a34e5536db47fa487698
+  name_en: The Blood of Innocence
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Censer Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL0NvcmVSZWxpY1VuaXF1ZTF4MiIsInciOjEsImgiOjIsInNjYWxlIjoxfV0/a9230e3b96/CoreRelicUnique1x2.png
+  details_id: the-blood-of-innocence-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: ec4b3cb3a8601e8c4cea3827bc6cd6a0
+  name_en: The Chains of Castigation
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Processional Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL0NvcmVSZWxpY1VuaXF1ZTF4MyIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/0640b266e6/CoreRelicUnique1x3.png
+  details_id: the-chains-of-castigation-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 626763691bdca4b78e1d4ebc9fdc1ed2
+  name_en: The First Crest
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Coffer Relic
+  variant: Tainted Currency
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMngyIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/15bd9eec94/RelicUnique2x2.png
+  details_id: the-first-crest-tainted-currency-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 5f4d0c955adbf030f182d388a9ba179b
+  name_en: The Power and the Promise
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Tome Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL0NvcmVSZWxpY1VuaXF1ZTN4MSIsInciOjMsImgiOjEsInNjYWxlIjoxfV0/b7de2a9095/CoreRelicUnique3x1.png
+  details_id: the-power-and-the-promise-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 48552296666ee640fb16011f86377167
+  name_en: The Broken Censer
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Tome Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlM3gxIiwidyI6MywiaCI6MSwic2NhbGUiOjF9XQ/97c059a9f1/RelicUnique3x1.png
+  details_id: the-broken-censer-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: be96ce4460fdae05af1a7fead80bdf97
+  name_en: The First Crest
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Coffer Relic
+  variant: Experience
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMngyIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/15bd9eec94/RelicUnique2x2.png
+  details_id: the-first-crest-experience-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null
+- item_uuid: 8aec3147d2d1428886e786ef29e54a24
+  name_en: The Night Lamp
+  name_cn: ''
+  item_type_en: UniqueRelic
+  item_type_cn: 暗金遗物
+  category: item
+  base_type: Urn Relic
+  variant: null
+  icon_url: https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmVsaWNzL1JlbGljVW5pcXVlMngxIiwidyI6MiwiaCI6MSwic2NhbGUiOjF9XQ/2a6a7e317d/RelicUnique2x1.png
+  details_id: the-night-lamp-relic
+  level_required: null
+  gem_level: null
+  gem_quality: null
+  corrupted: null
+  item_class: 3
+  item_type: null

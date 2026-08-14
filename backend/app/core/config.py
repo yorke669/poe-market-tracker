@@ -48,7 +48,7 @@ class AppConfig(BaseModel):
 class ScraperConfig(BaseModel):
     update_interval: int = 30
     default_server: str = "en"
-    default_league: str = "allflame"
+    default_league: str = "Allflame"
     mock_enabled: bool = False
 
 
@@ -59,7 +59,7 @@ class LoggingConfig(BaseModel):
 
 
 class PoeNinjaConfig(BaseModel):
-    base_url: str = "https://poe.ninja/api/data"
+    base_url: str = "https://poe.ninja/poe1/api/economy"
     timeout_seconds: int = 15
     retry_times: int = 2
 

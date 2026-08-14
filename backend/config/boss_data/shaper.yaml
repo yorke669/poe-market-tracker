@@ -1,0 +1,102 @@
+# 塑界者 (The Shaper) 掉落物品
+# 数据源: poedb.tw
+# 掉率: 需从 poewiki 或游戏数据补充
+meta:
+  boss: "The Shaper"
+  boss_cn: "塑界者"
+  zone: "塑界之核"
+  difficulty: "普通"
+  category: "Shaper"
+
+bosses:
+  - name: "塑界者"
+    name_en: "The Shaper"
+    zone: "塑界之核"
+    difficulty: "普通"
+
+items:
+  # 专属暗金
+  - name_en: "Dying Sun"
+    name_cn: "垂死之日"
+    base_type: "Ruby Flask"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Echoes of Creation"
+    name_cn: "创造回响"
+    base_type: "Royal Burgonet"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Entropic Devastation"
+    name_cn: "熵之毁灭"
+    base_type: "Assassin's Mitts"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Shaper's Touch"
+    name_cn: "塑界之触"
+    base_type: "Crusader Gloves"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Starforge"
+    name_cn: "星铸"
+    base_type: "Infernal Sword"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Sublime Vision"
+    name_cn: "崇高愿景"
+    base_type: "Prismatic Jewel"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "The Tides of Time"
+    name_cn: "时间之潮"
+    base_type: "Vanguard Belt"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "The Unblinking Eye"
+    name_cn: "不眨之眼"
+    base_type: "Harlequin Mask"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Voidwalker"
+    name_cn: "虚空行者"
+    base_type: "Murder Boots"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  # 其他掉落
+  - name_en: "Fragment of Knowledge"
+    name_cn: "知识碎片"
+    base_type: "Fragment"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Fragment of Shape"
+    name_cn: "形态碎片"
+    base_type: "Fragment"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null
+
+  - name_en: "Orb of Dominance"
+    name_cn: "统御石"
+    base_type: "Currency"
+    drops:
+      - boss: "塑界者"
+        drop_rate: null

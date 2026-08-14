@@ -22,8 +22,8 @@ class StrategyDao:
         return list(session.scalars(select(Strategy).order_by(Strategy.id)))
 
     @staticmethod
-    def get_by_id(session: Session, strategy_id: int) -> Strategy | None:
-        return session.get(Strategy, strategy_id)
+    def get_by_uuid(session: Session, strategy_uuid: str) -> Strategy | None:
+        return session.scalar(select(Strategy).where(Strategy.strategy_uuid == strategy_uuid))
 
     @staticmethod
     def add(session: Session, strategy: Strategy) -> Strategy:
@@ -36,17 +36,17 @@ class StrategyItemDao:
     """策略物品表 DAO。"""
 
     @staticmethod
-    def list_by_strategy(session: Session, strategy_id: int) -> list[StrategyItem]:
+    def list_by_strategy(session: Session, strategy_uuid: str) -> list[StrategyItem]:
         return list(
             session.scalars(
-                select(StrategyItem).where(StrategyItem.strategy_id == strategy_id)
+                select(StrategyItem).where(StrategyItem.strategy_uuid == strategy_uuid)
             )
         )
 
     @staticmethod
-    def delete_by_strategy(session: Session, strategy_id: int) -> None:
+    def delete_by_strategy(session: Session, strategy_uuid: str) -> None:
         session.execute(
-            delete(StrategyItem).where(StrategyItem.strategy_id == strategy_id)
+            delete(StrategyItem).where(StrategyItem.strategy_uuid == strategy_uuid)
         )
 
     @staticmethod

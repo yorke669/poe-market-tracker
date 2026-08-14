@@ -1,0 +1,47 @@
+meta:
+  league: Allflame
+  item_type: Resonator
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:04Z'
+  total_items: 4
+items:
+- item_uuid: 293f05e95ed141ab1131ee923cc5f30c
+  name_en: Potent Chaotic Resonator
+  name_cn: 强能混乱共振器
+  item_type_en: Resonator
+  item_type_cn: 共振器
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: potent-chaotic-resonator
+- item_uuid: 295724f6a43dcbc823ae1d190505c032
+  name_en: Powerful Chaotic Resonator
+  name_cn: 巨能混乱共振器
+  item_type_en: Resonator
+  item_type_cn: 共振器
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: powerful-chaotic-resonator
+- item_uuid: c30e811ee65e2ab290f9f07444bbadc2
+  name_en: Prime Chaotic Resonator
+  name_cn: 威能混乱共振器
+  item_type_en: Resonator
+  item_type_cn: 共振器
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: prime-chaotic-resonator
+- item_uuid: cbce6723d98d04e8740fa7d0bdd2b28a
+  name_en: Primitive Chaotic Resonator
+  name_cn: 原始混乱共振器
+  item_type_en: Resonator
+  item_type_cn: 共振器
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: primitive-chaotic-resonator

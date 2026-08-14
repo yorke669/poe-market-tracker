@@ -1,0 +1,127 @@
+meta:
+  league: Allflame
+  item_type: Omen
+  source: poe.ninja
+  generated_at: '2026-08-13T09:38:50Z'
+  total_items: 12
+items:
+- item_uuid: 3c35c9888b74e6b55322a63a55dfb893
+  name_en: Omen Of Adrenaline
+  name_cn: 肾上腺素预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-adrenaline
+- item_uuid: 4245a5b90a644a2d1cfcc75e4dbbeb32
+  name_en: Omen Of Amelioration
+  name_cn: 改善之预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-amelioration
+- item_uuid: 99aa9d341710c58a75013ee0a75aa776
+  name_en: Omen Of Brilliance
+  name_cn: 才华预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-brilliance
+- item_uuid: 40c993faf03ff0b8ab8e02ff606de8b6
+  name_en: Omen Of Connections
+  name_cn: 连接预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-connections
+- item_uuid: 7e96135d3afd277d3d0f6881afea7c32
+  name_en: Omen Of Deaths Door
+  name_cn: ''
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-deaths-door
+- item_uuid: eb9084b6322a944d2958a49a5614734a
+  name_en: Omen Of Fortune
+  name_cn: 命运预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-fortune
+- item_uuid: 05fee89c1b8957258bdd96c958ad343f
+  name_en: Omen Of Refreshment
+  name_cn: 提神之预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-refreshment
+- item_uuid: c14c40957f985ec8c25bdb0e1fdd1017
+  name_en: Omen Of Return
+  name_cn: 返回之预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-return
+- item_uuid: 91d48b026edbe8058cdbd2a6debf49cb
+  name_en: Omen Of The Soul Devourer
+  name_cn: 嗜魂者之预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-the-soul-devourer
+- item_uuid: 34c24b008101665f412f6447b8ae344a
+  name_en: Omen Of Trichromatism
+  name_cn: ''
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-trichromatism
+- item_uuid: 0fbbf33f778a6d18ebd1c143cb4821cc
+  name_en: Omen Of Death Dancing
+  name_cn: ''
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-death-dancing
+- item_uuid: e65f75557ef29793c46c0dc3663f4e32
+  name_en: Omen Of The Jeweller
+  name_cn: 珠宝商预兆
+  item_type_en: Omen
+  item_type_cn: 预兆
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: omen-of-the-jeweller

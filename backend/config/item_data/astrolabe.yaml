@@ -1,0 +1,107 @@
+meta:
+  league: Allflame
+  item_type: Astrolabe
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:01Z'
+  total_items: 10
+items:
+- item_uuid: 3c7bee8c0062c2d385985a805439bfe9
+  name_en: Deceptive Astrolabe
+  name_cn: ''
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deceptive-astrolabe
+- item_uuid: c1e5bd222576793cabfa1b73d8d33e93
+  name_en: Fruiting Astrolabe
+  name_cn: 果实星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: fruiting-astrolabe
+- item_uuid: 21f31769077a23cd4c4523461304c164
+  name_en: Grasping Astrolabe
+  name_cn: 贪婪星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: grasping-astrolabe
+- item_uuid: 8e6aabdae54bb5d4a4d304d76bce963b
+  name_en: Lightless Astrolabe
+  name_cn: 暗光星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: lightless-astrolabe
+- item_uuid: ca441ea361d919dfdf73d7055ce62046
+  name_en: Timeless Astrolabe
+  name_cn: 永恒星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: timeless-astrolabe
+- item_uuid: fcf29061971d87ba52c813c713007329
+  name_en: Chaotic Astrolabe
+  name_cn: 混沌星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: chaotic-astrolabe
+- item_uuid: 2f87ad49153d0b0008b9d7e0c96b1fb6
+  name_en: Fungal Astrolabe
+  name_cn: 真菌星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: fungal-astrolabe
+- item_uuid: 428a791901afd12597aca83f0dcbe10e
+  name_en: Nameless Astrolabe
+  name_cn: 无名星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: nameless-astrolabe
+- item_uuid: 116285d1368d7d16ece27ce3e47bc7df
+  name_en: Runic Astrolabe
+  name_cn: 符文星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: runic-astrolabe
+- item_uuid: 2026b25804058623290075888e1c9c42
+  name_en: Templar Astrolabe
+  name_cn: 圣堂星盘
+  item_type_en: Astrolabe
+  item_type_cn: 星盘
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: templar-astrolabe

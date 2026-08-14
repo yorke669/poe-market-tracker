@@ -1,0 +1,123 @@
+# 终极尊师 (Uber Elder) 掉落物品
+# 数据源: poedb.tw / 游戏知识
+# 掉率: 需从 poewiki 或游戏数据补充
+meta:
+  boss: "Uber Elder"
+  boss_cn: "终极尊师"
+  zone: "终极尊师竞技场"
+  difficulty: "Uber"
+  category: "Uber Elder"
+
+bosses:
+  - name: "终极尊师"
+    name_en: "Uber Elder"
+    zone: "终极尊师竞技场"
+    difficulty: "Uber"
+
+items:
+  # 专属暗金（与普通尊师共享池，但掉率更高）
+  - name_en: "Blasphemer's Grasp"
+    name_cn: "亵渎之握"
+    base_type: "Assassin's Mitts"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Cyclopean Coil"
+    name_cn: "独眼巨人之索"
+    base_type: "Leather Belt"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Disintegrator"
+    name_cn: "裂地者"
+    base_type: "Maelström Staff"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Hopeshredder"
+    name_cn: "碎愿者"
+    base_type: "Ranger Bow"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Indigon"
+    name_cn: "异灵之足"
+    base_type: "Hubris Circlet"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Mark of the Elder"
+    name_cn: "长老之印"
+    base_type: "Steel Ring"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Mark of the Shaper"
+    name_cn: "塑界者之印"
+    base_type: "Opal Ring"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Nebuloch"
+    name_cn: "星裂"
+    base_type: "Nightmare Mace"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Shimmeron"
+    name_cn: "电流长杖"
+    base_type: "Tornado Wand"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "The Eternity Shroud"
+    name_cn: "永恒裹尸布"
+    base_type: "Blood Raiment"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Voidfletcher"
+    name_cn: "虚空箭袋"
+    base_type: "Ornate Quiver"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Watcher's Eye"
+    name_cn: "守望之眼"
+    base_type: "Prismatic Jewel"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  # Uber 专属
+  - name_en: "Orb of Dominance"
+    name_cn: "统御石"
+    base_type: "Currency"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Fragment of Knowledge"
+    name_cn: "知识碎片"
+    base_type: "Fragment"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null
+
+  - name_en: "Fragment of Shape"
+    name_cn: "形态碎片"
+    base_type: "Fragment"
+    drops:
+      - boss: "终极尊师"
+        drop_rate: null

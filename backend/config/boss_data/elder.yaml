@@ -1,0 +1,130 @@
+# 尊师 (The Elder) 掉落物品
+# 数据源: poedb.tw
+# 掉率: 需从 poewiki 或游戏数据补充
+meta:
+  boss: "The Elder"
+  boss_cn: "尊师"
+  zone: "尊师竞技场"
+  difficulty: "普通"
+  category: "Elder"
+
+bosses:
+  - name: "尊师"
+    name_en: "The Elder"
+    zone: "尊师竞技场"
+    difficulty: "普通"
+
+items:
+  # 专属暗金
+  - name_en: "Blasphemer's Grasp"
+    name_cn: "亵渎之握"
+    base_type: "Assassin's Mitts"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Cyclopean Coil"
+    name_cn: "独眼巨人之索"
+    base_type: "Leather Belt"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Disintegrator"
+    name_cn: "裂地者"
+    base_type: "Maelström Staff"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Hopeshredder"
+    name_cn: "碎愿者"
+    base_type: "Ranger Bow"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Indigon"
+    name_cn: "异灵之足"
+    base_type: "Hubris Circlet"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Mark of the Elder"
+    name_cn: "长老之印"
+    base_type: "Steel Ring"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Mark of the Shaper"
+    name_cn: "塑界者之印"
+    base_type: "Opal Ring"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Nebuloch"
+    name_cn: "星裂"
+    base_type: "Nightmare Mace"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Shimmeron"
+    name_cn: "电流长杖"
+    base_type: "Tornado Wand"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "The Eternity Shroud"
+    name_cn: "永恒裹尸布"
+    base_type: "Blood Raiment"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Voidfletcher"
+    name_cn: "虚空箭袋"
+    base_type: "Ornate Quiver"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Watcher's Eye"
+    name_cn: "守望之眼"
+    base_type: "Prismatic Jewel"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  # 其他掉落
+  - name_en: "Decayed Voidstone"
+    name_cn: "腐化虚空石"
+    base_type: "Map Fragment"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Fragment of Emptiness"
+    name_cn: "空虚碎片"
+    base_type: "Fragment"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Fragment of Terror"
+    name_cn: "恐惧碎片"
+    base_type: "Fragment"
+    drops:
+      - boss: "尊师"
+        drop_rate: null
+
+  - name_en: "Orb of Dominance"
+    name_cn: "统御石"
+    base_type: "Currency"
+    drops:
+      - boss: "尊师"
+        drop_rate: null

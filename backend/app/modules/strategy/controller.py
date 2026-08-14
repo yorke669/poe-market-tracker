@@ -4,7 +4,7 @@
 """
 from __future__ import annotations
 
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
 
 from app.core.database import get_db
@@ -15,17 +15,34 @@ from app.modules.strategy.dto import StrategyUpsertReq
 router = APIRouter()
 
 
+def _server_param(server: str) -> str:
+    """校验 server 参数：en/cn。"""
+    from app.core.exception import BusinessException
+    if server not in ("en", "cn"):
+        raise BusinessException(code=1, msg=f"不支持的 server: {server}")
+    return server
+
+
 @router.get("")
-def list_strategies(db: Session = Depends(get_db)):
+def list_strategies(
+    server: str = Query("en", description="en=国际服 / cn=国服"),
+    db: Session = Depends(get_db),
+):
     """获取策略列表。"""
-    data = StrategyBiz(db).list_strategies()
+    _server_param(server)
+    data = StrategyBiz(db).list_strategies(server)
     return ok(data)
 
 
-@router.get("/{name}")
-def get_strategy(name: str, db: Session = Depends(get_db)):
-    """获取策略详情（通过 name）。"""
-    data = StrategyBiz(db).get_strategy(name)
+@router.get("/{strategy_uuid}")
+def get_strategy(
+    strategy_uuid: str,
+    server: str = Query("en", description="en=国际服 / cn=国服"),
+    db: Session = Depends(get_db),
+):
+    """获取策略详情（通过 strategy_uuid），按 server 返回物品同步时间。"""
+    _server_param(server)
+    data = StrategyBiz(db).get_strategy(strategy_uuid, server)
     return ok(data)
 
 
@@ -36,18 +53,19 @@ def upsert_strategy(req: StrategyUpsertReq, db: Session = Depends(get_db)):
     return ok(data, msg="策略已保存")
 
 
-@router.put("/{name}")
-def update_strategy(name: str, req: StrategyUpsertReq, db: Session = Depends(get_db)):
-    """更新策略（要求 name 一致）。"""
-    if name != req.name:
-        from app.core.exception import BusinessException
-        raise BusinessException(code=1, msg="URL 中的 name 与请求体 name 不一致")
+@router.put("/{strategy_uuid}")
+def update_strategy(strategy_uuid: str, req: StrategyUpsertReq, db: Session = Depends(get_db)):
+    """更新策略（按 strategy_uuid，要求策略存在且 name 不变）。"""
+    from app.core.exception import BusinessException
+    existing = StrategyBiz(db).get_strategy(strategy_uuid, "en")
+    if existing.name != req.name:
+        raise BusinessException(code=1, msg="URL 中的 strategy_uuid 对应策略与请求体 name 不一致")
     data = StrategyBiz(db).upsert_strategy(req)
     return ok(data, msg="策略已更新")
 
 
-@router.delete("/{name}")
-def delete_strategy(name: str, db: Session = Depends(get_db)):
+@router.delete("/{strategy_uuid}")
+def delete_strategy(strategy_uuid: str, db: Session = Depends(get_db)):
     """删除策略。"""
-    StrategyBiz(db).delete_strategy(name)
+    StrategyBiz(db).delete_strategy(strategy_uuid)
     return ok(None, msg="策略已删除")

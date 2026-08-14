@@ -25,11 +25,12 @@ database:
 scraper:
   update_interval: 30
   default_server: "en"
-  default_league: "allflame"
-  # 无外网环境下用内置 mock 价格数据验证价格模块流程（生产应关闭）
-  mock_enabled: true
+  default_league: "Allflame"
+  # 生产走真实在线价格；仅无外网测试环境可用 APP_SCRAPER__MOCK_ENABLED=true 临时开启 mock
+  mock_enabled: false
 
 poe_ninja:
-  base_url: "https://poe.ninja/api/data"
+  # 新 API 基地址（2026 迁移后的 poe1 经济接口）
+  base_url: "https://poe.ninja/poe1/api/economy"
   timeout_seconds: 15
   retry_times: 2

@@ -1,0 +1,1017 @@
+meta:
+  league: Allflame
+  item_type: Essence
+  source: poe.ninja
+  generated_at: '2026-08-13T09:39:05Z'
+  total_items: 101
+items:
+- item_uuid: 161f15d8d00bf8910c9df07482fb6136
+  name_en: Deafening Essence Of Doubt
+  name_cn: 疑惑之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-doubt
+- item_uuid: 5b25f1febd92cba602c50c233ad95ac6
+  name_en: Deafening Essence Of Fear
+  name_cn: 恐惧之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-fear
+- item_uuid: 4805f090edff75741c28dd1d9741f272
+  name_en: Deafening Essence Of Greed
+  name_cn: 贪婪之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-greed
+- item_uuid: 817735e25a95bb69deb929e9b80ec074
+  name_en: Deafening Essence Of Loathing
+  name_cn: 厌恶之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-loathing
+- item_uuid: 35842550f700807085a55696cc0e82a7
+  name_en: Deafening Essence Of Misery
+  name_cn: 凄惨之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-misery
+- item_uuid: bbd7d7be4bf1640ae1364279f9f42423
+  name_en: Deafening Essence Of Rage
+  name_cn: 肆虐之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-rage
+- item_uuid: 3f46fbbdc700ffedad44a6e069752c59
+  name_en: Deafening Essence Of Sorrow
+  name_cn: 哀惜之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-sorrow
+- item_uuid: 4d2de19a1e3acd94935fa79e48a2fc70
+  name_en: Deafening Essence Of Torment
+  name_cn: 折磨之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-torment
+- item_uuid: be2b87a0decc75cd52471176591f88f0
+  name_en: Essence Of Delirium
+  name_cn: 谵妄精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-of-delirium
+- item_uuid: e9beaba063099fd307e9b3049726721f
+  name_en: Essence Of Horror
+  name_cn: 极恐精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-of-horror
+- item_uuid: 39e11e65aeae19f8c4f81cbf6c562d2a
+  name_en: Essence Of Hysteria
+  name_cn: 浮夸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-of-hysteria
+- item_uuid: 4d1004794c535b1ddceb57c7ef5a6e31
+  name_en: Essence Of Insanity
+  name_cn: 错乱精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: essence-of-insanity
+- item_uuid: 3779fe1a2b42f03ce1aaeb7ec27a8db7
+  name_en: Muttering Essence Of Greed
+  name_cn: 贪婪之呢喃精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: muttering-essence-of-greed
+- item_uuid: 3731b8fb1257d531ebac83ead1a7e0bf
+  name_en: Screaming Essence Of Contempt
+  name_cn: 轻视之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-contempt
+- item_uuid: fe0ab9b92f1b0396509c6484c7feb131
+  name_en: Screaming Essence Of Dread
+  name_cn: 忌惮之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-dread
+- item_uuid: 0cca6c01035003f038188b9a49673e04
+  name_en: Screaming Essence Of Envy
+  name_cn: 忌妒之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-envy
+- item_uuid: 339c95c7b7030c589eaf3d981165ed53
+  name_en: Screaming Essence Of Fear
+  name_cn: 恐惧之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-fear
+- item_uuid: ea844325f1900358f9d9ada546fb730f
+  name_en: Screaming Essence Of Hatred
+  name_cn: 憎恨之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-hatred
+- item_uuid: 9a4f7600039038faeea4f10be57b298f
+  name_en: Screaming Essence Of Loathing
+  name_cn: 厌恶之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-loathing
+- item_uuid: f2dee25671c9458ad785e1a3539b8d7f
+  name_en: Screaming Essence Of Misery
+  name_cn: 凄惨之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-misery
+- item_uuid: 1ae64fb5347f1417a09d9320cd17456d
+  name_en: Screaming Essence Of Rage
+  name_cn: 肆虐之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-rage
+- item_uuid: 2f81bf64f197df80d5eaf255f7aa2514
+  name_en: Screaming Essence Of Spite
+  name_cn: 刻毒之巨吼精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-spite
+- item_uuid: f99dd6c1b5fb923854ffc273fa873728
+  name_en: Screaming Essence Of Suffering
+  name_cn: 苦难之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-suffering
+- item_uuid: a7d91a144a84717c7f09160899415987
+  name_en: Screaming Essence Of Woe
+  name_cn: 悲痛之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-woe
+- item_uuid: 52d6afbd1654d6279e077d8d96febf33
+  name_en: Shrieking Essence Of Anger
+  name_cn: 愤怒之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-anger
+- item_uuid: a9e93c336d9b4db30104900971356c5d
+  name_en: Shrieking Essence Of Anguish
+  name_cn: 煎熬之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-anguish
+- item_uuid: 5dfdd6b8e3c5ce4ad72a9a23fe4e91fb
+  name_en: Shrieking Essence Of Contempt
+  name_cn: 轻视之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-contempt
+- item_uuid: 055c138b69134433fb089e466e514d1c
+  name_en: Shrieking Essence Of Doubt
+  name_cn: 疑惑之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-doubt
+- item_uuid: f4f27c0e75f14c91e5c91972e02ce023
+  name_en: Shrieking Essence Of Envy
+  name_cn: 忌妒之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-envy
+- item_uuid: f998ee3fc7787bbdf3791ef68150c413
+  name_en: Shrieking Essence Of Greed
+  name_cn: 贪婪之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-greed
+- item_uuid: d6502fb58c857937ffde46156d31558a
+  name_en: Shrieking Essence Of Hatred
+  name_cn: 憎恨之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-hatred
+- item_uuid: de2f227fd37201ca7dd985ce3115aabd
+  name_en: Shrieking Essence Of Loathing
+  name_cn: 厌恶之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-loathing
+- item_uuid: 672d1bc4dc0d74fe5006b22783209576
+  name_en: Shrieking Essence Of Rage
+  name_cn: 肆虐之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-rage
+- item_uuid: 11b14a6d582fedc2741033545224cb2b
+  name_en: Shrieking Essence Of Scorn
+  name_cn: 傲视之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-scorn
+- item_uuid: 077b9fec77a3ff7ef6d1c33a40a8062c
+  name_en: Shrieking Essence Of Spite
+  name_cn: 刻毒之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-spite
+- item_uuid: 74ea4492a2329546468aa459031f96b8
+  name_en: Shrieking Essence Of Torment
+  name_cn: 折磨之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-torment
+- item_uuid: 906e803be6126849b0b883467b09b06c
+  name_en: Shrieking Essence Of Wrath
+  name_cn: 雷霆之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-wrath
+- item_uuid: a0881367c4690dc6a84ed67f21a3f70d
+  name_en: Shrieking Essence Of Zeal
+  name_cn: 热情之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-zeal
+- item_uuid: 43210756d883a5807c298d563e1144ca
+  name_en: Wailing Essence Of Contempt
+  name_cn: 轻视之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-contempt
+- item_uuid: a1347fc411200f5a9ab6c106bac116a8
+  name_en: Wailing Essence Of Doubt
+  name_cn: 疑惑之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-doubt
+- item_uuid: afc48dd6f90e21171836717d6a273d30
+  name_en: Wailing Essence Of Fear
+  name_cn: 恐惧之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-fear
+- item_uuid: 9ba0d8c2d9a8ca2a14decb1017270a70
+  name_en: Wailing Essence Of Greed
+  name_cn: 贪婪之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-greed
+- item_uuid: 5c4e2629994b98ec9902a057795e2313
+  name_en: Wailing Essence Of Loathing
+  name_cn: 厌恶之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-loathing
+- item_uuid: 62e175734ce2f907c6c08361810436ae
+  name_en: Wailing Essence Of Sorrow
+  name_cn: 哀惜之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-sorrow
+- item_uuid: 1f9be46bceae117455bb17f78bdee1b2
+  name_en: Wailing Essence Of Spite
+  name_cn: 刻毒之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-spite
+- item_uuid: fd469ba8f0b664079731c528cfc88d09
+  name_en: Wailing Essence Of Suffering
+  name_cn: 苦难之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-suffering
+- item_uuid: 793616419454ddec5768b7426bbf1f14
+  name_en: Wailing Essence Of Torment
+  name_cn: 折磨之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-torment
+- item_uuid: 2b6cee908e95229206cd6d8c3a512a42
+  name_en: Wailing Essence Of Woe
+  name_cn: 悲痛之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-woe
+- item_uuid: bbcf664ce207a78e8133de2da7df411a
+  name_en: Wailing Essence Of Wrath
+  name_cn: 雷霆之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-wrath
+- item_uuid: b84704ba1793659fa8867b481ddc6891
+  name_en: Wailing Essence Of Zeal
+  name_cn: 热情之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-zeal
+- item_uuid: b9e9df10da5aff18e150cd3a66a64871
+  name_en: Weeping Essence Of Anger
+  name_cn: 愤怒之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-anger
+- item_uuid: f18721abe8fd6f31223893316ce6f0b3
+  name_en: Weeping Essence Of Contempt
+  name_cn: 轻视之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-contempt
+- item_uuid: 598bf1f6d3f8ea5541cf8f7cc885e31e
+  name_en: Weeping Essence Of Doubt
+  name_cn: 疑惑之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-doubt
+- item_uuid: 3bc8e4b85da010c9c6ef9c7ae6992b90
+  name_en: Weeping Essence Of Fear
+  name_cn: 恐惧之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-fear
+- item_uuid: 8805103097fd34e5cdbac0cbe1bfa5c0
+  name_en: Weeping Essence Of Hatred
+  name_cn: 憎恨之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-hatred
+- item_uuid: 18b44d21a33124f73c0b364ac8c53cd0
+  name_en: Weeping Essence Of Rage
+  name_cn: 肆虐之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-rage
+- item_uuid: 14371fa030e2b6c8cdfcaad5b204ff07
+  name_en: Weeping Essence Of Sorrow
+  name_cn: 哀惜之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-sorrow
+- item_uuid: 5eeaba02b75f63cbdcfdec605326d71d
+  name_en: Whispering Essence Of Hatred
+  name_cn: 憎恨之低语精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: whispering-essence-of-hatred
+- item_uuid: d8905eb2e96424a640f76ca086237b93
+  name_en: Whispering Essence Of Woe
+  name_cn: 悲痛之低语精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: whispering-essence-of-woe
+- item_uuid: 67de49c4d616f9004d626376a33ad67a
+  name_en: Deafening Essence Of Anger
+  name_cn: 愤怒之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-anger
+- item_uuid: a4cb9ed06a41f5cd16ca2c714ad3edc0
+  name_en: Deafening Essence Of Anguish
+  name_cn: 煎熬之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-anguish
+- item_uuid: 3f8569ea0b84afa7947e30f5947bcf08
+  name_en: Deafening Essence Of Contempt
+  name_cn: 轻视之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-contempt
+- item_uuid: 44339a1cd0e36882505d1094a6d17298
+  name_en: Deafening Essence Of Dread
+  name_cn: 忌惮之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-dread
+- item_uuid: bd58e624585549869559eacb1e303e4d
+  name_en: Deafening Essence Of Envy
+  name_cn: 忌妒之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-envy
+- item_uuid: 656975da2440e6c60dae62b4438544e7
+  name_en: Deafening Essence Of Hatred
+  name_cn: 憎恨之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-hatred
+- item_uuid: 906ea85cc1abb6bd555c43fab810a1cc
+  name_en: Deafening Essence Of Scorn
+  name_cn: 傲视之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-scorn
+- item_uuid: da0ade99013b362a3d537a03ef09d63d
+  name_en: Deafening Essence Of Spite
+  name_cn: 刻毒之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-spite
+- item_uuid: 4564a9a2a6ecbb12c07747425c947177
+  name_en: Deafening Essence Of Suffering
+  name_cn: 苦难之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-suffering
+- item_uuid: 6a07e3db8768a362958754b2e282d223
+  name_en: Deafening Essence Of Woe
+  name_cn: 悲痛之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-woe
+- item_uuid: 3346d7b5a2b3df2bd9243cc5aeac98c7
+  name_en: Deafening Essence Of Wrath
+  name_cn: 雷霆之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-wrath
+- item_uuid: 48904660b65edd53a04187dd025f58ed
+  name_en: Deafening Essence Of Zeal
+  name_cn: 热情之破空精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: deafening-essence-of-zeal
+- item_uuid: df80bcd341def2330245d8c77be85367
+  name_en: Muttering Essence Of Fear
+  name_cn: 恐惧之呢喃精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: muttering-essence-of-fear
+- item_uuid: 2727e92e373e0e7eb37785c7e704da2f
+  name_en: Muttering Essence Of Hatred
+  name_cn: 憎恨之呢喃精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: muttering-essence-of-hatred
+- item_uuid: 24afb60dfaed51d58e7976695e19fbcd
+  name_en: Muttering Essence Of Sorrow
+  name_cn: 哀惜之呢喃精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: muttering-essence-of-sorrow
+- item_uuid: c455e2f8029fe7011ee6c78fa577c746
+  name_en: Muttering Essence Of Woe
+  name_cn: 悲痛之呢喃精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: muttering-essence-of-woe
+- item_uuid: 4f65cbc3538ddaffca25b0c08b96e538
+  name_en: Screaming Essence Of Anger
+  name_cn: 愤怒之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-anger
+- item_uuid: 01ce4524f368bdf33db9fbb8f372802f
+  name_en: Screaming Essence Of Anguish
+  name_cn: 煎熬之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-anguish
+- item_uuid: 89c42c131764726c71ad2719937ca28b
+  name_en: Screaming Essence Of Doubt
+  name_cn: 疑惑之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-doubt
+- item_uuid: b9e4c68419b9c7e31d2fbf8f5e63f745
+  name_en: Screaming Essence Of Greed
+  name_cn: 贪婪之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-greed
+- item_uuid: 653e0177114005b19574471a810129ce
+  name_en: Screaming Essence Of Scorn
+  name_cn: 傲视之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-scorn
+- item_uuid: 28a27a9be5713e247d7d945675471057
+  name_en: Screaming Essence Of Sorrow
+  name_cn: 哀惜之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-sorrow
+- item_uuid: cc949b52fa7c3469bc4df3f4f0d893ff
+  name_en: Screaming Essence Of Torment
+  name_cn: 折磨之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-torment
+- item_uuid: 1cfb4abb383e744bb8041b2ca0a6aea0
+  name_en: Screaming Essence Of Wrath
+  name_cn: 雷霆之咆哮精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-wrath
+- item_uuid: 1c3c26c0cda15255e06c75ef0b073393
+  name_en: Screaming Essence Of Zeal
+  name_cn: 热情之巨吼精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: screaming-essence-of-zeal
+- item_uuid: 329156e907958147d0ccc174ac3d3609
+  name_en: Shrieking Essence Of Dread
+  name_cn: 忌惮之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-dread
+- item_uuid: 800c045ecd858466af98e529573362f6
+  name_en: Shrieking Essence Of Fear
+  name_cn: 恐惧之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-fear
+- item_uuid: e9b5d2e0fe9948e6b115f63af419f028
+  name_en: Shrieking Essence Of Misery
+  name_cn: 凄惨之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-misery
+- item_uuid: b4950811076d16e731fbb437f061f463
+  name_en: Shrieking Essence Of Sorrow
+  name_cn: 哀惜之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-sorrow
+- item_uuid: 9974e602e5f961d0e17c266a8d4f5b84
+  name_en: Shrieking Essence Of Suffering
+  name_cn: 苦难之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-suffering
+- item_uuid: 99806a63dd28f0c156cc38a00edaf873
+  name_en: Shrieking Essence Of Woe
+  name_cn: 悲痛之尖啸精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: shrieking-essence-of-woe
+- item_uuid: cbc576228fb245b65648ec5936960e89
+  name_en: Wailing Essence Of Anger
+  name_cn: 愤怒之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-anger
+- item_uuid: ce8d17b8d38a1cf5f1fe57102d87ff75
+  name_en: Wailing Essence Of Hatred
+  name_cn: 憎恨之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-hatred
+- item_uuid: b9db78cc8b4f0e0780ad782c96bc1715
+  name_en: Wailing Essence Of Rage
+  name_cn: 肆虐之哀嚎精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: wailing-essence-of-rage
+- item_uuid: f7982ba072e62a3169e887ad795a1e70
+  name_en: Weeping Essence Of Greed
+  name_cn: 贪婪之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-greed
+- item_uuid: e1d2568ac98adfb8e23f27480cac9d0c
+  name_en: Weeping Essence Of Torment
+  name_cn: 折磨之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-torment
+- item_uuid: eea21bd5ac692a758f66d49d4eaa2a5e
+  name_en: Weeping Essence Of Woe
+  name_cn: 悲痛之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-woe
+- item_uuid: 59acb71788593b5c831c594316b55d39
+  name_en: Weeping Essence Of Wrath
+  name_cn: 雷霆之啼泣精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: weeping-essence-of-wrath
+- item_uuid: 192c9e6af434ead44bab834177eab6d2
+  name_en: Whispering Essence Of Contempt
+  name_cn: 轻视之低语精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: whispering-essence-of-contempt
+- item_uuid: 3d58b1f12ce7c7ca8d258ae4ac721083
+  name_en: Whispering Essence Of Greed
+  name_cn: 贪婪之低语精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: whispering-essence-of-greed
+- item_uuid: 0e3b45ea89d02a75fa2f41bbd3cd8b87
+  name_en: Muttering Essence Of Anger
+  name_cn: 愤怒之呢喃精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: muttering-essence-of-anger
+- item_uuid: 707eb371d7891ee33c78386bde03ea3b
+  name_en: Muttering Essence Of Torment
+  name_cn: 折磨之呢喃精华
+  item_type_en: Essence
+  item_type_cn: 精华
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: muttering-essence-of-torment

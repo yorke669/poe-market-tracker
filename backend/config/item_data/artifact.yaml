@@ -1,0 +1,47 @@
+meta:
+  league: Allflame
+  item_type: Artifact
+  source: poe.ninja
+  generated_at: '2026-08-13T09:38:56Z'
+  total_items: 4
+items:
+- item_uuid: 5f7e56ee245d770fab8554b7dddc105c
+  name_en: Burial Medallion
+  name_cn: 葬礼徽章
+  item_type_en: Artifact
+  item_type_cn: 人工制品
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: burial-medallion
+- item_uuid: ecf2f3d19f97532b7e6bd3a9a756948e
+  name_en: Astragali
+  name_cn: 黄芪
+  item_type_en: Artifact
+  item_type_cn: 人工制品
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: astragali
+- item_uuid: bc1f07fe7c2fa8ac477d79c027e3e5f0
+  name_en: Exotic Coinage
+  name_cn: 异域铸币
+  item_type_en: Artifact
+  item_type_cn: 人工制品
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: exotic-coinage
+- item_uuid: f689fa3c007e7f2aa19cc9e87f0ca5d4
+  name_en: Scrap Metal
+  name_cn: 废金属
+  item_type_en: Artifact
+  item_type_cn: 人工制品
+  category: currency
+  base_type: null
+  variant: null
+  icon_url: ''
+  details_id: scrap-metal

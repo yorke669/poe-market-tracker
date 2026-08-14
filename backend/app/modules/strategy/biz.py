@@ -1,6 +1,7 @@
 """策略模块业务编排层（Biz）。
 
-负责 YAML 同步调度、CRUD 编排与事务边界。仅调用 service 层。
+负责 CRUD 编排与事务边界。仅调用 service 层。
+策略数据全部由数据库管理，不从 YAML 加载。
 """
 from __future__ import annotations
 
@@ -19,32 +20,18 @@ class StrategyBiz:
         self.session = session
         self.service = StrategyService()
 
-    def sync_from_yaml(self) -> int:
-        """扫描 YAML 文件并同步到数据库，返回同步的策略数量。"""
-        service = self.service
-        files = service.scan_yaml_files()
-        count = 0
+    def list_strategies(self, server: str = "en") -> list[StrategyRsp]:
+        return self.service.list_strategies(self.session, server)
+
+    def get_strategy(self, strategy_uuid: str, server: str = "en") -> StrategyRsp:
+        return self.service.get_strategy(self.session, strategy_uuid, server)
+
+    def upsert_strategy(self, req: StrategyUpsertReq, server: str = "en") -> StrategyRsp:
         with transaction(self.session) as s:
-            for path in files:
-                data = service.parse_yaml(path)
-                req = service.yaml_to_upsert_req(data)
-                service.upsert(s, req)
-                count += 1
-                logger.info("YAML 同步策略: %s (%s)", req.name, path.name)
-        logger.info("YAML 同步完成，共 %s 个策略", count)
-        return count
+            strategy = self.service.upsert(s, req)
+            uuid = strategy.strategy_uuid
+        return self.service.get_strategy(self.session, uuid, server)
 
-    def list_strategies(self) -> list[StrategyRsp]:
-        return self.service.list_strategies(self.session)
-
-    def get_strategy(self, name: str) -> StrategyRsp:
-        return self.service.get_strategy(self.session, name)
-
-    def upsert_strategy(self, req: StrategyUpsertReq) -> StrategyRsp:
+    def delete_strategy(self, strategy_uuid: str) -> None:
         with transaction(self.session) as s:
-            self.service.upsert(s, req)
-        return self.service.get_strategy(self.session, req.name)
-
-    def delete_strategy(self, name: str) -> None:
-        with transaction(self.session) as s:
-            self.service.delete_strategy(s, name)
+            self.service.delete_strategy(s, strategy_uuid)

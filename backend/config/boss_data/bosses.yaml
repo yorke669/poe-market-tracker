@@ -1,0 +1,512 @@
+# POE 终局 Boss 列表
+# 数据源：poedb / poe wiki
+# 结构说明：
+#   - name: Boss 名称（中文）
+#   - name_en: Boss 英文名
+#   - zone: 所在区域/地图
+#   - difficulty: 难度等级（普通/Uber）
+#   - category: 分类（Guardian/Conqueror/Elder/Breachlord 等）
+#   - entry_item: 进入所需的物品（碎片/钥匙等）
+meta:
+  league: "Allflame"
+  source: "poedb / poe wiki"
+  updated_at: "2026-08-13"
+
+bosses:
+  # ============================================================
+  # 塑界者系列 (Shaper)
+  # ============================================================
+  - name: "九头蛇"
+    name_en: "Hydra"
+    zone: "九头蛇花园"
+    difficulty: "普通"
+    category: "Guardian"
+    entry_item: "Fragment of the Hydra"
+
+  - name: "凤凰"
+    name_en: "Phoenix"
+    zone: "凤凰熔炉"
+    difficulty: "普通"
+    category: "Guardian"
+    entry_item: "Fragment of the Phoenix"
+
+  - name: "牛头人"
+    name_en: "Minotaur"
+    zone: "牛头人迷宫"
+    difficulty: "普通"
+    category: "Guardian"
+    entry_item: "Fragment of the Minotaur"
+
+  - name: "奇美拉"
+    name_en: "Chimera"
+    zone: "奇美拉深渊"
+    difficulty: "普通"
+    category: "Guardian"
+    entry_item: "Fragment of the Chimera"
+
+  - name: "塑界者"
+    name_en: "Shaper"
+    zone: "塑界之核"
+    difficulty: "普通"
+    category: "Shaper"
+    entry_item: "Fragment of the Hydra + Phoenix + Minotaur + Chimera"
+
+  # ============================================================
+  # 尊师系列 (Elder)
+  # ============================================================
+  - name: "奴役"
+    name_en: "Enslavement"
+    zone: "奴役竞技场"
+    difficulty: "普通"
+    category: "Elder Guardian"
+    entry_item: "Fragment of Enslavement"
+
+  - name: "根除"
+    name_en: "Eradication"
+    zone: "根除竞技场"
+    difficulty: "普通"
+    category: "Elder Guardian"
+    entry_item: "Fragment of Eradication"
+
+  - name: "紧缩"
+    name_en: "Constriction"
+    zone: "紧缩竞技场"
+    difficulty: "普通"
+    category: "Elder Guardian"
+    entry_item: "Fragment of Constriction"
+
+  - name: "净化"
+    name_en: "Purification"
+    zone: "净化竞技场"
+    difficulty: "普通"
+    category: "Elder Guardian"
+    entry_item: "Fragment of Purification"
+
+  - name: "尊师"
+    name_en: "Elder"
+    zone: "尊师竞技场"
+    difficulty: "普通"
+    category: "Elder"
+    entry_item: "Fragment of Shape + Knowledge"
+
+  # ============================================================
+  # 终极尊师 (Uber Elder)
+  # ============================================================
+  - name: "恐惧"
+    name_en: "Terror"
+    zone: "恐惧竞技场"
+    difficulty: "Uber"
+    category: "Uber Elder Guardian"
+    entry_item: "Fragment of Terror"
+
+  - name: "空虚"
+    name_en: "Emptiness"
+    zone: "空虚竞技场"
+    difficulty: "Uber"
+    category: "Uber Elder Guardian"
+    entry_item: "Fragment of Emptiness"
+
+  - name: "形态"
+    name_en: "Shape"
+    zone: "形态竞技场"
+    difficulty: "Uber"
+    category: "Uber Elder Guardian"
+    entry_item: "Fragment of Shape"
+
+  - name: "知识"
+    name_en: "Knowledge"
+    zone: "知识竞技场"
+    difficulty: "Uber"
+    category: "Uber Elder Guardian"
+    entry_item: "Fragment of Knowledge"
+
+  - name: "终极尊师"
+    name_en: "Uber Elder"
+    zone: "终极尊师竞技场"
+    difficulty: "Uber"
+    category: "Uber Elder"
+    entry_item: "Fragment of Terror + Emptiness + Shape + Knowledge"
+
+  # ============================================================
+  # 瓦尔女王阿兹里 (Atziri)
+  # ============================================================
+  - name: "黄昏"
+    name_en: "Dusk"
+    zone: "黄昏祭坛"
+    difficulty: "普通"
+    category: "Sacrifice"
+    entry_item: "Sacrifice at Dusk"
+
+  - name: "午夜"
+    name_en: "Midnight"
+    zone: "午夜祭坛"
+    difficulty: "普通"
+    category: "Sacrifice"
+    entry_item: "Sacrifice at Midnight"
+
+  - name: "黎明"
+    name_en: "Dawn"
+    zone: "黎明祭坛"
+    difficulty: "普通"
+    category: "Sacrifice"
+    entry_item: "Sacrifice at Dawn"
+
+  - name: "正午"
+    name_en: "Noon"
+    zone: "正午祭坛"
+    difficulty: "普通"
+    category: "Sacrifice"
+    entry_item: "Sacrifice at Noon"
+
+  - name: "阿兹里"
+    name_en: "Atziri"
+    zone: "阿兹里竞技场"
+    difficulty: "普通"
+    category: "Atziri"
+    entry_item: "Sacrifice at Dusk + Midnight + Dawn + Noon"
+
+  - name: "悲伤"
+    name_en: "Grief"
+    zone: "悲伤祭坛"
+    difficulty: "Uber"
+    category: "Mortal"
+    entry_item: "Mortal Grief"
+
+  - name: "愤怒"
+    name_en: "Rage"
+    zone: "愤怒祭坛"
+    difficulty: "Uber"
+    category: "Mortal"
+    entry_item: "Mortal Rage"
+
+  - name: "无知"
+    name_en: "Ignorance"
+    zone: "无知祭坛"
+    difficulty: "Uber"
+    category: "Mortal"
+    entry_item: "Mortal Ignorance"
+
+  - name: "希望"
+    name_en: "Hope"
+    zone: "希望祭坛"
+    difficulty: "Uber"
+    category: "Mortal"
+    entry_item: "Mortal Hope"
+
+  - name: "终极阿兹里"
+    name_en: "Uber Atziri"
+    zone: "终极阿兹里竞技场"
+    difficulty: "Uber"
+    category: "Uber Atziri"
+    entry_item: "Mortal Grief + Rage + Ignorance + Hope"
+
+  # ============================================================
+  # 贤主 (The Maven)
+  # ============================================================
+  - name: "贤主 84"
+    name_en: "The Maven 84"
+    zone: "贤者的试炼场"
+    difficulty: "普通"
+    category: "Maven"
+    entry_item: "The Maven's Writ"
+
+  - name: "贤主 85"
+    name_en: "The Maven 85"
+    zone: "贤者的试炼场"
+    difficulty: "Uber"
+    category: "Maven"
+    entry_item: "The Maven's Writ"
+
+  # ============================================================
+  # 觉醒者西鲁斯 (Sirus)
+  # ============================================================
+  - name: "阿尔赫兹明"
+    name_en: "Al-Hezmin"
+    zone: "阿尔赫兹明的巢穴"
+    difficulty: "普通"
+    category: "Conqueror"
+    entry_item: "Al-Hezmin's Crest"
+
+  - name: "巴兰"
+    name_en: "Baran"
+    zone: "巴兰的竞技场"
+    difficulty: "普通"
+    category: "Conqueror"
+    entry_item: "Baran's Crest"
+
+  - name: "德罗克斯"
+    name_en: "Drox"
+    zone: "德罗克斯的堡垒"
+    difficulty: "普通"
+    category: "Conqueror"
+    entry_item: "Drox's Crest"
+
+  - name: "维里塔尼亚"
+    name_en: "Veritania"
+    zone: "维里塔尼亚的图书馆"
+    difficulty: "普通"
+    category: "Conqueror"
+    entry_item: "Veritania's Crest"
+
+  - name: "西鲁斯"
+    name_en: "Sirus"
+    zone: "西鲁斯的领域"
+    difficulty: "普通"
+    category: "Sirus"
+    entry_item: "Awakening Fragment"
+
+  # ============================================================
+  # 吞噬天地者 (Eater of Worlds)
+  # ============================================================
+  - name: "吞噬天地者"
+    name_en: "Eater of Worlds"
+    zone: "吞噬天地者的领域"
+    difficulty: "普通"
+    category: "Eldritch"
+    entry_item: "Devouring Fragment"
+
+  - name: "终极吞噬天地者"
+    name_en: "Uber Eater of Worlds"
+    zone: "吞噬天地者的领域"
+    difficulty: "Uber"
+    category: "Eldritch"
+    entry_item: "Devouring Fragment"
+
+  # ============================================================
+  # 灼热祭祀者 (Searing Exarch)
+  # ============================================================
+  - name: "灼热祭祀者"
+    name_en: "Searing Exarch"
+    zone: "灼热祭祀者的领域"
+    difficulty: "普通"
+    category: "Eldritch"
+    entry_item: "Blazing Fragment"
+
+  - name: "终极灼热祭祀者"
+    name_en: "Uber Searing Exarch"
+    zone: "灼热祭祀者的领域"
+    difficulty: "Uber"
+    category: "Eldritch"
+    entry_item: "Blazing Fragment"
+
+  # ============================================================
+  # 无尽饥饿者 (The Infinite Hunger)
+  # ============================================================
+  - name: "无尽饥饿者"
+    name_en: "The Infinite Hunger"
+    zone: "无尽饥饿者的领域"
+    difficulty: "普通"
+    category: "Eldritch"
+    entry_item: "Cosmic Fragment"
+
+  # ============================================================
+  # 黑星 (The Black Star)
+  # ============================================================
+  - name: "黑星"
+    name_en: "The Black Star"
+    zone: "黑星的领域"
+    difficulty: "普通"
+    category: "Eldritch"
+    entry_item: "Decaying Fragment"
+
+  # ============================================================
+  # 裂隙领主 (Breachlords)
+  # ============================================================
+  - name: "索普"
+    name_en: "Xoph"
+    zone: "索普裂隙"
+    difficulty: "普通"
+    category: "Breachlord"
+    entry_item: "Xoph's Breachstone"
+
+  - name: "图尔"
+    name_en: "Tul"
+    zone: "图尔裂隙"
+    difficulty: "普通"
+    category: "Breachlord"
+    entry_item: "Tul's Breachstone"
+
+  - name: "艾许"
+    name_en: "Esh"
+    zone: "艾许裂隙"
+    difficulty: "普通"
+    category: "Breachlord"
+    entry_item: "Esh's Breachstone"
+
+  - name: "乌尔-尼托"
+    name_en: "Uul-Netol"
+    zone: "乌尔-尼托裂隙"
+    difficulty: "普通"
+    category: "Breachlord"
+    entry_item: "Uul-Netol's Breachstone"
+
+  - name: "夏乌拉"
+    name_en: "Chayula"
+    zone: "夏乌拉裂隙"
+    difficulty: "普通"
+    category: "Breachlord"
+    entry_item: "Chayula's Breachstone"
+
+  # Uber 裂隙领主
+  - name: "终极索普"
+    name_en: "Uber Xoph"
+    zone: "索普裂隙"
+    difficulty: "Uber"
+    category: "Breachlord"
+    entry_item: "Xoph's Flawless Breachstone"
+
+  - name: "终极图尔"
+    name_en: "Uber Tul"
+    zone: "图尔裂隙"
+    difficulty: "Uber"
+    category: "Breachlord"
+    entry_item: "Tul's Flawless Breachstone"
+
+  - name: "终极艾许"
+    name_en: "Uber Esh"
+    zone: "艾许裂隙"
+    difficulty: "Uber"
+    category: "Breachlord"
+    entry_item: "Esh's Flawless Breachstone"
+
+  - name: "终极乌尔-尼托"
+    name_en: "Uber Uul-Netol"
+    zone: "乌尔-尼托裂隙"
+    difficulty: "Uber"
+    category: "Breachlord"
+    entry_item: "Uul-Netol's Flawless Breachstone"
+
+  - name: "终极夏乌拉"
+    name_en: "Uber Chayula"
+    zone: "夏乌拉裂隙"
+    difficulty: "Uber"
+    category: "Breachlord"
+    entry_item: "Chayula's Flawless Breachstone"
+
+  # ============================================================
+  # 永恒冲突 (Timeless Conflict)
+  # ============================================================
+  - name: "卡鲁伊"
+    name_en: "Karui"
+    zone: "永恒冲突"
+    difficulty: "普通"
+    category: "Timeless"
+    entry_item: "Timeless Karui Emblem"
+
+  - name: "马拉凯"
+    name_en: "Maraketh"
+    zone: "永恒冲突"
+    difficulty: "普通"
+    category: "Timeless"
+    entry_item: "Timeless Maraketh Emblem"
+
+  - name: "永恒帝国"
+    name_en: "Eternal"
+    zone: "永恒冲突"
+    difficulty: "普通"
+    category: "Timeless"
+    entry_item: "Timeless Eternal Emblem"
+
+  - name: "圣殿"
+    name_en: "Templar"
+    zone: "永恒冲突"
+    difficulty: "普通"
+    category: "Timeless"
+    entry_item: "Timeless Templar Emblem"
+
+  - name: "瓦尔"
+    name_en: "Vaal"
+    zone: "永恒冲突"
+    difficulty: "普通"
+    category: "Timeless"
+    entry_item: "Timeless Vaal Emblem"
+
+  # Uber 永恒冲突
+  - name: "终极卡鲁伊"
+    name_en: "Uber Karui"
+    zone: "永恒冲突"
+    difficulty: "Uber"
+    category: "Timeless"
+    entry_item: "Unrelenting Timeless Karui Emblem"
+
+  - name: "终极马拉凯"
+    name_en: "Uber Maraketh"
+    zone: "永恒冲突"
+    difficulty: "Uber"
+    category: "Timeless"
+    entry_item: "Unrelenting Timeless Maraketh Emblem"
+
+  - name: "终极永恒帝国"
+    name_en: "Uber Eternal"
+    zone: "永恒冲突"
+    difficulty: "Uber"
+    category: "Timeless"
+    entry_item: "Unrelenting Timeless Eternal Emblem"
+
+  - name: "终极圣殿"
+    name_en: "Uber Templar"
+    zone: "永恒冲突"
+    difficulty: "Uber"
+    category: "Timeless"
+    entry_item: "Unrelenting Timeless Templar Emblem"
+
+  - name: "终极瓦尔"
+    name_en: "Uber Vaal"
+    zone: "永恒冲突"
+    difficulty: "Uber"
+    category: "Timeless"
+    entry_item: "Unrelenting Timeless Vaal Emblem"
+
+  # ============================================================
+  # 奥莎比 (Oshabi)
+  # ============================================================
+  - name: "奥莎比"
+    name_en: "Oshabi"
+    zone: "奥莎比的领域"
+    difficulty: "普通"
+    category: "Harvest"
+    entry_item: "Sacred Blossom"
+
+  # ============================================================
+  # 恐惧五人组 (The Feared)
+  # ============================================================
+  - name: "奥尔"
+    name_en: "Aul"
+    zone: "深渊"
+    difficulty: "普通"
+    category: "The Feared"
+    entry_item: "Simulacrum"
+
+  - name: "库尔加尔"
+    name_en: "Kurgal"
+    zone: "深渊"
+    difficulty: "普通"
+    category: "The Feared"
+    entry_item: "Simulacrum"
+
+  - name: "奥穆顿"
+    name_en: "Omudon"
+    zone: "深渊"
+    difficulty: "普通"
+    category: "The Feared"
+    entry_item: "Simulacrum"
+
+  # ============================================================
+  # 维纳里乌斯 (Venarius)
+  # ============================================================
+  - name: "维纳里乌斯"
+    name_en: "Venarius"
+    zone: "合成实验室"
+    difficulty: "普通"
+    category: "Synthesis"
+    entry_item: "Synthesising Fragment"
+
+  # ============================================================
+  # 佐拉斯 (Zorath)
+  # ============================================================
+  - name: "佐拉斯"
+    name_en: "Zorath"
+    zone: "佐拉斯的领域"
+    difficulty: "普通"
+    category: "Allflame"
+    entry_item: "Zorath's Eye of the Inevitable"
